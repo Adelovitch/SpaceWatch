@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-11-29T13:22:42.187617+00:00",
+  "updated_at": "2026-11-29T22:40:36.870364+00:00",
   "articles": [
+    {
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "source": "NASA",
+      "summary": "The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. The spacecraft is scheduled to be captured at approximately 2:35 a.m. Tuesday, Dec. 1, using the station’s Canadarm2 robotic arm. NASA astronauts Jessica Watkins and Luke Delaney will operate the arm from aboard the station. After capture, robotics flight controllers in NASA’s Mission Control Center at the agency’s Johnson Space Center in Houston will install Cygnus on the Earth-facing port of the Unity module, where astronauts will begin un",
+      "published": "2026-11-29T20:17:39+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+      "summary_fr": "L'engin spatial Cygnus XL, transportant environ 11 000 livres de fret au laboratoire en orbite, a été lancé à 10 h 47 HNE dimanche à bord d'une fusée SpaceX Falcon 9 du complexe de lancement spatial 40 à Cap Canaveral en Floride. Le vaisseau spatial devrait être capturé vers 2 h 35 le mardi 1er décembre à l'aide du bras robotique Canadarm2. Les astronautes de la NASA Jessica Watkins et Luke Delaney exploiteront le bras depuis la station. Après la capture, les contrôleurs de vol robotiques au Centre de Contrôle Mission de la NASA à l'agence de Johnson Centre spatial de Houston installeront Cygnus sur le port terrestre du module Unity, où les astronautes commenceront un"
+    },
     {
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
@@ -100,16 +109,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/11/lrs00622.jpg",
       "title_fr": "La NASA améliore le programme des fournisseurs, annonce l'entente Mentor-Protégé",
       "summary_fr": "La façon dont la NASA travaille avec les petites entreprises évolue et, par conséquent, l'agence renforce la base industrielle aérospatiale nationale pour appuyer les futures missions d'exploration dans le cadre de son Programme de développement des fournisseurs de petites entreprises, récemment renommé. Dans le cadre de ce programme, la NASA a annoncé sa dernière entente Mentor-Protégé, signée entre The Boeing Company et GRACE Aerospace. La NASA rationalise le processus de demande pour le Programme de développement des fournisseurs de petites entreprises, ainsi que la réduction des exigences administratives, l'accélération des délais d'examen et d'approbation et l'amélioration des incitatifs à la participation des entrepreneurs principaux. Ces améliorations visent à développer les fournisseurs"
-    },
-    {
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-      "source": "NASA",
-      "summary": "Recent testing points to strawberries, cucumbers, and lemon basil as potential options for future explorers. Space crops can absorb carbon dioxide, produce oxygen, and recycle water. These capabilities will become increasingly important as crewed missions extend farther from our home planet. While space crop research advances on Earth, capabilities are also expanding in space. A new investigation from NASA’s Biological and Physical Sciences Division is set to launch to the International Space Station, where the first-of-its-kind prototype growth chamber will provide critical insights for developing crop production systems that could grow crops like these for future Moon Base habitats and Mar",
-      "published": "2026-11-25T17:53:42+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/bps/space-crops/SpaceCrops_thanksgiving.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "NASA Yeux Crop Candidats pour les menus futurs",
-      "summary_fr": "Les essais récents indiquent que les fraises, les concombres et le basilic au citron pourraient être des options pour les futurs explorateurs. Les cultures spatiales peuvent absorber le dioxyde de carbone, produire de l'oxygène et recycler l'eau. Ces capacités deviendront de plus en plus importantes à mesure que les missions en équipage s'étendent de plus en plus loin de notre planète. Alors que la recherche sur les cultures spatiales progresse sur Terre, les capacités se développent également dans l'espace. Une nouvelle enquête de la Division des sciences biologiques et physiques de la NASA doit être lancée à la Station spatiale internationale, où la chambre de croissance prototype première de son genre fournira des informations critiques pour le développement de systèmes de production de cultures qui pourraient produire des cultures comme celles-ci pour les futurs habitats de la Lune et Mar"
     },
     {
       "title": "Eye of the Sahara",
