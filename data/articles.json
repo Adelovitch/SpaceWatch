@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-11-29T01:14:45.852316+00:00",
+  "updated_at": "2026-11-29T13:22:42.187617+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated place s in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier ( Ophiuchus",
+      "published": "2026-11-29T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "APOD: 2026 29 novembre – Barnard 68: Nuage moléculaire foncé",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Où sont passées toutes les étoiles ? Ce qui était autrefois considéré comme un trou dans le ciel est maintenant connu des astronomes comme un nuage moléculaire sombre. Ici, une forte concentration de poussière et de gaz moléculaire absorbe pratiquement toute la lumière visible émise par les étoiles de fond. L'environnement très sombre contribue à faire des intérieurs des nuages moléculaires un des endroits les plus froids et les plus isolés de l'univers. Un des plus remarquables de ces nébuleuses d'absorption sombre est un nuage vers la constellation du Serpent (Ophiuchus)"
+    },
     {
       "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
       "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
@@ -100,16 +110,6 @@
       "image": "https://assets.science.nasa.gov/content/dam/science/bps/space-crops/SpaceCrops_thanksgiving.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
       "title_fr": "NASA Yeux Crop Candidats pour les menus futurs",
       "summary_fr": "Les essais récents indiquent que les fraises, les concombres et le basilic au citron pourraient être des options pour les futurs explorateurs. Les cultures spatiales peuvent absorber le dioxyde de carbone, produire de l'oxygène et recycler l'eau. Ces capacités deviendront de plus en plus importantes à mesure que les missions en équipage s'étendent de plus en plus loin de notre planète. Alors que la recherche sur les cultures spatiales progresse sur Terre, les capacités se développent également dans l'espace. Une nouvelle enquête de la Division des sciences biologiques et physiques de la NASA doit être lancée à la Station spatiale internationale, où la chambre de croissance prototype première de son genre fournira des informations critiques pour le développement de systèmes de production de cultures qui pourraient produire des cultures comme celles-ci pour les futurs habitats de la Lune et Mar"
-    },
-    {
-      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-      "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
-      "source": "NASA",
-      "summary": "“I remember a poignant dialogue we had after the space shuttle Challenger disaster,” Knight recalled. “However, we talked just as much about the engaging work my parents were doing inside Goddard’s gates.” Her father Lyle Knight was a mechanical engineer, while her mother Julia Knight worked the bulk of her career in human resources. They brought their daughter on center for Take Your Child to Work Day and other events, and over time she became hooked.",
-      "published": "2026-11-25T16:47:29+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ashley-knight-and-space-shuttle-atlantis.jpg",
-      "title_fr": "Enfance, carrière Come Full Circle for Budget Analyste à la NASA Goddard",
-      "summary_fr": "Je me souviens d'un dialogue poignant que nous avons eu après le désastre de la navette spatiale Challenger, a rappelé Knight. Cependant, nous avons parlé tout autant du travail engageant que mes parents faisaient à l'intérieur des portes de Goddard. Son père Lyle Knight était ingénieur mécanique, tandis que sa mère Julia Knight a travaillé la majeure partie de sa carrière en ressources humaines. Ils ont amené leur fille au centre pour prendre votre enfant au travail jour et d'autres événements, et au fil du temps elle est devenue accro."
     },
     {
       "title": "Eye of the Sahara",
