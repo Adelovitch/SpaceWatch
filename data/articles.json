@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-11-30T08:19:05.432107+00:00",
+  "updated_at": "2026-12-01T01:59:55.099631+00:00",
   "articles": [
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+      "source": "NASA Images",
+      "summary": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).",
+      "published": "2026-11-30T16:17:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+      "title_fr": "Études Hubble Galaxy similaire à la Voie lactée",
+      "summary_fr": "Une galaxie brillante avec un bar galactique prend le devant de la scène aujourd'hui dans ESA/Hubble Picture of the Month. Cette galaxie s'appelle NGC 4394, et elle est située dans la constellation Coma Berenices (Hair de Berenice)."
+    },
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "source": "NASA",
+      "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point. Image credit: ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team",
+      "published": "2026-11-30T16:16:57+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+      "title_fr": "Études Hubble Galaxy similaire à la Voie lactée",
+      "summary_fr": "Une galaxie brillante avec une barre galactique distincte appelée NGC 4394 prend le devant de cette image du télescope spatial Hubble NASA/ESA publiée le 24 novembre 2026. Avec ses bras en spirale gracieuse et sa barre centrale d'étoiles, NGC 4394 ressemble étroitement à ce que les astronomes pensent de notre galaxie natale, la Voie lactée, si nous pouvions la voir d'un point de vue similaire. Crédit d'image : ESA/Hubble & NASA, E. Peng, D. Thilker et l'équipe MAUVE-HST"
+    },
     {
       "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
       "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
@@ -99,16 +119,6 @@
       "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
       "title_fr": "C'est ce que j'ai dit.",
       "summary_fr": "De la même manière que Shivelyuch (aussi appelé Shiveluch) montre fréquemment l'activité volcanique, il est aussi chroniquement obscurci par les nuages. Lorsque l'OLI (Operational Land Imager) sur Landsat 9 a capturé cette image le 8 novembre 2026, des nuages ont envahi la montagne enneigée de la péninsule de Kamchatka. Mais ils planaient sous le pic de 3,283 mètres (10.771 pieds) du volcan, laissant une ouverture claire sur sa caldera et ses pentes supérieures du nord. Les tronçons supérieurs de Shivelyuch présentent une caldera de 9 kilomètres de large qui est ouverte au sud. Un dôme de lave, formé par des évents extrudant le magma visqueux, apparaît comme une zone sombre à l'intérieur. Les dômes de lava sur Shivelyuch passent par les cycles de croissance et de col"
-    },
-    {
-      "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Beauty is in the eye of the beholder. And there is much to behold in today's featured image . The Milky Way shines bright in the sky of Brazil , over the white sand dunes and dark lagoons of Lençóis Maranhenses National Park . We can see different parts of the Milky Way as it apparently rotates in the sky every night and throughout the year. This composite image was taken later in the night in July from a latitude of approximately 2º south. It shows some prominent Milky Way features, such as dark dust lanes an",
-      "published": "2026-11-26T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "APOD: 2026 26 novembre – Yeux dans le ciel: La Voie Lactée sur Lençóis",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: La beauté est dans l'œil du spectateur. Et il y a beaucoup à voir dans l'image présentée aujourd'hui. La Voie Lactée brille dans le ciel du Brésil, au-dessus des dunes de sable blanc et des lagons sombres du parc national de Lençóis Maranhenses. Nous pouvons voir différentes parties de la Voie lactée, car elle semble tourner dans le ciel chaque nuit et tout au long de l'année. Cette image composite a été prise plus tard dans la nuit de juillet à partir d'une latitude d'environ 2o sud. Il montre quelques caractéristiques importantes de la Voie lactée, telles que les voies de poussières sombres"
     },
     {
       "title": "Eye of the Sahara",
@@ -687,16 +697,6 @@
       "image": "https://images-assets.nasa.gov/image/MAF_20260827_LunarEclipse_01/MAF_20260827_LunarEclipse_01~large.jpg",
       "title_fr": "Août Éclipse lunaire se lève sur la Louisiane",
       "summary_fr": "Une éclipse lunaire est visible au-dessus du sud de la Louisiane. L'éclipse lunaire a été visible dans une grande partie de l'Amérique du Nord et du Sud et dans une partie de l'Europe et de l'Afrique entre le 27 et le 28 août. La pleine lune a glissé à travers l'ombre de la Terre le 27 août, continuant jusqu'au 28 août pour certaines parties du monde, entraînant l'éclipse lunaire. À l'éclipse maximale, la Lune prend une teinte sombre, rugueuse ou cuivrée le long du bord couvert. La Nouvelle-Orléans abrite l'installation d'assemblage Michoud de la NASA, où sont produites des étapes pour la fusée SLS (Space Launch System) de la NASA et des structures pour les engins spatiaux Orion pour les missions Artemis."
-    },
-    {
-      "title": "Artemis III RS-25 Engine Processing: #3 Lift",
-      "url": "https://www.nasa.gov/image-detail/amf-ksc-20260825-ph-rcr01_0045/",
-      "source": "NASA Images",
-      "summary": "Technicians prepare to transfer the #2 RS-25 SLS (Space Launch System) rocket engine (front) to the work stand with the #3 engine (back) for integration with the Artemis III core stage rocket on Tuesday, Aug. 25, 2026, inside the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida. During Artemis III, the four RS‑25 engines will launch the Orion spacecraft and its crew of four into low Earth orbit, generating more than two million pounds of thrust at liftoff.",
-      "published": "2026-09-01T17:32:00+00:00",
-      "image": "https://images-assets.nasa.gov/image/KSC-20260825-PH-RCR01_0045/KSC-20260825-PH-RCR01_0045~large.jpg",
-      "title_fr": "Artemis III RS-25 Traitement moteur: n°3 Lift",
-      "summary_fr": "Les techniciens se préparent à transférer le moteur de fusée RS-25 SLS (Space Launch System) (avant) sur le stand de travail avec le moteur #3 (arrière) pour l'intégration avec la fusée Artemis III, le mardi 25 août 2026, à l'intérieur du bâtiment d'assemblage de véhicules au centre spatial Kennedy de la NASA. Pendant Artemis III, les quatre moteurs RS‐25 lanceront l'engin spatial Orion et son équipage de quatre personnes en orbite terrestre basse, générant plus de deux millions de livres de poussée au décollage."
     }
   ],
   "sources": [
