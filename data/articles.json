@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-01T01:59:55.099631+00:00",
+  "updated_at": "2026-12-01T22:36:42.287836+00:00",
   "articles": [
+    {
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "source": "NASA",
+      "summary": "BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions, and predict drug sensitivity across different cancer types. The model is now publicly available on the platform Hugging Face for anyone to download and use, with the complete codebase published on GitHub . Users can visit the BridgeRNA visualization portal to interact with the model at the sample level.",
+      "published": "2026-12-01T20:00:48+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/ai-for-science/Bridge-video-still.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "La NASA lance un modèle de fondation pour soutenir la recherche médicale",
+      "summary_fr": "BridgeRNA est un modèle de base qui peut aider les chercheurs à étudier comment les conditions de vol dans l'espace peuvent affecter les astronautes, à étudier les résultats de survie des patients, à identifier les gènes associés à différentes conditions et à prédire la sensibilité des médicaments à différents types de cancer. Le modèle est maintenant accessible au public sur la plateforme Hugging Face à télécharger et à utiliser, avec la base de code complète publiée sur GitHub . Les utilisateurs peuvent visiter le portail de visualisation BridgeRNA pour interagir avec le modèle au niveau de l'échantillon."
+    },
+    {
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "source": "NASA",
+      "summary": "A spacecraft bound for Jupiter swings by Earth, one of the year's best meteor showers lights up the night, and a supermoon closes out the year. On December 3rd, NASA's Europa Clipper makes a return visit to Earth on its journey to Jupiter's icy moon, Europa. It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter.",
+      "published": "2026-12-01T17:00:05+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "Quoi de neuf: Décembre 2026 Skywatching Conseils de la NASA",
+      "summary_fr": "Un vaisseau spatial destiné aux balançoires de Jupiter par la Terre, l'une des meilleures averses de météorites de l'année illumine la nuit, et une superlune ferme l'année. Le 3 décembre, Europa Clipper de la NASA effectue une visite de retour sur Terre lors de son voyage vers la lune glacée de Jupiter, Europa. Il utilise la gravité de la Terre pour changer sa trajectoire et gagner la vitesse dont il a besoin pour le long voyage à Jupiter."
+    },
+    {
+      "title": "Hubble Spots Sea of Stars",
+      "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+      "source": "NASA Images",
+      "summary": "Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.",
+      "published": "2026-12-01T16:14:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+      "title_fr": "Mer d'étoiles",
+      "summary_fr": "Avec des étoiles dans un arc-en-ciel de couleurs, cette image du télescope spatial Hubble de la NASA aidera les chercheurs à interpréter les futures données du télescope spatial romain Nancy Grace de la même région."
+    },
+    {
+      "title": "Hubble Spots Sea of Stars",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "source": "NASA",
+      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others , focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
+      "published": "2026-12-01T16:13:32+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+      "title_fr": "Mer d'étoiles",
+      "summary_fr": "Une étendue d'étoiles brille dans un arc-en-ciel de couleurs dans ce 25 nov. 2026, image du télescope spatial Hubble NASA. Cette image, ainsi que deux autres , se concentre sur une zone du ciel vers le gonflement galactique, une région sphérique densément remplie d'étoiles qui entoure le centre d'un disque de galaxies. Ces observations de Hubble font partie d'un sondage qui aidera les chercheurs à mieux interpréter les prochaines observations du télescope spatial romain Nancy Grace en cherchant à caractériser les étoiles et à rechercher des exoplanètes dans cette région occupée de notre galaxie."
+    },
+    {
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can . To find out more details of what happened, though, ESA launched the Hera mission , which arrived in late October to image the asteroid pair . In the featured Her",
+      "published": "2026-12-01T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "APOD: 2026 Décembre 1 – Astéroïdes Didymos et Dimorphos après impact",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Qu'advient-il d'un petit astéroïde si vous y plantez quelque chose ? C'est ce que la mission DART de la NASA a découvert en 2022 lors de la visite de la paire d'astéroïdes de Didymos et de sa cible lunette Dimorphos . Le but était la défense planétaire -- pour voir si un astéroïde potentiellement dangereux pouvait être dévié efficacement. L'humanité a appris que, en effet, parfois elle peut. Pour en savoir plus sur ce qui s'est passé, cependant, l'ESA a lancé la mission Hera, qui est arrivée à la fin d'octobre pour imager la paire d'astéroïdes. En vedette"
+    },
+    {
+      "title": "Nor’easter Churns Atlantic Waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "source": "NASA",
+      "summary": "For many people along the U.S. East Coast, Thanksgiving 2026 arrived with a nor’easter. The storm swept from Florida to New England, bringing damaging winds, heavy rain, pounding surf, and coastal flooding. After the clouds cleared, the MODIS (Moderate Resolution Imaging Spectroradiometer) on NASA’s Terra satellite captured the image on the right, showing the coast of North Carolina, Virginia, and Maryland on November 28. The left image shows the same area on November 18, before the storm, during calmer conditions.",
+      "published": "2026-12-01T05:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261128_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "Les eaux de l'Atlantique",
+      "summary_fr": "Pour beaucoup de gens le long de la côte est des États-Unis, Thanksgiving 2026 est arrivé avec un noreester. La tempête a balayé de la Floride à la Nouvelle-Angleterre, entraînant des vents dévastateurs, de fortes pluies, des vagues de surf et des inondations côtières. Après que les nuages se sont éclaircis, le MODIS (spectroradiomètre d'imagerie à résolution modérée) du satellite NASAS Terra a capturé l'image à droite, montrant la côte de Caroline du Nord, Virginie et Maryland le 28 novembre. L'image de gauche montre la même zone le 18 novembre, avant la tempête, dans des conditions plus calmes."
+    },
     {
       "title": "Hubble Studies Galaxy Similar to Milky Way",
       "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
@@ -61,16 +121,6 @@
       "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Où sont passées toutes les étoiles ? Ce qui était autrefois considéré comme un trou dans le ciel est maintenant connu des astronomes comme un nuage moléculaire sombre. Ici, une forte concentration de poussière et de gaz moléculaire absorbe pratiquement toute la lumière visible émise par les étoiles de fond. L'environnement très sombre contribue à faire des intérieurs des nuages moléculaires un des endroits les plus froids et les plus isolés de l'univers. Un des plus remarquables de ces nébuleuses d'absorption sombre est un nuage vers la constellation du Serpent (Ophiuchus)"
     },
     {
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972 , Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hour",
-      "published": "2026-11-28T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "APOD: 2026 28 novembre – Anaglyphe du site VIP Apollo 17",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Sortez vos lunettes rouges/bleues et découvrez cette scène stéréo de la vallée Taurus-Littrow sur la Lune ! L'anaglyphe de couleur présente une vue en 3D détaillée du Lunar Rover d'Apollo 17 au premier plan. Derrière elle se trouve le module lunaire et les collines lunaires lointaines. Comme le monde allait être en mesure de regarder l'ascension de la scène du module Lunar décoller via la caméra TV du rover, ce parking était également connu comme le site VIP. En décembre 1972 , Apollo 17 astronautes Eugene Cernan et Harrison Schmitt ont passé environ 75 heures"
-    },
-    {
       "title": "Artemis III Astronaut Andre Douglas Visits VAB",
       "url": "https://www.nasa.gov/image-detail/afs-8-101-1328/",
       "source": "NASA Images",
@@ -79,46 +129,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
       "title_fr": "Artemis III Astronaute Andre Douglas visite VAB",
       "summary_fr": "L'astronaute de la NASA Andre Douglas, spécialiste de mission Artemis III, se trouve dans un article d'essai moteur RS-25 lors d'une visite au bâtiment d'assemblage de véhicules au Centre spatial Kennedy de la NASA, en Floride, le mardi 17 novembre 2026."
-    },
-    {
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "source": "NASA",
-      "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
-      "published": "2026-11-27T15:01:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
-      "title_fr": "Artemis III Astronaute Andre Douglas visite VAB",
-      "summary_fr": "L'astronaute de la NASA Andre Douglas, spécialiste de mission Artemis III, se trouve dans un article d'essai moteur RS-25 lors d'une visite au bâtiment d'assemblage de véhicules au Centre spatial Kennedy de la NASA, en Floride, le mardi 17 novembre 2026. Pendant Artemis III, quatre moteurs RS-25 alimenteront le noyau de fusée SLS (Space Launch System) pour envoyer l'Orion [...]"
-    },
-    {
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "source": "NASA",
-      "summary": "Astronauts will need sustainable sources of food to travel farther and stay longer in space. To help understand how crop production works in microgravity, NASA is launching a novel space crops growth chamber called Ohalo III. The new prototype growth chamber will provide critical insights for developing safe, nutritious, and reliable crop production strategies for future Moon Base habitats and Mars missions. Knowledge gained from the space crop production system also could help inform agricultural practices such as vertical farming and indoor growing systems.",
-      "published": "2026-11-27T14:22:00+00:00",
-      "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-      "title_fr": "Mission NG-25 de la NASA pour lancer la recherche sur les cultures spatiales",
-      "summary_fr": "Les astronautes auront besoin de sources de nourriture durables pour voyager plus loin et rester plus longtemps dans l'espace. Pour comprendre comment fonctionne la production de cultures en microgravité, la NASA lance une nouvelle chambre de croissance des cultures spatiales appelée Ohalo III. La nouvelle chambre de croissance de prototype fournira des renseignements essentiels pour élaborer des stratégies de production de cultures sûres, nutritives et fiables pour les futurs habitats de la base lune et les missions de Mars. Les connaissances acquises dans le cadre du système de production spatiale pourraient également contribuer à éclairer les pratiques agricoles telles que l'agriculture verticale et les systèmes de culture intérieure."
-    },
-    {
-      "title": "APOD: 2026 November 27 – The Moon Watchers",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: On November 24 , all denizens of our fair planet could watch the Moon rise opposite the setting Sun. Easy to spot in twilight skies above fields, fences, backyards, and even stone walls, the Moon was big and bright, and at its full phase . Known to some as a Beaver Moon, November's Full Moon was also near perigee, the closest point in its elliptical orbit around planet Earth. That made it one of the biggest and brightest Full Moons, also known as a supermoon . In fact, November's Full Moon was the first in a s",
-      "published": "2026-11-27T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "APOD: 2026 27 novembre – Les Observateurs de la Lune",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: Le 24 novembre, tous les denizens de notre belle planète pourraient regarder la Lune se lever en face du Soleil. Facile à repérer dans les cieux crépusculaires au-dessus des champs, des clôtures, des arrière-cours et même des murs de pierre, la Lune était grande et lumineuse, et à sa pleine phase. Connue par certains comme une Beaver Moon, la Full Moon de novembre était également proche du périgée, le point le plus proche de son orbite elliptique autour de la planète Terre. Cela en a fait l'un des plus grands et des plus brillants Full Moons, aussi connu comme une super lune. En fait, la pleine lune de novembre a été la première"
-    },
-    {
-      "title": "Shivelyuch Socked In",
-      "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-      "source": "NASA",
-      "summary": "In the same way that Shivelyuch (also called Shiveluch) frequently displays volcanic activity, it is also chronically obscured by clouds. When the OLI (Operational Land Imager) on Landsat 9 captured this image on November 8, 2026, clouds encroached on the snowy mountain on Russia’s Kamchatka Peninsula . But they hovered beneath the volcano’s 3,283-meter (10,771-foot) peak, leaving a clear opening over its caldera and northern upper slopes. The upper reaches of Shivelyuch feature a caldera 9 kilometers (5.6 miles) wide that is open to the south. A lava dome , formed by vents extruding viscous magma, appears as a dark area within it. Lava domes on Shivelyuch go through cycles of growth and col",
-      "published": "2026-11-27T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "C'est ce que j'ai dit.",
-      "summary_fr": "De la même manière que Shivelyuch (aussi appelé Shiveluch) montre fréquemment l'activité volcanique, il est aussi chroniquement obscurci par les nuages. Lorsque l'OLI (Operational Land Imager) sur Landsat 9 a capturé cette image le 8 novembre 2026, des nuages ont envahi la montagne enneigée de la péninsule de Kamchatka. Mais ils planaient sous le pic de 3,283 mètres (10.771 pieds) du volcan, laissant une ouverture claire sur sa caldera et ses pentes supérieures du nord. Les tronçons supérieurs de Shivelyuch présentent une caldera de 9 kilomètres de large qui est ouverte au sud. Un dôme de lave, formé par des évents extrudant le magma visqueux, apparaît comme une zone sombre à l'intérieur. Les dômes de lava sur Shivelyuch passent par les cycles de croissance et de col"
     },
     {
       "title": "Eye of the Sahara",
@@ -687,16 +697,6 @@
       "image": "https://images-assets.nasa.gov/image/NHQ202608300037/NHQ202608300037~large.jpg",
       "title_fr": "Allumer le voyage de Roman",
       "summary_fr": "Maintenant sur un voyage de trois mois, des millions de miles vers son orbite finale, le télescope spatial romain Nancy Grace va bientôt révéler les secrets les plus sombres de l'univers. La mission a été lancée à 7h26 HAE le 30 août à bord d'une fusée SpaceX Falcon Heavy du complexe de lancement 39A de l'agence Kennedy Space Center en Floride."
-    },
-    {
-      "title": "August Lunar Eclipse Rises Over Louisiana",
-      "url": "https://www.nasa.gov/image-detail/amf-maf_20260827_lunareclipse_01/",
-      "source": "NASA Images",
-      "summary": "A lunar eclipse is visible over southern Louisiana. The lunar eclipse was visible throughout much of North and South America and part of Europe and Africa between Aug. 27-28. The Full Moon slipped through Earth’s shadow on Aug. 27, continuing into Aug. 28 for some parts of the world, resulting in the lunar eclipse. At maximum eclipse, the Moon takes on a dramatic dark, ruddy or coppery tint along the covered edge. New Orleans is home to NASA’s Michoud Assembly Facility, where stages for NASA’s SLS (Space Launch System) rocket and structures for Orion spacecraft are produced for the Artemis missions.",
-      "published": "2026-09-02T15:39:00+00:00",
-      "image": "https://images-assets.nasa.gov/image/MAF_20260827_LunarEclipse_01/MAF_20260827_LunarEclipse_01~large.jpg",
-      "title_fr": "Août Éclipse lunaire se lève sur la Louisiane",
-      "summary_fr": "Une éclipse lunaire est visible au-dessus du sud de la Louisiane. L'éclipse lunaire a été visible dans une grande partie de l'Amérique du Nord et du Sud et dans une partie de l'Europe et de l'Afrique entre le 27 et le 28 août. La pleine lune a glissé à travers l'ombre de la Terre le 27 août, continuant jusqu'au 28 août pour certaines parties du monde, entraînant l'éclipse lunaire. À l'éclipse maximale, la Lune prend une teinte sombre, rugueuse ou cuivrée le long du bord couvert. La Nouvelle-Orléans abrite l'installation d'assemblage Michoud de la NASA, où sont produites des étapes pour la fusée SLS (Space Launch System) de la NASA et des structures pour les engins spatiaux Orion pour les missions Artemis."
     }
   ],
   "sources": [
