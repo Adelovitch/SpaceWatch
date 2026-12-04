@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-02T21:32:08.923356+00:00",
+  "updated_at": "2026-12-04T01:03:57.337350+00:00",
   "articles": [
+    {
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "source": "NASA",
+      "summary": "Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment during Artemis II, established a Moon Base Program, and marked more than 25 years of continuous human presence on the International Space Station. NASA work done under her leadership has advanced humanity’s capabilities to live and work in deep space as the agency prepares for crewed missions to the lunar surface and eventually Mars. During her tenure as associate administrator for HSMD, Glaze also oversaw an organization realignment to bring NASA’s human spaceflight programs under one mission directorate, among many other accomplishments. Previously, she",
+      "published": "2026-12-03T21:14:28+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
+      "title_fr": "Chef du vol spatial humain de la NASA, Lori Glaze prendra sa retraite après 19 ans",
+      "summary_fr": "Glaze a dirigé les vols spatiaux humains de la NASA pendant une période charnière pour la nation, alors que la NASA a rendu les Américains dans l'environnement lunaire pendant Artemis II, établi un programme de base de la Lune, et marqué plus de 25 ans de présence humaine continue sur la Station spatiale internationale. Le travail de la NASA sous sa direction a fait progresser les capacités de l'humanité à vivre et travailler dans l'espace profond alors que l'agence se prépare pour des missions en équipage à la surface lunaire et éventuellement Mars. Au cours de son mandat d'administrateur associé pour HSMD, Glaze a également supervisé une réorganisation d'organisation pour amener les programmes de vol spatial humain de la NASA sous une seule direction de mission, entre autres réalisations. Précédemment, elle"
+    },
+    {
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "source": "NASA",
+      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference. In New Mexico, one of the driest states in the U.S., the state’s Office of the State Engineer partnered with NASA to bring a half-century of Landsat satellite data to bear on that challenge — building the Water ET Reporting Tool: a system that lets water managers pull up any parcel of land and see exactly how much water was used, month by month, going back to the 1980s. What once took weeks of detective work now takes a fraction of the time — helping protect agriculture, reduce wildfire risk, and ensure that in a place where every drop counts, decisions are made with the best possible information.",
+      "published": "2026-12-03T19:27:00+00:00",
+      "image": "https://science.nasa.gov/wp-content/uploads/2013/08/elegant-figures_evapotranspiration_yellow_blue_618.jpg",
+      "title_fr": "Pixels & Parcs – Gestion de l'eau avec Landsat",
+      "summary_fr": "Quand l'eau est rare, savoir exactement comment elle a été utilisée peut faire toute la différence. Au Nouveau-Mexique, l'un des États les plus secs des États-Unis, le bureau de l'ingénieur d'État de l'État s'est associé à la NASA pour apporter un demi-siècle de données satellitaires Landsat à ce défi — construire l'outil Water ET Reporting Tool: un système qui permet aux gestionnaires de l'eau de retirer n'importe quelle parcelle de terre et de voir exactement combien d'eau a été utilisée, mois par mois, pour remonter aux années 1980. Ce qui a pris des semaines de travail de détective prend maintenant une fraction du temps — aider à protéger l'agriculture, réduire les risques de feux de forêt, et veiller à ce que dans un endroit où chaque chute compte, les décisions soient prises avec la meilleure information possible."
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+      "source": "NASA",
+      "summary": "When it launched roughly five years ago, NASA’s Hybrid Thermally Efficient Core ( HyTEC ) project reflected the agency’s goal of working at the cutting-edge of aviation research to solve technological challenges that industry might not take on without a partner, integrating new technologies into American aerospace as fast as possible. For HyTEC, the agency teamed up with commercial partners Pratt and Whitney and GE Aerospace. The arrangement allowed NASA to combine its expertise and world-class test facilities with its private partners’ innovative approaches and resources to make the next generation of airliner engines more fuel efficient, durable, and compact.",
+      "published": "2026-12-03T18:00:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg",
+      "title_fr": "Première partie du succès du projet hybride Jet Engine de la NASA",
+      "summary_fr": "Lorsqu'il a été lancé il y a environ cinq ans, le projet HyTEC (HyTEC) Hy Hybrid Thermally Efficiency Core (HyTEC) a reflété l'objectif de l'agence de travailler à la pointe de la recherche aéronautique pour résoudre les défis technologiques que l'industrie pourrait ne pas relever sans un partenaire, intégrant les nouvelles technologies dans l'aérospatiale américaine le plus rapidement possible. Pour HyTEC, l'agence a fait équipe avec ses partenaires commerciaux Pratt et Whitney et GE Aerospace. Cet arrangement a permis à la NASA de combiner son expertise et des installations d'essai de calibre mondial avec ses partenaires privés."
+    },
+    {
+      "title": "I Am Artemis: Patricia Ortiz",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "source": "NASA",
+      "summary": "Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight Research Center in Edwards, California. Armstrong is the historic site of more than 50 space shuttle landings and where components of Orion’s capsule and launch abort system were tested. Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon.",
+      "published": "2026-12-03T17:00:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+      "title_fr": "Je suis Artemis: Patricia Ortiz",
+      "summary_fr": "Ortiz est chef par intérim des projets spatiaux et des partenariats au Centre de recherche sur les vols d'Armstrong de la NASA à Edwards, en Californie. Armstrong est le site historique de plus de 50 atterrissages de navettes spatiales et où les composants de la capsule et du système d'arrêt de lancement d'Orion ont été testés. Aujourd'hui, elle s'assure que le bouclier thermique d'Orion est prêt pour Artemis IV et V, missions qui soutiendront les objectifs d'exploration à long terme de la NASA sur la Lune."
+    },
+    {
+      "title": "Astronaut Installs IROSA",
+      "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
+      "source": "NASA Images",
+      "summary": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.",
+      "published": "2026-12-03T15:41:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+      "title_fr": "Astronaute installe IROSA",
+      "summary_fr": "En 2026, deux autres rayons solaires roulants de la Station spatiale internationale (IROSA) ont été déployés, augmentant de plus de 160kW la puissance de recherche et d'exploitation."
+    },
+    {
+      "title": "Astronaut Installs IROSA",
+      "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "source": "NASA",
+      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+      "published": "2026-12-03T15:40:36+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+      "title_fr": "Astronaute installe IROSA",
+      "summary_fr": "Anil Menon, astronaute de la NASA, installe sur la station un panneau solaire roulant (IROSA) sur l'extérieur de la station dans ce 5 novembre 2026, photo. Cette dernière IROSA, conjointement avec sept autres, augmente la puissance disponible du laboratoire orbital pour la recherche et les opérations de plus de 160kW. Crédit d'image: CSA/Joshua Kutryk"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "source": "NASA",
+      "summary": "The MSL team certainly has a lot to be thankful for this year. We reached the boxwork unit ( imaged here in this stunning 360-degree mosaic ), a goal which has been on our mission wish list since before even launching, and completed a very successful campaign, including four drill targets. We drilled our 49 th hole at “Nazca” (check out the images of all 49 drill holes here ), climbed past the 1-kilometer elevation gain mark (about 0.62 miles), and celebrated our 5000th sol of the mission . Curiosity was even named in Time magazine's “Best Inventions Hall of Fame ” — the top 25 groundbreaking inventions of the past quarter century. In addition, the MSL research team has released some very ex",
+      "published": "2026-12-03T07:56:43+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "Curiosity Blog, Sols 5084–5090: Un plan d'action de grâces qui déborde avec la grande science",
+      "summary_fr": "L'équipe MSL a certainement beaucoup à remercier pour cette année. Nous avons atteint l'unité de boxe (image ici dans cette magnifique mosaïque de 360 degrés), un objectif qui est sur notre liste de souhaits de mission depuis avant même le lancement, et a terminé une campagne très réussie, y compris quatre cibles de forage. Nous avons foré notre 49 ème trou à Nazca (voir les images des 49 trous de forage ici), grimpé au-delà de la marque de gain d'altitude de 1 kilomètre (environ 0,62 miles), et célébré notre 5000ème sol de la mission. Curiosity a même été nommé dans le -\"Best Inventions Hall of Fame\" du magazine Time — les 25 meilleures inventions révolutionnaires du dernier quart de siècle. En outre, l'équipe de recherche MSL a publié des"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "source": "NASA",
+      "summary": "This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes and valley ahead, alongside two mosaics of the layered butte “Tolhuaca,” under different lighting conditions. These buttes are made up of distinct sedimentary layers (such as the layering in Tolhuaca pictured above). Each of these layers was created by sediment moving across the crater floor billions of years ago, preserving tiny slivers of what might once have been huge deserts. Individual layers can be traced for hundreds of meters ar",
+      "published": "2026-12-03T07:12:31+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "Curiosity Blog, Sols 5077-5083: Étude des calques",
+      "summary_fr": "Cette semaine, Curiosity a consacré une grande partie de son temps scientifique dédié à l'image de ces jolis bouts rayés qui dominent des centaines de mètres au-dessus du rover. Nos observations comprenaient un panorama de Mastcam à 360 degrés offrant un contexte plus large des fesses et de la vallée devant, aux côtés de deux mosaïques de la butte en couches, \"Tolhuaca\", dans des conditions d'éclairage différentes. Ces fesses sont constituées de couches sédimentaires distinctes (comme la couche de Tolhuaca illustrée ci-dessus). Chacune de ces couches a été créée par des sédiments se déplaçant à travers le cratère il y a des milliards d'années, préservant de minuscules fragments de ce qui aurait pu être des déserts énormes. Des couches individuelles peuvent être tracées pour des centaines de mètres ar"
+    },
+    {
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara . What we see as the \" egg \" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars , possibly the result of an earlier merger in ",
+      "published": "2026-12-03T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/dragon_egg.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "APOD: 2026 Décembre 3 – L'oeuf Dragon",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: Ici il y a des dragons? Il n'y a pas de dragons réels dans l'espace, mais l'image en vedette montre une belle nébuleuse d'émission appelée l'oeuf du Dragon. Il a gagné ce nom en raison de sa forme et de sa proximité avec une autre nébuleuse frappante connue sous le nom de Dragons d'Ara. Ce que nous considérons comme l ' \" œuf \" est un gaz qui a été éjecté de l ' étoile centrale et qui est ionisé par son rayonnement. Cette étoile apparemment centrale est toujours l'objet d'études actives. C'est un binaire de deux étoiles massives de type O, probablement le résultat d'une fusion antérieure dans"
+    },
+    {
+      "title": "America’s First Homestead Claim",
+      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "source": "NASA",
+      "summary": "When viewed from above, one of the most distinctive features of the Great Plains region of the United States is the vast checkerboard pattern spread across large swaths of the landscape. Each square is roughly one mile by one mile—a grid size originally proposed by Thomas Jefferson and adopted as part of the Land Ordinance of 1785 and the Public Land Survey System . But, ultimately, it was the Homestead Act of 1862 , signed by President Abraham Lincoln, that helped turn the grid concept into a physical reality. Through that law, the U.S. government gave away more than 270 million acres of land—roughly 10% of the United States—via 1.6 million successful homestead claims, following the rectang",
+      "published": "2026-12-03T05:01:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "Americas Première demande de propriété",
+      "summary_fr": "L'un des traits les plus distinctifs de la région des Grandes Plaines des États-Unis est le vaste tableau de bord qui s'étend sur de grandes étendues du paysage. Chaque place est d'environ un mille sur un mille – une taille de grille initialement proposée par Thomas Jefferson et adoptée dans le cadre de l'ordonnance foncière de 1785 et du système public d'arpentage. Mais, finalement, c'est la Homestead Act de 1862, signée par le président Abraham Lincoln, qui a aidé à transformer le concept de grille en une réalité physique. En vertu de cette loi, le gouvernement américain a cédé plus de 270 millions d'acres de terres, soit environ 10 % des États-Unis, grâce à 1,6 million de revendications d'habitation qui ont abouti, après le rectang"
+    },
     {
       "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
@@ -13,16 +113,6 @@
     },
     {
       "title": "Approach Above Africa",
-      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-      "source": "NASA",
-      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
-      "published": "2026-12-02T18:18:09+00:00",
-      "image": "https://www.youtube.com/embed/nCJQZHBkSsU",
-      "title_fr": "Approche au-dessus de l'Afrique",
-      "summary_fr": "Dans ce 26 nov. 2026, image, un vaisseau cargo Progress 97, transportant environ trois tonnes de nourriture, de carburant et de fournitures, s'approche de la Station spatiale internationale au-dessus des dunes de sable, des plateaux rocheux et des collines rocheuses isolées de la vallée de Saoura. Le vaisseau spatial a accosté de façon autonome à 7h08 HNE jeudi. Obtenez des mises à jour sur l'activité de la station spatiale, y compris [...]"
-    },
-    {
-      "title": "Approach Above Africa",
       "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
       "source": "NASA Images",
       "summary": "The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.",
@@ -30,66 +120,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
       "title_fr": "Approche au-dessus de l'Afrique",
       "summary_fr": "Le vaisseau spatial Progress 97 s'approche de la Station spatiale internationale le 26 novembre."
-    },
-    {
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-      "source": "NASA",
-      "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in a new NASA visualization based on data from the SWOT (Surface Water and Ocean Topography) satellite, a joint mission between NASA and the French space agency CNES (Centre National d’Études Spatiales). “Seeing Kelvin waves sharply with SWOT fills the gaps between sparse gauges, so every coastal city can better prepare for flooding,” said Nadya Vinogradova Shiffer, SWOT progr",
-      "published": "2026-12-02T17:55:37+00:00",
-      "image": "https://www.youtube.com/embed/gF7_0QqJLl0",
-      "title_fr": "Captures de données de la NASA El Niño.",
-      "summary_fr": "Les impacts des El Niños étaient pleinement visibles dans les villes côtières du sud de la Californie en novembre dernier, alors qu'un pouls lent du niveau de la mer appelé onde Kelvin soulevait des eaux de 12 à 16 pouces (30 à 40 centimètres), ce qui augmentait la probabilité d'inondations à forte marée. On peut voir cette vague de Kelvin grimper le littoral dans une nouvelle visualisation de la NASA basée sur les données du satellite SWOT (Surface Water and Ocean Topographie), mission conjointe de la NASA et de l'agence spatiale française CNES (Centre National d'Études Spatiales). Voir les vagues de Kelvin avec SWOT comble les écarts entre les jauges clairsemées, de sorte que chaque ville côtière peut mieux se préparer aux inondations, a déclaré Nadya Vinogradova Shiffer, SWOT progr"
-    },
-    {
-      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-      "source": "NASA",
-      "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
-      "published": "2026-12-02T17:04:56+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/astro/programs/cosmic-origins/images/misc/NASA-Meatball-Feature5.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
-      "title_fr": "Calendrier de l'hôtel de ville de la NASA à la réunion d'automne de l'AGU",
-      "summary_fr": "American Geophysical Union (AGU) 2026 Lundi 7 décembre 11h45Ouverture Plénière : De la Terre à l'espace : NASA Science & télescope romain Premier regard ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather [...]"
-    },
-    {
-      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Is it a planetary nebula ? A bow shock ? Or a Strömgren sphere ? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas . Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas and dust . The star’s remaining hot core energizes the surrounding gas, making it glow as a planetary nebula . Abell 35, however, does not fit in neatly with the other planetary nebulas . Ultraviolet light from the central binary ’s white dwarf excites surroundin",
-      "published": "2026-12-02T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Abell35.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "APOD: 2026 Décembre 2 – Le cas curieux d'Abell 35",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Est-ce une nébuleuse planétaire ? Un choc d'arc ? Ou une sphère Strömgren ? Aujourd'hui, l'image présente l'entrée #35 dans le catalogue George Abell de nébuleuses planétaires. Typiquement, une étoile de petite à moyenne taille va gonfler car elle manque de carburant et déverser des couches de gaz et de poussière. Le noyau chaud restant énergise le gaz environnant, ce qui le fait briller comme une nébuleuse planétaire. Abell 35, cependant, ne s'intègre pas parfaitement avec les autres nébuleuses planétaires. Lumière ultraviolette de la binaire centrale"
-    },
-    {
-      "title": "Shades of Autumn and Winter in Japan",
-      "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "source": "NASA",
-      "summary": "The reds and yellows of autumn met a touch of winter white in the Japanese Alps in late November 2026. A wintry blast brought a round of early-season snowfall to mountainous regions, while lower-elevation forests still displayed colorful fall foliage. Nearby, Mount Fuji sported a bright white cap after what had been an unusually late start for snow on the country’s tallest peak. The OLI (Operational Land Imager) on Landsat 9 captured this image on November 23, 2026, during a period of calm between storms. On November 19, a cold air mass laden with moisture from the Sea of Japan began pushing over the Japanese archipelago from the northwest, according to news reports . Over the following days",
-      "published": "2026-12-02T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "Les nuances d'automne et d'hiver au Japon",
-      "summary_fr": "Les rouges et les jaunes d'automne ont rencontré une touche de blanc d'hiver dans les Alpes japonaises fin novembre 2026. Une explosion printanière a provoqué des chutes de neige en début de saison dans les régions montagneuses, tandis que les forêts à basse altitude présentaient encore un feuillage d'automne coloré. À proximité, le mont Fuji arborait un cap blanc brillant après un départ exceptionnellement tardif pour la neige sur le plus haut sommet du pays. L'OLI (Operational Land Imager) sur Landsat 9 a capturé cette image le 23 novembre 2026, pendant une période de calme entre les tempêtes. Le 19 novembre, une masse d'air froid chargée d'humidité en provenance de la mer du Japon a commencé à pousser sur l'archipel japonais du nord-ouest, selon des reportages. Au cours des jours suivants"
-    },
-    {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "source": "NASA",
-      "summary": "BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions, and predict drug sensitivity across different cancer types. The model is now publicly available on the platform Hugging Face for anyone to download and use, with the complete codebase published on GitHub . Users can visit the BridgeRNA visualization portal to interact with the model at the sample level.",
-      "published": "2026-12-01T20:00:48+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/ai-for-science/Bridge-video-still.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "La NASA lance un modèle de fondation pour soutenir la recherche médicale",
-      "summary_fr": "BridgeRNA est un modèle de base qui peut aider les chercheurs à étudier comment les conditions de vol dans l'espace peuvent affecter les astronautes, à étudier les résultats de survie des patients, à identifier les gènes associés à différentes conditions et à prédire la sensibilité des médicaments à différents types de cancer. Le modèle est maintenant accessible au public sur la plateforme Hugging Face à télécharger et à utiliser, avec la base de code complète publiée sur GitHub . Les utilisateurs peuvent visiter le portail de visualisation BridgeRNA pour interagir avec le modèle au niveau de l'échantillon."
-    },
-    {
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "source": "NASA",
-      "summary": "A spacecraft bound for Jupiter swings by Earth, one of the year's best meteor showers lights up the night, and a supermoon closes out the year. On December 3rd, NASA's Europa Clipper makes a return visit to Earth on its journey to Jupiter's icy moon, Europa. It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter.",
-      "published": "2026-12-01T17:00:05+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "Quoi de neuf: Décembre 2026 Skywatching Conseils de la NASA",
-      "summary_fr": "Un vaisseau spatial destiné aux balançoires de Jupiter par la Terre, l'une des meilleures averses de météorites de l'année illumine la nuit, et une superlune ferme l'année. Le 3 décembre, Europa Clipper de la NASA effectue une visite de retour sur Terre lors de son voyage vers la lune glacée de Jupiter, Europa. Il utilise la gravité de la Terre pour changer sa trajectoire et gagner la vitesse dont il a besoin pour le long voyage à Jupiter."
     },
     {
       "title": "Hubble Spots Sea of Stars",
@@ -100,26 +130,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
       "title_fr": "Mer d'étoiles",
       "summary_fr": "Avec des étoiles dans un arc-en-ciel de couleurs, cette image du télescope spatial Hubble de la NASA aidera les chercheurs à interpréter les futures données du télescope spatial romain Nancy Grace de la même région."
-    },
-    {
-      "title": "Hubble Spots Sea of Stars",
-      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "source": "NASA",
-      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others , focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
-      "published": "2026-12-01T16:13:32+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
-      "title_fr": "Mer d'étoiles",
-      "summary_fr": "Une étendue d'étoiles brille dans un arc-en-ciel de couleurs dans ce 25 nov. 2026, image du télescope spatial Hubble NASA. Cette image, ainsi que deux autres , se concentre sur une zone du ciel vers le gonflement galactique, une région sphérique densément remplie d'étoiles qui entoure le centre d'un disque de galaxies. Ces observations de Hubble font partie d'un sondage qui aidera les chercheurs à mieux interpréter les prochaines observations du télescope spatial romain Nancy Grace en cherchant à caractériser les étoiles et à rechercher des exoplanètes dans cette région occupée de notre galaxie."
-    },
-    {
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can . To find out more details of what happened, though, ESA launched the Hera mission , which arrived in late October to image the asteroid pair . In the featured Her",
-      "published": "2026-12-01T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "APOD: 2026 Décembre 1 – Astéroïdes Didymos et Dimorphos après impact",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Qu'advient-il d'un petit astéroïde si vous y plantez quelque chose ? C'est ce que la mission DART de la NASA a découvert en 2022 lors de la visite de la paire d'astéroïdes de Didymos et de sa cible lunette Dimorphos . Le but était la défense planétaire -- pour voir si un astéroïde potentiellement dangereux pouvait être dévié efficacement. L'humanité a appris que, en effet, parfois elle peut. Pour en savoir plus sur ce qui s'est passé, cependant, l'ESA a lancé la mission Hera, qui est arrivée à la fin d'octobre pour imager la paire d'astéroïdes. En vedette"
     },
     {
       "title": "Hubble Studies Galaxy Similar to Milky Way",
@@ -688,16 +698,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/hubble-n44-wfc3-large.jpg",
       "title_fr": "Superbe bulle dans le Grand Nuage Magellanique",
       "summary_fr": "N44 est une nébuleuse complexe remplie d'hydrogène brillant, de ruelles sombres de poussière, d'étoiles massives et de nombreuses populations d'étoiles de différents âges. L'une de ses caractéristiques les plus distinctives, cependant, est l'écart sombre et étoilé appelé un \"superbulle\", visible dans cette image du télescope spatial Hubble dans la région centrale supérieure."
-    },
-    {
-      "title": "Lunar Occultation of Venus",
-      "url": "https://www.nasa.gov/image-detail/amf-nhq202606170001/",
-      "source": "NASA Images",
-      "summary": "On Wednesday, June 17, skywatchers across the United States—and parts of Canada—enjoyed a rare event: a daytime lunar occultation of Venus. A lunar occultation occurs when the Moon moves directly in front of another celestial object from our viewpoint on Earth, briefly hiding it from sight.",
-      "published": "2026-09-04T14:16:00+00:00",
-      "image": "https://images-assets.nasa.gov/image/NHQ202606170001/NHQ202606170001~large.jpg",
-      "title_fr": "Occultation lunaire de Vénus",
-      "summary_fr": "Le mercredi 17 juin, des skywatchers à travers les États-Unis – et certaines régions du Canada – se réjouissent d'un événement rare : une occultation lunaire de jour de Vénus. Une occultation lunaire se produit lorsque la Lune se déplace directement devant un autre objet céleste de notre point de vue sur la Terre, le cachant brièvement de la vue."
     }
   ],
   "sources": [
