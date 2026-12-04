@@ -1,13 +1,53 @@
 {
-  "updated_at": "2026-12-04T13:53:03.869579+00:00",
+  "updated_at": "2026-12-04T23:14:55.661909+00:00",
   "articles": [
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+      "source": "NASA Images",
+      "summary": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
+      "published": "2026-12-04T17:21:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+      "title_fr": "Artemis III Inspecte l'Orion",
+      "summary_fr": "L'équipage d'Artemis III sourit à travers un panneau de fenêtre de leur vaisseau spatial Orion lors d'une visite au centre spatial Kennedy de la NASA en Floride le mardi 17 novembre 2026."
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "source": "NASA",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests with lunar lander systems in low Earth orbit, advancing the capabilities needed before astronauts return to the lunar surface on Artemis IV.",
+      "published": "2026-12-04T17:19:39+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+      "title_fr": "Artemis III Inspecte l'Orion",
+      "summary_fr": "Dans cette photo du 17 novembre 2026, les astronautes de la NASA Randy Bresnick (à gauche) et Frank Rubio (au milieu de la gauche), l'astronaute de l'ESA Luca Parmitano (au milieu de la droite) et l'astronaute de la NASA Andre Douglas (à droite) sourient alors qu'ils inspectent un panneau de fenêtre d'un vaisseau spatial Orion. Au cours de la mission Artemis III, les membres de l'équipage effectueront des essais critiques de rendez-vous et d'amarrage avec des systèmes d'atterrissage lunaires en orbite terrestre basse, faisant progresser les capacités nécessaires avant que les astronautes ne retournent à la surface lunaire sur Artemis IV."
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "source": "NASA",
+      "summary": "The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all times Eastern): This event is in person only with no streaming coverage. Media interested in attending must RSVP no later than 11 a.m. on Monday, Dec. 7, to the Embassy of Italy: stampa.washington@esteri.it . Limited one-on-one interviews are available upon request.",
+      "published": "2026-12-04T15:22:27+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+      "title_fr": "NASA (Italie) fournira une mise à jour sur les plans de base de la Lune",
+      "summary_fr": "La délégation de l'agence, dirigée par l'administrateur de la NASA Jared Isaacman, participera aux activités suivantes pendant la journée (tous les jours à l'est) : Cet événement est en personne seulement sans couverture en streaming. Les représentants des médias intéressés à y assister sont priés de s'adresser à l'ambassade d'Italie au plus tard le lundi 7 décembre à 11 heures: stampa.washington@esteri.it . Des entrevues individuelles limitées sont disponibles sur demande."
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "source": "NASA",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond low Earth orbit, offering insights that could help NASA expand tracking capabilities for Artemis IV and other lunar missions. “This collaboration is vital to understanding external tracking capabilities, as we may be able to leverage those assets to support future Artemis and Moon Base missions,” said Jason Laing, deputy director of",
+      "published": "2026-12-04T15:01:22+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg",
+      "title_fr": "Des volontaires de la NASA ont suivi Artemis II, pourrait aider les missions futures",
+      "summary_fr": "Alors que la NASA se prépare à de futures missions Artemis et à une présence humaine soutenue sur la Lune, l'agence évalue de nouvelles façons d'élargir les capacités des vaisseaux spatiaux connectés à la Terre. Une analyse des données recueillies au cours de la campagne de suivi des volontaires d'Artemis II montre que les organisations du monde entier peuvent suivre avec succès des engins spatiaux en équipage qui voyagent au-delà de la basse orbite terrestre, ce qui pourrait aider la NASA à développer ses capacités de suivi pour Artemis IV et d'autres missions lunaires. Cette collaboration est essentielle pour comprendre les capacités de suivi externes, car nous pouvons tirer parti de ces atouts pour soutenir les futures missions Artemis et Moon Base, a déclaré Jason Laing, directeur adjoint de"
+    },
     {
       "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "source": "NASA",
       "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself , the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest pl",
       "published": "2026-12-04T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1024&h=1024&fit=clip",
       "title_fr": "DOAP: 2026 Décembre 4 – Mercure nordique de BepiColombo",
       "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: La région polaire nord sombre de Mercure est capturée dans ce selfie spatial. L'image a été prise par la caméra de surveillance 1 de BepiColombo le 8 janvier 2025, lors de sa sixième survol de la planète la plus intérieure du système solaire. Vu à gauche de l'un des réseaux solaires spatiaux sont de grands cratères le long du terminateur de Mercure, la limite d'ombre entre la nuit planétaire et le jour. Situé très près du pôle nord de Mercure lui-même, les murs du cratère peuvent jeter des ombres permanentes sur les planchers du cratère. Cela crée une partie de la pl la plus froide"
     },
@@ -17,7 +57,7 @@
       "source": "NASA",
       "summary": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video A powerful storm lashed Southern California on December 1, 2026, with torrential rains, high winds, and thunderstorms. The weather system was remarkable for its extremely moist air mass, exceptionally low pressure, and high rain rates. The storm affected coastal areas from Santa Barbara south through Los Angeles and San Diego to northern Baja California, and effects extended inland to mountain and desert regions. Some locations saw months’ worth of rainfall in a matter of hours, and dangerous flooding and debris flows were widespread.",
       "published": "2026-12-04T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1024&h=682&fit=clip",
       "title_fr": "Les principales tempêtes s'abattent dans le sud de la Californie",
       "summary_fr": "Pour visualiser cette vidéo, veuillez activer JavaScript, et envisager de mettre à jour vers un navigateur Web qui prend en charge la vidéo HTML5 Une tempête puissante a frappé la Californie du Sud le 1er décembre 2026, avec des pluies torrentielles, des vents violents et des orages. Le système météorologique a été remarquable pour sa masse d'air extrêmement humide, sa pression exceptionnellement basse et ses taux de pluie élevés. La tempête a touché les zones côtières de Santa Barbara au sud, en passant par Los Angeles et San Diego au nord de la Basse-Californie, et les effets ont été étendus aux régions montagneuses et désertiques. Certains endroits ont vu des mois de précipitations en quelques heures, et les inondations et les flux de débris dangereux étaient répandus."
     },
@@ -80,36 +120,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
       "title_fr": "Astronaute installe IROSA",
       "summary_fr": "Anil Menon, astronaute de la NASA, installe sur la station un panneau solaire roulant (IROSA) sur l'extérieur de la station dans ce 5 novembre 2026, photo. Cette dernière IROSA, conjointement avec sept autres, augmente la puissance disponible du laboratoire orbital pour la recherche et les opérations de plus de 160kW. Crédit d'image: CSA/Joshua Kutryk"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "source": "NASA",
-      "summary": "The MSL team certainly has a lot to be thankful for this year. We reached the boxwork unit ( imaged here in this stunning 360-degree mosaic ), a goal which has been on our mission wish list since before even launching, and completed a very successful campaign, including four drill targets. We drilled our 49 th hole at “Nazca” (check out the images of all 49 drill holes here ), climbed past the 1-kilometer elevation gain mark (about 0.62 miles), and celebrated our 5000th sol of the mission . Curiosity was even named in Time magazine's “Best Inventions Hall of Fame ” — the top 25 groundbreaking inventions of the past quarter century. In addition, the MSL research team has released some very ex",
-      "published": "2026-12-03T07:56:43+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "Curiosity Blog, Sols 5084–5090: Un plan d'action de grâces qui déborde avec la grande science",
-      "summary_fr": "L'équipe MSL a certainement beaucoup à remercier pour cette année. Nous avons atteint l'unité de boxe (image ici dans cette magnifique mosaïque de 360 degrés), un objectif qui est sur notre liste de souhaits de mission depuis avant même le lancement, et a terminé une campagne très réussie, y compris quatre cibles de forage. Nous avons foré notre 49 ème trou à Nazca (voir les images des 49 trous de forage ici), grimpé au-delà de la marque de gain d'altitude de 1 kilomètre (environ 0,62 miles), et célébré notre 5000ème sol de la mission. Curiosity a même été nommé dans le -\"Best Inventions Hall of Fame\" du magazine Time — les 25 meilleures inventions révolutionnaires du dernier quart de siècle. En outre, l'équipe de recherche MSL a publié des"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "source": "NASA",
-      "summary": "This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes and valley ahead, alongside two mosaics of the layered butte “Tolhuaca,” under different lighting conditions. These buttes are made up of distinct sedimentary layers (such as the layering in Tolhuaca pictured above). Each of these layers was created by sediment moving across the crater floor billions of years ago, preserving tiny slivers of what might once have been huge deserts. Individual layers can be traced for hundreds of meters ar",
-      "published": "2026-12-03T07:12:31+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "Curiosity Blog, Sols 5077-5083: Étude des calques",
-      "summary_fr": "Cette semaine, Curiosity a consacré une grande partie de son temps scientifique dédié à l'image de ces jolis bouts rayés qui dominent des centaines de mètres au-dessus du rover. Nos observations comprenaient un panorama de Mastcam à 360 degrés offrant un contexte plus large des fesses et de la vallée devant, aux côtés de deux mosaïques de la butte en couches, \"Tolhuaca\", dans des conditions d'éclairage différentes. Ces fesses sont constituées de couches sédimentaires distinctes (comme la couche de Tolhuaca illustrée ci-dessus). Chacune de ces couches a été créée par des sédiments se déplaçant à travers le cratère il y a des milliards d'années, préservant de minuscules fragments de ce qui aurait pu être des déserts énormes. Des couches individuelles peuvent être tracées pour des centaines de mètres ar"
-    },
-    {
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Here there be dragons ? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon's Egg . It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara . What we see as the \" egg \" is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars , possibly the result of an earlier merger in ",
-      "published": "2026-12-03T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/dragon_egg.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "APOD: 2026 Décembre 3 – L'oeuf Dragon",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: Ici il y a des dragons? Il n'y a pas de dragons réels dans l'espace, mais l'image en vedette montre une belle nébuleuse d'émission appelée l'oeuf du Dragon. Il a gagné ce nom en raison de sa forme et de sa proximité avec une autre nébuleuse frappante connue sous le nom de Dragons d'Ara. Ce que nous considérons comme l ' \" œuf \" est un gaz qui a été éjecté de l ' étoile centrale et qui est ionisé par son rayonnement. Cette étoile apparemment centrale est toujours l'objet d'études actives. C'est un binaire de deux étoiles massives de type O, probablement le résultat d'une fusion antérieure dans"
     },
     {
       "title": "Approach Above Africa",
@@ -688,16 +698,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/msfc-09012026-artemis-ii-crew-visit-at-msfc-1orig.jpg",
       "title_fr": "Équipe Artemis II à la NASA Marshall",
       "summary_fr": "L'équipage de la mission Artemis II de la NASA a visité le centre de vol spatial Marshall de la NASA à Huntsville, en Alabama, le 1er septembre 2026."
-    },
-    {
-      "title": "Superbubble in the Large Magellanic Cloud",
-      "url": "https://www.nasa.gov/image-detail/hubble-n44-wfc3-large/",
-      "source": "NASA Images",
-      "summary": "N44 is a complex nebula filled with glowing hydrogen gas, dark lanes of dust, massive stars, and many populations of stars of different ages. One of its most distinctive features, however, is the dark, starry gap called a “superbubble,” visible in this Hubble Space Telescope image in the upper central region.",
-      "published": "2026-09-08T16:49:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/hubble-n44-wfc3-large.jpg",
-      "title_fr": "Superbe bulle dans le Grand Nuage Magellanique",
-      "summary_fr": "N44 est une nébuleuse complexe remplie d'hydrogène brillant, de ruelles sombres de poussière, d'étoiles massives et de nombreuses populations d'étoiles de différents âges. L'une de ses caractéristiques les plus distinctives, cependant, est l'écart sombre et étoilé appelé un \"superbulle\", visible dans cette image du télescope spatial Hubble dans la région centrale supérieure."
     }
   ],
   "sources": [
