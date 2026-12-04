@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T01:03:57.337350+00:00",
+  "updated_at": "2026-12-04T13:53:03.869579+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Mercury's shadowy north polar region is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during its sixth flyby of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near Mercury's north pole itself , the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest pl",
+      "published": "2026-12-04T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "DOAP: 2026 Décembre 4 – Mercure nordique de BepiColombo",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: La région polaire nord sombre de Mercure est capturée dans ce selfie spatial. L'image a été prise par la caméra de surveillance 1 de BepiColombo le 8 janvier 2025, lors de sa sixième survol de la planète la plus intérieure du système solaire. Vu à gauche de l'un des réseaux solaires spatiaux sont de grands cratères le long du terminateur de Mercure, la limite d'ombre entre la nuit planétaire et le jour. Situé très près du pôle nord de Mercure lui-même, les murs du cratère peuvent jeter des ombres permanentes sur les planchers du cratère. Cela crée une partie de la pl la plus froide"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "source": "NASA",
+      "summary": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video A powerful storm lashed Southern California on December 1, 2026, with torrential rains, high winds, and thunderstorms. The weather system was remarkable for its extremely moist air mass, exceptionally low pressure, and high rain rates. The storm affected coastal areas from Santa Barbara south through Los Angeles and San Diego to northern Baja California, and effects extended inland to mountain and desert regions. Some locations saw months’ worth of rainfall in a matter of hours, and dangerous flooding and debris flows were widespread.",
+      "published": "2026-12-04T05:01:00+00:00",
+      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "title_fr": "Les principales tempêtes s'abattent dans le sud de la Californie",
+      "summary_fr": "Pour visualiser cette vidéo, veuillez activer JavaScript, et envisager de mettre à jour vers un navigateur Web qui prend en charge la vidéo HTML5 Une tempête puissante a frappé la Californie du Sud le 1er décembre 2026, avec des pluies torrentielles, des vents violents et des orages. Le système météorologique a été remarquable pour sa masse d'air extrêmement humide, sa pression exceptionnellement basse et ses taux de pluie élevés. La tempête a touché les zones côtières de Santa Barbara au sud, en passant par Los Angeles et San Diego au nord de la Basse-Californie, et les effets ont été étendus aux régions montagneuses et désertiques. Certains endroits ont vu des mois de précipitations en quelques heures, et les inondations et les flux de débris dangereux étaient répandus."
+    },
     {
       "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
       "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
@@ -90,26 +110,6 @@
       "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/dragon_egg.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
       "title_fr": "APOD: 2026 Décembre 3 – L'oeuf Dragon",
       "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: Ici il y a des dragons? Il n'y a pas de dragons réels dans l'espace, mais l'image en vedette montre une belle nébuleuse d'émission appelée l'oeuf du Dragon. Il a gagné ce nom en raison de sa forme et de sa proximité avec une autre nébuleuse frappante connue sous le nom de Dragons d'Ara. Ce que nous considérons comme l ' \" œuf \" est un gaz qui a été éjecté de l ' étoile centrale et qui est ionisé par son rayonnement. Cette étoile apparemment centrale est toujours l'objet d'études actives. C'est un binaire de deux étoiles massives de type O, probablement le résultat d'une fusion antérieure dans"
-    },
-    {
-      "title": "America’s First Homestead Claim",
-      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-      "source": "NASA",
-      "summary": "When viewed from above, one of the most distinctive features of the Great Plains region of the United States is the vast checkerboard pattern spread across large swaths of the landscape. Each square is roughly one mile by one mile—a grid size originally proposed by Thomas Jefferson and adopted as part of the Land Ordinance of 1785 and the Public Land Survey System . But, ultimately, it was the Homestead Act of 1862 , signed by President Abraham Lincoln, that helped turn the grid concept into a physical reality. Through that law, the U.S. government gave away more than 270 million acres of land—roughly 10% of the United States—via 1.6 million successful homestead claims, following the rectang",
-      "published": "2026-12-03T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "title_fr": "Americas Première demande de propriété",
-      "summary_fr": "L'un des traits les plus distinctifs de la région des Grandes Plaines des États-Unis est le vaste tableau de bord qui s'étend sur de grandes étendues du paysage. Chaque place est d'environ un mille sur un mille – une taille de grille initialement proposée par Thomas Jefferson et adoptée dans le cadre de l'ordonnance foncière de 1785 et du système public d'arpentage. Mais, finalement, c'est la Homestead Act de 1862, signée par le président Abraham Lincoln, qui a aidé à transformer le concept de grille en une réalité physique. En vertu de cette loi, le gouvernement américain a cédé plus de 270 millions d'acres de terres, soit environ 10 % des États-Unis, grâce à 1,6 million de revendications d'habitation qui ont abouti, après le rectang"
-    },
-    {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "source": "NASA",
-      "summary": "The evening began with remarks from Johnson Director Vanessa Wyche; Flight Operations Director Norm Knight; Dana Weigel, manager of the Low Earth Orbit Program; David Kelley, Johnson’s employee relations lead; and William Harris, the president and CEO of Space Center Houston. “For more than 26 years, people have lived and worked continuously aboard the International Space Station,” Wyche said, “This extraordinary laboratory has enabled discoveries not possible on Earth, prepared us for long-duration missions, and expanded commercial opportunities in low Earth orbit. Expedition 74 is part of that journey.”",
-      "published": "2026-12-02T20:22:56+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg",
-      "title_fr": "Expédition 74 L'équipage réfléchit à la mission, les équipes d'honneur sur Terre",
-      "summary_fr": "La soirée a commencé par des remarques de la directrice de Johnson Vanessa Wyche, de la directrice des opérations de vol Norm Knight, de Dana Weigel, directrice du programme d'orbite de la basse Terre, de David Kelley, responsable des relations avec les employés de Johnson, et de William Harris, président et chef de la direction de Space Center Houston. Depuis plus de 26 ans, les gens vivent et travaillent sans cesse à bord de la Station Spatiale Internationale, a déclaré Wyche, ce laboratoire extraordinaire a permis des découvertes impossibles sur Terre, nous a préparés à des missions de longue durée, et a élargi les opportunités commerciales en basse orbite terrestre. L'expédition 74 fait partie de ce voyage."
     },
     {
       "title": "Approach Above Africa",
