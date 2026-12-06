@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-06T01:40:46.967284+00:00",
+  "updated_at": "2026-12-06T13:28:19.924882+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
+      "published": "2026-12-06T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 6: Parker: Sons du vent solaire",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Pour visualiser cette vidéo, veuillez activer JavaScript, et envisager de mettre à jour vers un navigateur Web qui prend en charge la vidéo HTML5"
+    },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
@@ -100,16 +110,6 @@
       "image": "https://science.nasa.gov/wp-content/uploads/2013/08/elegant-figures_evapotranspiration_yellow_blue_618.jpg",
       "title_fr": "Pixels & Parcs – Gestion de l'eau avec Landsat",
       "summary_fr": "Quand l'eau est rare, savoir exactement comment elle a été utilisée peut faire toute la différence. Au Nouveau-Mexique, l'un des États les plus secs des États-Unis, le bureau de l'ingénieur d'État de l'État s'est associé à la NASA pour apporter un demi-siècle de données satellitaires Landsat à ce défi — construire l'outil Water ET Reporting Tool: un système qui permet aux gestionnaires de l'eau de retirer n'importe quelle parcelle de terre et de voir exactement combien d'eau a été utilisée, mois par mois, pour remonter aux années 1980. Ce qui a pris des semaines de travail de détective prend maintenant une fraction du temps — aider à protéger l'agriculture, réduire les risques de feux de forêt, et veiller à ce que dans un endroit où chaque chute compte, les décisions soient prises avec la meilleure information possible."
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "source": "NASA",
-      "summary": "When it launched roughly five years ago, NASA’s Hybrid Thermally Efficient Core ( HyTEC ) project reflected the agency’s goal of working at the cutting-edge of aviation research to solve technological challenges that industry might not take on without a partner, integrating new technologies into American aerospace as fast as possible. For HyTEC, the agency teamed up with commercial partners Pratt and Whitney and GE Aerospace. The arrangement allowed NASA to combine its expertise and world-class test facilities with its private partners’ innovative approaches and resources to make the next generation of airliner engines more fuel efficient, durable, and compact.",
-      "published": "2026-12-03T18:00:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-03146.jpg",
-      "title_fr": "Première partie du succès du projet hybride Jet Engine de la NASA",
-      "summary_fr": "Lorsqu'il a été lancé il y a environ cinq ans, le projet HyTEC (HyTEC) Hy Hybrid Thermally Efficiency Core (HyTEC) a reflété l'objectif de l'agence de travailler à la pointe de la recherche aéronautique pour résoudre les défis technologiques que l'industrie pourrait ne pas relever sans un partenaire, intégrant les nouvelles technologies dans l'aérospatiale américaine le plus rapidement possible. Pour HyTEC, l'agence a fait équipe avec ses partenaires commerciaux Pratt et Whitney et GE Aerospace. Cet arrangement a permis à la NASA de combiner son expertise et des installations d'essai de calibre mondial avec ses partenaires privés."
     },
     {
       "title": "Astronaut Installs IROSA",
