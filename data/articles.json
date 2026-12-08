@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-07T21:51:44.210330+00:00",
+  "updated_at": "2026-12-08T10:54:48.264270+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How do stars form and die? To help answer this question, NASA 's new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman's image captures a wide field that includes Carina's Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 20",
+      "published": "2026-12-08T08:16:43+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1024&h=637&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 8 – Complexe de nébuleuses Carina du télescope spatial romain",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Comment les étoiles se forment et meurent-elles ? Pour répondre à cette question, le nouveau télescope spatial romain Nancy Grace de la NASA a été déployé à l'image d'un des quartiers stellaires les plus fréquentés visibles de la Terre : le complexe de nébuleuses Carina. L'image en vedette est l'une des premières prises par le nouveau télescope romain et révèle des détails inédits dans des gaz brillants et des poussières sombres près de jeunes étoiles. L'image de Roman capture un large champ qui inclut les falaises cosmiques de Carina de formation d'étoiles sur la droite inférieure de la bulle centrale, illustrée en 20"
+    },
+    {
+      "title": "NASA's Roman Space Telescope First Images Revealed",
+      "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+      "source": "NASA Images",
+      "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+      "published": "2026-12-07T23:13:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+      "title_fr": "Les premières images du télescope spatial romain de la NASA sont révélées",
+      "summary_fr": "La NASA dévoile les premières images du télescope spatial romain Nancy Grace lors de la réunion annuelle de l'American Geophysical Union (AGU) en 2026, la première conférence sur les sciences de la Terre et de l'espace, au Moscone Center de San Francisco, en Californie."
+    },
+    {
+      "title": "NASA’s Roman Space Telescope First Images Revealed",
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "source": "NASA",
+      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in our own Milky Way. Roman will look at billions of cosmic objects to explore how planets, stars, and galaxies form and develop over time. The data it gathers will help settle essential questions in the areas of dark energy, exoplanets, and infrared astrophysics.",
+      "published": "2026-12-07T23:12:16+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+      "title_fr": "Les premières images du télescope spatial romain de la NASA",
+      "summary_fr": "Jared Isaacman, administrateur de la NASA, présente l'une des premières images du télescope spatial romain Nancy Grace de la NASA au public de l'American Geophysical Union (AGU) en ce 7 décembre 2026, photo. L'image d'un milliard de pixels de la Nebula de Carina montre comment Roman peut obtenir certaines des vues les plus grandes et les plus détaillées encore des scènes célestes dans notre propre Voie lactée. Roman examinera des milliards d'objets cosmiques pour explorer comment les planètes, les étoiles et les galaxies se forment et se développent au fil du temps. Les données recueillies aideront à résoudre des questions essentielles dans les domaines de l'énergie noire, des exoplanètes et de l'astrophysique infrarouge."
+    },
     {
       "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
       "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
@@ -80,26 +110,6 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg?w=1024&fit=clip",
       "title_fr": "NASA's Roman voit Stellar Melting Pot dans Carina Nebula Complex",
       "summary_fr": "Nancy Grace Roman Space Telescope révèle la plus grande vue en haute résolution du complexe de nébuleuses de Carina, qui forme des étoiles. Cette nouvelle image panoramique, publiée pour la première fois lundi, regorge de millions d'étoiles, dont beaucoup dans presque toutes les étapes de l'évolution stellaire. Les étoiles sont les éléments constitutifs de tout, a déclaré Tiffany Meshkat, un astronome travaillant sur l'équipe de mise en service romaine à Caltech/IPAC à Pasadena, en Californie. Leur formation et leur destruction influencent tout autour d'eux. Lorsque nous étudions l'évolution stellaire, nous pouvons recueillir des indices sur des choses comme comment les trous noirs se forment, d'où viennent différents éléments, et comment les étoiles créent ou empêchent"
-    },
-    {
-      "title": "Satellites in the Thermosphere",
-      "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-      "source": "NASA",
-      "summary": "Scientific consulting by: Slava Merkin , Wenbin Wang , Nikhil Rao , Michael Wiltberger , and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched up in waves that reached Earth starting May 10, creating a long-lasting geomagnetic storm that reached a rating of G5 — the highest level on the geomagnetic storm scale, and one that hasn’t been seen since 2003.",
-      "published": "2026-12-07T17:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005696/tiegcmSats_11-18-2026a_ThermosphereWithSatellites_sunFX.03640_thumb.jpg?w=1024&h=576&fit=clip",
-      "title_fr": "Satellites dans la thermosphère",
-      "summary_fr": "Scientific consulting by: Slava Merkin , Wenbin Wang , Nikhil Rao , Michael Wiltberger , et Katherine Garcia-Sage Du 7 au 11 mai 2024, de multiples éruptions solaires fortes et au moins sept éjections de masse coronales (ECM) ont envahi la Terre. En voyageant à des vitesses allant jusqu'à 3 millions de mi/h, les CME se sont emparés d'ondes qui ont atteint la Terre à partir du 10 mai, créant une tempête géomagnétique de longue durée qui a atteint une cote de G5 — le niveau le plus élevé sur l'échelle géomagnétique de tempête, et qui n'a pas été vu depuis 2003."
-    },
-    {
-      "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-      "url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
-      "source": "NASA",
-      "summary": "Scientific consulting by: Slava Merkin , Wenbin Wang , Nikhil Rao , Michael Wiltberger , and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched up in waves that reached Earth starting May 10, creating a long-lasting geomagnetic storm that reached a rating of G5 — the highest level on the geomagnetic storm scale, and one that hasn’t been seen since 2003.",
-      "published": "2026-12-07T17:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005600/a005695/tiegcm_11-17-2026a_MagnetoThermoIono_sunFX.01500_thumb.jpg?w=1024&h=576&fit=clip",
-      "title_fr": "L'ionosphère et la thermosphère répondent à la tempête solaire de mai 2024",
-      "summary_fr": "Scientific consulting by: Slava Merkin , Wenbin Wang , Nikhil Rao , Michael Wiltberger , et Katherine Garcia-Sage Du 7 au 11 mai 2024, de multiples éruptions solaires fortes et au moins sept éjections de masse coronales (ECM) ont envahi la Terre. En voyageant à des vitesses allant jusqu'à 3 millions de mi/h, les CME se sont emparés d'ondes qui ont atteint la Terre à partir du 10 mai, créant une tempête géomagnétique de longue durée qui a atteint une cote de G5 — le niveau le plus élevé sur l'échelle géomagnétique de tempête, et qui n'a pas été vu depuis 2003."
     },
     {
       "title": "Artemis III Crew Inspects Orion",
@@ -688,16 +698,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55459350878-2e1468b664-o.png",
       "title_fr": "Poussière et eau en Sagittaire A*",
       "summary_fr": "Grâce au télescope spatial James Webb, une équipe internationale d'astronomes a découvert que la poussière et l'eau peuvent se former et survivre étonnamment près du trou noir supermassif au centre de notre galaxie de la Voie lactée."
-    },
-    {
-      "title": "Artemis II Crew at NASA Marshall",
-      "url": "https://www.nasa.gov/image-detail/msfc-09012026-artemis-ii-crew-visit-at-msfc-1orig/",
-      "source": "NASA Images",
-      "summary": "The crew of NASA’s Artemis II mission visited NASA’s Marshall Space Flight Center in Huntsville, Alabama on Sept. 1, 2026.",
-      "published": "2026-09-09T15:32:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/msfc-09012026-artemis-ii-crew-visit-at-msfc-1orig.jpg",
-      "title_fr": "Équipe Artemis II à la NASA Marshall",
-      "summary_fr": "L'équipage de la mission Artemis II de la NASA a visité le centre de vol spatial Marshall de la NASA à Huntsville, en Alabama, le 1er septembre 2026."
     }
   ],
   "sources": [
