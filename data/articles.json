@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-08T23:31:39.631784+00:00",
+  "updated_at": "2026-12-09T11:18:18.105554+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
+      "published": "2026-12-09T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=1024&h=512&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 9 – Gaia découvre des milliers d'exoplanètes potentiels",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Pour visualiser cette vidéo, veuillez activer JavaScript, et envisager de mettre à jour vers un navigateur Web qui prend en charge la vidéo HTML5"
+    },
+    {
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "source": "NASA",
+      "summary": "As unusually severe fires charred rainforests in Brazil’s Santarém region in western Pará during the 2026 dry season, NASA scientists supplemented key fire-monitoring systems by searching for hidden fires. By scrutinizing satellite data, they located tens of thousands of “candidate” fires that are smaller, cooler, and harder to identify than those reported by automated detection systems. Satellite fire-detection systems give firefighters, land managers, and researchers a near-real-time view of where fires are burning. One key tool is NASA’s Fire Information for Resource Management System (FIRMS), a platform for accessing and distributing active fire detections from NASA and NOAA satellites. ",
+      "published": "2026-12-09T05:01:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandidatefiresviirsonly_virs_20261023_th.jpg?w=1024&h=682&fit=clip",
+      "title_fr": "Chasse aux feux cachés en Amazonie",
+      "summary_fr": "À titre d'incendies particulièrement graves dans la région de Santarém au Brésil, dans l'ouest du Pará pendant la saison sèche de 2026, les scientifiques de la NASA ont complété les principaux systèmes de surveillance des incendies en cherchant des feux cachés. En examinant les données satellitaires, ils ont localisé des dizaines de milliers d'incendies de type «candidate» qui sont plus petits, plus frais et plus difficiles à identifier que ceux signalés par les systèmes de détection automatisés. Les systèmes satellitaires de détection des incendies donnent aux pompiers, aux gestionnaires fonciers et aux chercheurs une vue en temps quasi réel de l'endroit où les incendies brûlent. L'un des outils clés est le système d'information sur les incendies de la NASA (FIRMS), une plate-forme d'accès et de distribution des détecteurs d'incendie actifs des satellites de la NASA et de la NOAA."
+    },
+    {
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "source": "NASA",
+      "summary": "In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, Perseverance gave the rover team several close looks at the outcrop. The camera zoomed in to capture full-color photos of just a few centimeters of rock at a time. The fine details in these photos revealed a strange texture in some of the rock grains. These textured areas were small, about the size of a fingernail, and contained even smaller stripes.",
+      "published": "2026-12-09T02:03:37+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1010&h=1024&fit=clip",
+      "title_fr": "Mise à jour de la persévérance : lorsque vous entendez Hoofbeats, pensez...",
+      "summary_fr": "En mars de cette année, Perseverance a découvert des rayures sur plusieurs petits grains exposés sur l'affleurement d'Arathusa. À l'époque, le rover enquêtait sur Arathusa dans le cadre de son exploration de l'ensemble de la région du lac de Charmes. En utilisant son Micro-Imageur à distance, Perseverance a donné à l'équipe de rover plusieurs regards de près sur l'affleurement. L'appareil photo a zoomé pour capturer des photos en couleur de quelques centimètres de roche à la fois. Les détails de ces photos révèlent une texture étrange dans certains grains de roche. Ces zones texturées étaient petites, environ la taille d'un ongle, et contenaient des bandes encore plus petites."
+    },
     {
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
       "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
@@ -70,36 +100,6 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1024&h=791&fit=clip",
       "title_fr": "Persévérance Captures Fermeture de l'impact Breccia",
       "summary_fr": "Le 4 octobre 2026, le rover de la NASA Perseverance Mars a capturé cette vue rapprochée d'une cible rocheuse surnommée « Matotini » le 1 999e jour martien de la mission. L'image a été prise par la caméra WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) montée sur la tourelle à l'extrémité du bras robotisé de 2 mètres de long. Le gros plan révèle des textures de brucie d'impact et de fonte à travers la surface rugueuse et poussiéreuse de Mafotini, où des fragments de roches anguleuses de couleur claire et foncée, appelés clasts, sont intégrés dans une matrice brun rougeâtre à grain plus fin. Les brécias d'impact et les roches de fusion se forment lorsque la météoroïde ou l'astéroïde frappe la rupture, la chaleur et la fusion de roches préexistantes, Wel"
-    },
-    {
-      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-      "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-      "source": "NASA",
-      "summary": "NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long (2-meter-long) robotic arm. Before imaging the target, Perseverance used an abrading bit to grind away the dusty, weathered outer layer, exposing a circular patch of fresh interior rock roughly 2 inches (5 centimeters) across.",
-      "published": "2026-12-08T17:49:08+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1024&h=791&fit=clip",
-      "title_fr": "Persévérance: Gros plan de l'abrasion",
-      "summary_fr": "Le rover de la NASA Perseverance Mars a capté cette vue rapprochée d'un patch d'abrasion rock surnommé \"Pumbe\" le 17 octobre 2026, le 2 011e jour martien, ou sol, de la mission. L'image a été prise par la caméra WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) montée sur la tourelle à l'extrémité du bras robotisé de 2 mètres de long. Avant d'imagerier la cible, Perseverance a utilisé un morceau d'abrasion pour broyer la couche extérieure poussiéreuse et usée, exposant un patch circulaire de roche intérieure fraîche d'environ 2 pouces (5 centimètres) à travers."
-    },
-    {
-      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-      "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-      "source": "NASA",
-      "summary": "Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios — a primary and a backup — mounted inside the rover’s protective chassis. Designed for Mars landers and rovers with size, mass, and power restrictions, Electra-Lite is a streamlined version of the larger Electra UHF transceivers carried aboard Mars relay orbiters, starting with NASA’s Mars Reconnaissance Orbiter. On the Red Planet, Perseverance uses th",
-      "published": "2026-12-08T17:48:26+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg?w=1024&h=768&fit=clip",
-      "title_fr": "Les techniciens préparent la radio Electra-Lite pour la NASA Perseverance",
-      "summary_fr": "Les techniciens de salle propre nettoient et inspectent un émetteur-récepteur radio Electra-Lite UHF le 6 décembre 2018, lors des préparatifs préalables au lancement du rover de la NASA Perseverance Mars. Mesurant environ 8 par 5,2 par 4,3 pouces (20,3 par 13,1 par 10,8 centimètres) et pesant environ 6,6 livres (3 kilogrammes), l'unité compacte de couleur or est l'une des deux radios Electra-Lite — une primaire et une sauvegarde — montées à l'intérieur du châssis protecteur du rover. Conçu pour les atterrisseurs et les rovers de Mars avec des restrictions de taille, de masse et de puissance, Electra-Lite est une version simplifiée des plus grands émetteurs-récepteurs UHF d'Electra transportés à bord des orbites de relais Mars, en commençant par l'Orbiter de reconnaissance Mars de la NASA. Sur la planète rouge, Persévérance utilise"
-    },
-    {
-      "title": "Perseverance Captures a Record-Breaking Drive",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-      "source": "NASA",
-      "summary": "NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from 2004 to 2018. Perseverance reached the mark on the 2,006th Martian day, or sol, of its mission, covering in 5½ years a distance that took Opportunity almost 15 years to achieve. The images that make up the video were captured by one of the rover’s navigation cameras. The video, which documents that day's drive of about 300 feet (91 meters), was speeded up",
-      "published": "2026-12-08T17:47:41+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1024&h=586&fit=clip",
-      "title_fr": "Persévérance capte un disque de rupture",
-      "summary_fr": "La NASA Perseverance Mars rover a capturé ce film montrant le paysage où il a mis le record pour la plus grande distance jamais parcourue sur un autre monde. Le rover a atteint une distance de 28,10 milles (45,22 kilomètres) le 11 octobre 2026, éclipsant le record de 28,06 milles (45,16 kilomètres) établi par le rover Opportunity de la NASA, qui a exploré Mars de 2004 à 2018. La persévérance a atteint la marque au 2 006e jour martien, ou sol, de sa mission, couvrant en 5 ans et demi une distance qui a pris Opportunity presque 15 ans pour atteindre. Les images qui composent la vidéo ont été capturées par l'une des caméras de navigation du rover. La vidéo, qui documente le lecteur de ce jour d'environ 300 pieds (91 mètres), a été accélérée"
     },
     {
       "title": "NASA's Roman Space Telescope First Images Revealed",
