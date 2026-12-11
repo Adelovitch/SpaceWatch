@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-10T19:40:26.663972+00:00",
+  "updated_at": "2026-12-11T10:14:06.262126+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "published": "2026-12-11T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=1024&h=676&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 11 – Galaxies dans la Fournaise",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel."
+    },
+    {
+      "title": "Twin Cyclones, Opposite Spin",
+      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "source": "NASA",
+      "summary": "In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. The storms are centered in the scene, which was acquired as the satellite passed over at 08:30 Universal Time. Note that parts of two other satellite passes, captured before and after this one (to the east and west of the storm scene), are also visible.",
+      "published": "2026-12-11T05:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip",
+      "summary_fr": "En décembre 2026, deux cyclones tropicaux se sont écrasés côte à côte en images proches de l'océan Indien. Kaani, au nord de l'équateur, tournait dans le sens inverse des aiguilles d'une montre, tandis que Bertrand, au sud de la ligne imaginaire, filait dans le sens des aiguilles d'une montre. La VIIRS (Visible Infrared Imaging Radiometer Suite) du satellite NOAA-20 a capturé cette image le 10 décembre 2026. Les tempêtes sont centrées sur la scène, qui a été acquise lorsque le satellite est passé à 08:30 Temps Universel. Notez que des parties de deux autres passages satellites, capturés avant et après celui-ci (à l'est et à l'ouest de la scène de tempête), sont également visibles."
+    },
+    {
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+      "source": "NASA",
+      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
+      "published": "2026-12-10T22:55:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip",
+      "title_fr": "Plus de 1000 volontaires de la NASA ont co-autorisé des documents scientifiques",
+      "summary_fr": "Après un décompte récent, la NASA est fière de signaler que plus de 1000 personnes qui se sont portées volontaires pour des projets scientifiques de la NASA ont co-écrit des articles de recherche évalués par des pairs avec des scientifiques de ces équipes de projet. Trente d'entre eux ont des volontaires comme premiers auteurs! Ces volontaires ont fait des contributions incroyables comme: Et tous ont vu leur passion et [...]"
+    },
     {
       "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
       "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
@@ -52,6 +81,16 @@
       "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Une mission, deux vaisseaux spatiaux indépendants. Après huit ans de voyage à travers le système solaire intérieur et une séquence de manœuvres d'arrivée d'un mois, la mission ESA/JAXA BepiColombo dispose désormais de deux orbiteurs à Mercure. L'Agence Spatiale Européenne, Mercury Planetary Orbiter (MPO) et l'Agence d'Exploration Aérospatiale du Japon, Mio orbiter se sont séparés les uns des autres dans la nuit du 9 décembre 2026."
     },
     {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "source": "ESA Science",
+      "summary": "is your current language. Based on your location, would you like to switch to ? BepiColombo is a world-class science mission led by the European Space Agency ( ESA ) in close collaboration with the Japan Aerospace Exploration Agency ( JAXA ). It will be the first mission to orbit Mercury with two spacecraft, with ESA’s Mercury Planetary Orbiter ( MPO ) and JAXA’s Mercury Magnetospheric Orbiter ( Mio ) orbiting the planet at the same time.",
+      "published": "2026-12-10T09:00:00+00:00",
+      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+      "title_fr": "Dernières mises à jour: BepiColombo arrive à Mercury",
+      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? BepiColombo est une mission scientifique de classe mondiale dirigée par l'Agence spatiale européenne ( ESA ) en étroite collaboration avec l'Agence japonaise d'exploration aérospatiale ( JAXA ). Il s'agira de la première mission d'orbiter Mercure avec deux engins spatiaux, avec l'ESA ( Mercury Planetary Orbiter) ( MPO ) et JAXA ( Mercury Magnetospheric Orbiter ( Mio ) orbitant la planète en même temps."
+    },
+    {
       "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
       "source": "NASA",
@@ -92,36 +131,6 @@
       "summary_fr": "Le prix Moon Base Transportation Engineering Support (TENS) est une commande de travail à prix fixe et de niveau d'effort en vertu du contrat One Acquisition Solution for Integrated Services Plus de la U.S. General Services Administration. L'ordre de tâches a une valeur potentielle totale d'environ 45,8 millions de dollars. La période de base s'étend du lundi 4 janvier au 30 septembre 2027. Si la NASA exerce les quatre options d'un an et la dernière option de deux mois, les travaux se poursuivront jusqu'au 29 novembre 2031. Dans le cadre du TENS, les ingénieurs de la NASA Kennedy analyseront de façon indépendante les performances des engins spatiaux commerciaux et de leur cargaison pendant le lancement et le vol. Ils examineront la conception et l'essai des engins spatiaux."
     },
     {
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-      "source": "NASA",
-      "summary": "With a historically strong El Niño this winter, many people may have questions about their local weather outlook: Will it be rainier than normal in three weeks? How much will it cost to heat my home this year? NASA's newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge. While 10-day weather forecasts and long-term climate projections are common tools, less known is the forecast window spanning a few weeks to months out. This mid-range period is important for decisions ranging from agriculture and energy demand to infrastructure planning and insurance, but it's so difficult to predict that meteorolog",
-      "published": "2026-12-09T20:41:16+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast.jpg?w=1024&h=569&fit=clip",
-      "title_fr": "La NASA améliore les modèles météorologiques pour les semaines, les mois à venir",
-      "summary_fr": "Avec un El Niño historiquement fort cet hiver, beaucoup de gens peuvent avoir des questions sur leur météo locale: Sera-t-il plus pluvieux que la normale dans trois semaines ? Combien ça coûtera de chauffer ma maison cette année ? Le nouveau système de modélisation de la NASA utilise des observations par satellite et un modèle atmosphère-océan de pointe pour aider à combler une lacune dans nos connaissances météorologiques. Bien que les prévisions météorologiques de 10 jours et les projections climatiques à long terme soient des outils communs, la fenêtre des prévisions est moins connue pendant quelques semaines à plusieurs mois. Cette période intermédiaire est importante pour les décisions allant de l'agriculture et de la demande d'énergie à la planification des infrastructures et des assurances, mais il est si difficile de prédire que le météorologue"
-    },
-    {
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "source": "NASA",
-      "summary": "The short stack consists of the core stage and twin solid rocket boosters without an upper stage or Orion spacecraft. NASA is targeting rollout no earlier than Monday, Dec. 28. During rollout, the rocket will travel from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. Media can capture imagery of the rocket during rollout and cover tanking test activities. Credentialing is open to United States media. The application deadline is 11:59 p.m. EST, Tuesday, Dec. 15. All accreditation requests must be submitted online at:",
-      "published": "2026-12-09T19:47:42+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
-      "title_fr": "La NASA invite les médias à l'essai d'embout court Artemis III",
-      "summary_fr": "La pile courte se compose de l'étage central et de deux boosters de fusée solide sans étage supérieur ou vaisseau spatial Orion. La NASA cible le déploiement au plus tôt lundi 28 décembre. Pendant le déploiement, la fusée ira de Kennedys Vehicle Assembly Building à Launch Pad 39B. Les médias peuvent capturer des images de la fusée lors des essais de déploiement et de mise à couvert. La crédibilité est ouverte aux médias américains. La date limite pour présenter une demande est 23 h 59 HNE, mardi 15 décembre. Toutes les demandes d'accréditation doivent être soumises en ligne à l'adresse suivante :"
-    },
-    {
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "source": "NASA",
-      "summary": "These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe was about 2 billion years old. The system containing these close black holes is called MG B2016+112. These results are published in two related papers in The Astrophysical Journal and The Astrophysical Journal Letters: one focused on Chandra data , and the other concentrated on data taken by the Very Large Telescope’s Multi Unit Spectroscopic Explorer (MUSE) .",
-      "published": "2026-12-09T19:46:11+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn_illus_labeled.jpg?w=1024&h=682&fit=clip",
-      "title_fr": "NASA. Chandra confirme une paire de trous noirs éraflants",
-      "summary_fr": "Ces géants cosmiques semblent être à seulement 570 années-lumière, qui est la plus petite séparation de toute paire confirmée de trous noirs à sa distance, quand l'univers avait environ 2 milliards d'années. Le système contenant ces trous noirs proches s'appelle MG B2016+112. Ces résultats sont publiés dans deux articles connexes dans The Astrophysical Journal et The Astrophysical Journal Letters: l'un axé sur les données Chandra, et l'autre axé sur les données prises par l'Explorateur spectroscopique multi-unité de très grand télescope (MUSE)."
-    },
-    {
       "title": "A Colorful View from the International Space Station",
       "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
       "source": "NASA Images",
@@ -140,16 +149,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
       "title_fr": "Webb's Near-infrared View Faits saillants Heavyweight Stars",
       "summary_fr": "Le panorama misty révélé dans la dernière image ESA/Webb du mois nous vient de la Nebula Carina, à 7 500 années-lumière de la constellation éponyme Carina (le Keel)."
-    },
-    {
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? BepiColombo is a world-class science mission led by the European Space Agency ( ESA ) in close collaboration with the Japan Aerospace Exploration Agency ( JAXA ). It will be the first mission to orbit Mercury with two spacecraft, with ESA’s Mercury Planetary Orbiter ( MPO ) and JAXA’s Mercury Magnetospheric Orbiter ( Mio ) orbiting the planet at the same time.",
-      "published": "2026-12-09T17:00:00+00:00",
-      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-      "title_fr": "Dernières mises à jour: BepiColombo arrive à Mercury",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? BepiColombo est une mission scientifique de classe mondiale dirigée par l'Agence spatiale européenne ( ESA ) en étroite collaboration avec l'Agence japonaise d'exploration aérospatiale ( JAXA ). Il s'agira de la première mission d'orbiter Mercure avec deux engins spatiaux, avec l'ESA ( Mercury Planetary Orbiter) ( MPO ) et JAXA ( Mercury Magnetospheric Orbiter ( Mio ) orbitant la planète en même temps."
     },
     {
       "title": "First images from Roman space telescope unveiled",
