@@ -1,44 +1,114 @@
 {
-  "updated_at": "2026-12-11T10:14:06.262126+00:00",
+  "updated_at": "2026-12-12T05:51:45.267434+00:00",
   "articles": [
     {
-      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
       "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "published": "2026-12-11T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=1024&h=676&fit=clip",
-      "title_fr": "APOD: 2026 Décembre 11 – Galaxies dans la Fournaise",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel."
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked , its perihelion or closest approach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid's rapid motion agains",
+      "published": "2026-12-12T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1024&h=694&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 12 – Phaethon",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: Sur la base de son orbite bien mesurée, 3200 Phaethon (sounds comme FAY-eh-thon) est reconnu comme la source du flux météoroïde responsable de la douche Geminid Meteor annuelle. Même si la plupart des parents de la pluie de météorites sont des comètes, 3200 Phaethon est un astéroïde proche de la Terre connu et étroitement suivi avec une période orbitale de 1,4 an. Rocky et baigné au soleil, son périhélion ou son approche la plus proche du Soleil est bien à l'intérieur de l'orbite de la planète la plus intérieure Mercure. Dans ce champ de vision télescopique, le mouvement rapide de l'astéroïde reprend"
     },
     {
-      "title": "Twin Cyclones, Opposite Spin",
-      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "title": "Historical Wind Tunnel Gallery",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
       "source": "NASA",
-      "summary": "In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. The storms are centered in the scene, which was acquired as the satellite passed over at 08:30 Universal Time. Note that parts of two other satellite passes, captured before and after this one (to the east and west of the storm scene), are also visible.",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip",
-      "summary_fr": "En décembre 2026, deux cyclones tropicaux se sont écrasés côte à côte en images proches de l'océan Indien. Kaani, au nord de l'équateur, tournait dans le sens inverse des aiguilles d'une montre, tandis que Bertrand, au sud de la ligne imaginaire, filait dans le sens des aiguilles d'une montre. La VIIRS (Visible Infrared Imaging Radiometer Suite) du satellite NOAA-20 a capturé cette image le 10 décembre 2026. Les tempêtes sont centrées sur la scène, qui a été acquise lorsque le satellite est passé à 08:30 Temps Universel. Notez que des parties de deux autres passages satellites, capturés avant et après celui-ci (à l'est et à l'ouest de la scène de tempête), sont également visibles."
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+      "published": "2026-12-11T19:22:28+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg",
+      "title_fr": "Galerie historique du tunnel éolien",
+      "summary_fr": "GUIDE DE L'AÉRONAUTIQUE Comme une fonctionnalité supplémentaire pour le guide des tunnels éoliens débutant, nous avons inclus une galerie de photos de tunnels éoliens. Ce sont des photographies historiques de tunnels éoliens actuellement utilisés par la NASA. Galerie historique du tunnel éolien Tunnels éoliens construits par des étudiants Wright Memorial Tunnel Gallery Kirkwood High School Tunnel éolien Sous la direction de [...]"
     },
     {
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+      "title": "Basic Object Motion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
       "source": "NASA",
-      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
-      "published": "2026-12-10T22:55:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip",
-      "title_fr": "Plus de 1000 volontaires de la NASA ont co-autorisé des documents scientifiques",
-      "summary_fr": "Après un décompte récent, la NASA est fière de signaler que plus de 1000 personnes qui se sont portées volontaires pour des projets scientifiques de la NASA ont co-écrit des articles de recherche évalués par des pairs avec des scientifiques de ces équipes de projet. Trente d'entre eux ont des volontaires comme premiers auteurs! Ces volontaires ont fait des contributions incroyables comme: Et tous ont vu leur passion et [...]"
+      "summary": "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another. And an object rotates, or changes its attitude . In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces). The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To unders",
+      "published": "2026-12-11T17:05:34+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
+      "title_fr": "Motion d'objet de base",
+      "summary_fr": "Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets se déplacent dans ce domaine de deux façons. Un objet traduit, ou modifie l'emplacement, d'un point à l'autre. Et un objet tourne, ou change son attitude. En général, le mouvement de tout objet implique à la fois la traduction et la rotation. Les traductions sont en réponse directe aux forces extérieures. Les rotations sont en réponse directe aux couples ou aux moments extérieurs (forces de balayage). Le mouvement d'un aéronef est particulièrement complexe parce que les rotations et les traductions sont couplées; une rotation affecte l'ampleur et la direction des forces aérodynamiques qui affectent la traduction. Sous"
     },
     {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "title": "Motion of Free Falling Object",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
       "source": "NASA",
-      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the Moon or Mars. From self-assembling structures to welding in space, the Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research sponsored by the agency and the International Space Station National Laboratory to explor",
-      "published": "2026-12-10T16:30:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
-      "title_fr": "La recherche sur la station spatiale de la NASA avance sur la future lune, l'infrastructure de Mars",
-      "summary_fr": "Amener les humains à la Lune et à Mars est un défi. Rester là est un autre, exigeant de nouvelles façons de construire des habitats, de fabriquer des matériaux et de réparer des équipements loin de la Terre. La Station Spatiale Internationale fournit un environnement unique pour tester la technologie en dehors de la Terre gravité et atmosphère protectrice, aidant à faire progresser les outils et les capacités que les futurs explorateurs devront construire et maintenir l'infrastructure à la surface de la Lune ou de Mars. Du montage automatique à la soudure dans l'espace, la mission Northrop Grumman Commercial ReSupply Services 25 pour la NASA a récemment livré de nouvelles recherches parrainées par l'agence et le Laboratoire National de la Station Spatiale Internationale à Explor"
+      "summary": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. The acceleration is constant and equal to the gravitational acceleration g which is 9.8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner. Knowing the acceleration, we ca",
+      "published": "2026-12-11T17:04:57+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
+      "title_fr": "Motion de chute libre",
+      "summary_fr": "Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. Un objet qui se déplace seulement à cause de l'action de la gravité est dit être la chute libre et son mouvement est décrit par la deuxième loi de Newton. Avec l'algèbre nous pouvons résoudre pour l'accélération d'un objet de chute libre. L'accélération est constante et égale à l'accélération gravitationnelle g qui est de 9,8 mètres par seconde carrée au niveau de la mer sur la Terre. Le poids, la taille et la forme de l'objet ne sont pas un facteur dans la description d'une chute libre. Dans un vide, une balle de plage tombe avec la même accélération qu'un avion de ligne. Connaissant l'accélération, nous ca"
+    },
+    {
+      "title": "Free Fall without Air Resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "source": "NASA",
+      "summary": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g : the value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be free falling . If the object falls through the atmosphere, there is an additional drag force acting on ",
+      "published": "2026-12-11T17:04:40+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
+      "title_fr": "Chute libre sans résistance à l'air",
+      "summary_fr": "Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. L'équation de poids définit le poids W comme étant égal à la masse de l'objet m fois l'accélération gravitationnelle g : la valeur de g est de 9,8 mètres par seconde carrée sur la surface de la terre. L'accélération gravitationnelle g diminue avec le carré de la distance du centre de la terre. Mais pour de nombreux problèmes pratiques, nous pouvons supposer que ce facteur est constant. Un objet qui se déplace à cause de l'action de la gravité seule est dit être la chute libre. Si l'objet tombe dans l'atmosphère, il y a une force de traînée supplémentaire agissant sur"
+    },
+    {
+      "title": "Falling Object with Air Resistance",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "source": "NASA",
+      "summary": "An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g : The value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on t",
+      "published": "2026-12-11T17:04:24+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
+      "title_fr": "Objet en chute avec résistance à l'air",
+      "summary_fr": "Un objet qui tombe dans l'atmosphère est soumis à deux forces extérieures. La première force est la force gravitationnelle, exprimée en poids de l'objet, et la seconde force est la traînée aérodynamique de l'objet. L'équation de poids définit le poids W comme étant égal à la masse m de l'objet multipliée par l'accélération gravitationnelle g : La valeur de g est de 9,8 mètres par seconde carrée sur la surface de la terre. L'accélération gravitationnelle diminue avec le carré de la distance du centre de la terre. Mais pour la plupart des problèmes pratiques dans l'atmosphère, nous pouvons supposer que ce facteur est constant. Si l'objet tombait dans un vide, ce serait la seule force agissant sur t"
+    },
+    {
+      "title": "Aircraft Motion – Newton’s first law",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "source": "NASA",
+      "summary": "Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition of inertia . The key point here is that if there is no net force resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.",
+      "published": "2026-12-11T17:03:30+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
+      "title_fr": "Motion d'aéronef – Newton, première loi",
+      "summary_fr": "Sir Isaac Newton a présenté pour la première fois ses trois lois de mouvement dans la Principia Mathematica Philosophiae Naturalis en 1686. Sa première loi stipule que chaque objet reste au repos ou en mouvement uniforme en ligne droite, à moins d'être contraint de changer d'état par l'action d'une force extérieure. Ceci est normalement considéré comme la définition de l'inertie . Le point clé ici est que s'il n'y a pas de force nette résultant de forces déséquilibrées agissant sur un objet (si toutes les forces externes s'annulent), l'objet maintient une vitesse constante. Si cette vitesse est nulle, l'objet reste au repos. Et si une force externe supplémentaire est appliquée, la vitesse change à cause de la force."
+    },
+    {
+      "title": "Aircraft Translations",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "source": "NASA",
+      "summary": "We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate , or change location , from one point to another. And an object can rotate, or change its attitude . In general, the motion of an object involves both translation and rotation. The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the forces which affect translations.",
+      "published": "2026-12-11T17:03:11+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
+      "title_fr": "Traductions des aéronefs",
+      "summary_fr": "Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets peuvent se déplacer dans ce domaine de deux façons. Un objet peut traduire , ou changer d'emplacement , d'un point à l'autre. Et un objet peut tourner, ou changer son attitude. En général, le mouvement d'un objet implique à la fois la traduction et la rotation. Le mouvement d'un aéronef est particulièrement complexe parce que les rotations et les traductions sont couplées; une rotation affecte l'ampleur et la direction des forces qui affectent les traductions."
+    },
+    {
+      "title": "Airplane Parts and Function",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "source": "NASA",
+      "summary": "This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. For any airplane to fly, one must lift the weight of the airplane itself, the fuel, the passengers, and the cargo. The wings generate most of the lift to hold the plane in the air. To generate lift, the airplane must be pushed through the air. The air resists the motion in the form of aerodynamic drag. Modern airliners us",
+      "published": "2026-12-11T17:02:03+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
+      "title_fr": "Pièces d'avion et fonction",
+      "summary_fr": "Cette page montre les parties d'un avion et leurs fonctions. Les avions sont des appareils de transport conçus pour transporter des personnes et du fret d'un endroit à un autre. Les avions ont plusieurs formes et tailles différentes selon la mission de l'avion. L'avion montré sur cette diapositive est un avion de ligne à turbine qui a été choisi comme avion représentatif. Pour que tout avion vole, il faut soulever le poids de l'avion lui-même, le carburant, les passagers et la cargaison. Les ailes génèrent la plupart de l'ascenseur pour tenir l'avion dans l'air. Pour générer l'ascenseur, l'avion doit être poussé dans l'air. L'air résiste au mouvement sous forme de traînée aérodynamique. Les avions modernes nous"
+    },
+    {
+      "title": "Fuselage",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "source": "NASA",
+      "summary": "The fuselage , or body of the airplane, is a long hollow tube which holds all the pieces of an airplane together. The fuselage is hollow to reduce weight. As with most other parts of the airplane, the shape of the fuselage is normally determined by the mission of the aircraft. A supersonic fighter plane has a very slender, streamlined fuselage to reduce the drag associated with high speed flight. An airliner has a wider fuselage to carry the maximum number of passengers. On an airliner, the pilots sit in a cockpit at the front of the fuselage. Passengers and cargo are carried in the rear of the fuselage and the fuel is usually stored in the wings. For a fighter plane, the cockpit is normally",
+      "published": "2026-12-11T17:01:46+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
+      "summary_fr": "Le fuselage, ou corps de l'avion, est un long tube creux qui retient tous les morceaux d'un avion ensemble. Le fuselage est creux pour réduire le poids. Comme pour la plupart des autres parties de l'avion, la forme du fuselage est normalement déterminée par la mission de l'avion. Un avion de chasse supersonique a un fuselage très mince et simplifié pour réduire la traînée associée au vol à grande vitesse. Un avion de ligne a un fuselage plus large pour transporter le nombre maximum de passagers. Sur un avion de ligne, les pilotes sont assis dans un cockpit à l'avant du fuselage. Les passagers et le fret sont transportés à l'arrière du fuselage et le carburant est habituellement entreposé dans les ailes. Pour un avion de chasse, le cockpit est normalement"
+    },
+    {
+      "title": "Close Black Hole Pair Confirmed by Chandra",
+      "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+      "source": "NASA Images",
+      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
+      "published": "2026-12-11T15:18:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+      "title_fr": "Fermer Paire de trous noirs confirmée par Chandra",
+      "summary_fr": "Selon de nouvelles recherches publiées mercredi, les astronomes ont trouvé des preuves directes de la paire de trous noirs supermassive la plus serrée en orbite dans le jeune univers en utilisant l'Observatoire des rayons X de la NASA."
     },
     {
       "title": "Replica Spacesuit at Embassy of Italy",
@@ -49,26 +119,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
       "title_fr": "Réplique combinaison spatiale à l'ambassade d'Italie",
       "summary_fr": "Une réplique de combinaison spatiale est vue à la Journée italienne de l'espace, mardi 8 décembre 2026 à l'ambassade d'Italie à Washington."
-    },
-    {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "source": "NASA",
-      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base architecture.",
-      "published": "2026-12-10T16:12:40+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-      "title_fr": "Réplique combinaison spatiale à l'ambassade d'Italie",
-      "summary_fr": "Une réplique de combinaison spatiale est vue à la Journée italienne de l'espace à l'ambassade d'Italie à Washington, mardi 8 décembre 2026. L'administrateur de la NASA Jared Isaacman et l'ambassadeur et commissaire spécial Mario Cospito de l'Agence spatiale italienne ont signé un accord pour le module d'habitat multi-usages à l'occasion de l'événement, officialisant le rôle de l'Italie dans le soutien à l'architecture de la base lune de la NASA."
-    },
-    {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "source": "NASA",
-      "summary": "The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center in Hampton, Virginia. More than 100 participants gathered to assess technical progress and coordinate the next steps in developing advanced composite manufacturing technologies. Through the Advanced Composites Consortium, a 22-member public-private partnership that includes NASA, HiCAM is working with industry to develop technologies that could increase production rates for lightweight composite aircraft. These materials can reduce aircraft weight, improve fuel efficiency, and lower operating costs.",
-      "published": "2026-12-10T14:40:16+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg",
-      "title_fr": "Le projet HiCAM fait progresser les technologies de fabrication d'aéronefs",
-      "summary_fr": "Les progrès ont été soulignés lors d'un examen technique et de réunions de groupes de travail tenues du 3 au 5 novembre au Centre de recherche de la NASA à Langley à Hampton, en Virginie. Plus de 100 participants se sont réunis pour évaluer les progrès techniques et coordonner les prochaines étapes du développement de technologies de fabrication composite de pointe. Par l'intermédiaire du Consortium Advanced Composites, un partenariat public-privé de 22 membres qui comprend la NASA, HiCAM travaille avec l'industrie pour développer des technologies qui pourraient augmenter les taux de production des avions composites légers. Ces matériaux peuvent réduire le poids des aéronefs, améliorer l'efficacité énergétique et réduire les coûts d'exploitation."
     },
     {
       "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
@@ -89,46 +139,6 @@
       "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
       "title_fr": "Dernières mises à jour: BepiColombo arrive à Mercury",
       "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? BepiColombo est une mission scientifique de classe mondiale dirigée par l'Agence spatiale européenne ( ESA ) en étroite collaboration avec l'Agence japonaise d'exploration aérospatiale ( JAXA ). Il s'agira de la première mission d'orbiter Mercure avec deux engins spatiaux, avec l'ESA ( Mercury Planetary Orbiter) ( MPO ) et JAXA ( Mercury Magnetospheric Orbiter ( Mio ) orbitant la planète en même temps."
-    },
-    {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: There are 300 million stars in the full resolution version of this image from the Galactic Center . It is one of the first seven images from NASA 's Roman Space Telescope released this week . After its launch in August 30, 2026 , Roman completed its three-month journey to L2, an Earth-Sun Lagrange point . The first images , obtained during its commissioning phase, showcase its remarkable capabilities. For example, Roman will search for exoplanets in two main ways. One is studying how detected stellar light is ",
-      "published": "2026-12-10T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1024&fit=clip",
-      "title_fr": "APOD: 2026 Décembre 10 – Vers le Centre Galactique Romain",
-      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Il y a 300 millions d'étoiles dans la version pleine résolution de cette image du Centre Galactique. C'est l'une des sept premières images du télescope spatial romain de la NASA publiées cette semaine. Après son lancement en août 30, 2026 , Roman a complété son voyage de trois mois à L2, un point Terre-Sun Lagrange . Les premières images, obtenues lors de sa phase de mise en service, présentent ses capacités remarquables. Par exemple, Roman cherchera des exoplanètes de deux façons principales. On étudie comment la lumière stellaire détectée est"
-    },
-    {
-      "title": "A Wet Turnaround for the Four Corners",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "source": "NASA",
-      "summary": "What a difference three months makes. Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from the U.S. Drought Monitor and NASA. About 30% of the area of those four Southwestern states (Arizona, Utah, Colorado, and New Mexico) faced extreme or exceptional drought at the time—the two most intense categories on the Drought Monitor scale . By early December 2026, after a series of unusually intense rainstorms charged through the region, the situation was dramatically different. Only 3% of the area of the Four Corners states still met the threshold for extreme or exceptional drought.",
-      "published": "2026-12-10T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&h=682&fit=clip",
-      "title_fr": "Un virage humide pour les quatre coins",
-      "summary_fr": "Quelle différence trois mois. La quasi-totalité de la région de Four Corners était soit anormalement sèche, soit en période de sécheresse au début de septembre 2026, selon les données du U.S. Secherry Monitor et de la NASA. Environ 30 % de la région de ces quatre États du Sud-Ouest (Arizona, Utah, Colorado et Nouveau-Mexique) a connu une sécheresse extrême ou exceptionnelle à l'époque, les deux catégories les plus intenses sur l'échelle de Secherich Monitor. Au début du mois de décembre 2026, après une série de tempêtes de pluie exceptionnellement intenses dans la région, la situation était radicalement différente. Seulement 3 % de la superficie des États des quatre coins a atteint le seuil de sécheresse extrême ou exceptionnelle."
-    },
-    {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "source": "NASA",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part of the mitigation process for the construction of a levee and accompanying bridge near her home – helped her establish an early foundation in science. Because the study examined local waters and wild salmon – an important food source for her family and community – Teslin saw how environmental changes could affect the people and places she care",
-      "published": "2026-12-09T23:16:19+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg?w=682&h=1024&fit=clip",
-      "title_fr": "Le programme d'activation scientifique de la NASA soutient de jeunes scientifiques de la maternelle à la vie",
-      "summary_fr": "En 2012, Kindergartner Teslin Brannan, qui a grandi dans une petite communauté rurale nichée contre la forêt boréale de l'intérieur de l'Alaska, a commencé à participer à une étude sur l'impact environnemental et la qualité de l'eau de 10 ans menée à l'échelle de l'école. En tant que jeune étudiante d'une école axée sur l'apprentissage par place, contribuant à cette étude – qui faisait partie du processus d'atténuation de la construction d'une digue et d'un pont d'accompagnement près de chez elle – l'a aidée à établir une fondation scientifique précoce. Parce que l'étude a examiné les eaux locales et le saumon sauvage – une importante source de nourriture pour sa famille et sa communauté – Teslin a vu comment les changements environnementaux pourraient affecter les gens et les lieux qu'elle s'occupe"
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "source": "NASA",
-      "summary": "The Moon Base Transportation Engineering Support (TENS) award is a fixed-price, level-of-effort task order under the company’s existing One Acquisition Solution for Integrated Services Plus contract with the U.S. General Services Administration. The task order has a total potential value of approximately $45.8 million. The base period runs from Monday, Jan. 4, through Sept. 30, 2027. If NASA exercises all four one-year options and the final two-month option, work will continue through Nov. 29, 2031. Under TENS, engineers at NASA Kennedy will independently analyze how commercial spacecraft and their cargo will perform during launch and flight. They will review spacecraft designs and test resu",
-      "published": "2026-12-09T21:58:09+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-      "title_fr": "La NASA décerne un contrat de soutien technique au transport de la base Moon",
-      "summary_fr": "Le prix Moon Base Transportation Engineering Support (TENS) est une commande de travail à prix fixe et de niveau d'effort en vertu du contrat One Acquisition Solution for Integrated Services Plus de la U.S. General Services Administration. L'ordre de tâches a une valeur potentielle totale d'environ 45,8 millions de dollars. La période de base s'étend du lundi 4 janvier au 30 septembre 2027. Si la NASA exerce les quatre options d'un an et la dernière option de deux mois, les travaux se poursuivront jusqu'au 29 novembre 2031. Dans le cadre du TENS, les ingénieurs de la NASA Kennedy analyseront de façon indépendante les performances des engins spatiaux commerciaux et de leur cargaison pendant le lancement et le vol. Ils examineront la conception et l'essai des engins spatiaux."
     },
     {
       "title": "A Colorful View from the International Space Station",
@@ -837,16 +847,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/krakatau-oli-20260905-lrg.jpg",
       "title_fr": "L'Indonésie Anak Krakatau",
       "summary_fr": "Anak Krakatau fait éruption de cendres et de gaz volcaniques dans cette image acquise avec le OLI (Operational Land Imager) sur Landsat 8 le 5 septembre 2026."
-    },
-    {
-      "title": "Artemis III Crew Visits NASA Kennedy's Vehicle Assembly Building",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1307/",
-      "source": "NASA Images",
-      "summary": "NASA astronaut Randy Bresnik (left) and ESA (European Space Agency) astronaut Luca Parmitano view progress on the solid rocket booster integration in High Bay 3 inside the Vehicle Assembly Building at NASA's Kennedy Space Center in Florida on Wednesday, Sept. 2, 2026.",
-      "published": "2026-09-15T16:16:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/ksc-20260902-ph-kls01-0023orig-rotated.jpg",
-      "title_fr": "Artemis III L'équipage visite le bâtiment d'assemblage de véhicules de la NASA Kennedy",
-      "summary_fr": "L'astronaute de la NASA, Randy Bresnik (à gauche) et l'astronaute de l'ESA (Agence spatiale européenne), Luca Parmitano, voient les progrès réalisés sur l'intégration de l'amplificateur de fusées solides à High Bay 3 à l'intérieur du bâtiment d'assemblage de véhicules au Kennedy Space Center de la NASA, en Floride, mercredi 2 septembre 2026."
     }
   ],
   "sources": [
