@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-13T00:06:51.949155+00:00",
+  "updated_at": "2026-12-13T13:26:26.547352+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year's remarkably active Geminid meteor shower . This week, this year's Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the",
+      "published": "2026-12-13T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic_Rosadzinski_6000.jpg?w=1024&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 13 – Geminid Meteors sur les télescopes MAGIC",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Qu'est-ce qui s'écrase dans l'atmosphère de la Terre ? En décembre dernier, c'était des rayons gamma de l'univers et de la poussière d'astéroïdes de l'ensemble de notre système solaire. Les grains de poussière provenaient de l'astéroïde 3200 Phaethon , qui a produit l'an dernier remarquablement actif Geminid météore douche . Cette semaine, les Géminidés de cette année devraient également être très actifs. L'image composite en grand angle a permis de recueillir des météores provenant de milliers d'expositions sur cinq nuits de la mi-décembre de l'année dernière. Les stries de météorites clignotantes peuvent être retracées à la"
+    },
     {
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
@@ -25,31 +35,31 @@
       "title": "Basic Object Motion",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
       "source": "NASA",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+      "summary": "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another. And an object rotates, or changes its attitude . In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces). The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To unders",
       "published": "2026-12-11T17:05:34+00:00",
-      "image": "",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
       "title_fr": "Motion d'objet de base",
-      "summary_fr": "GUIDE DE L'AÉRONAUTIQUE Objets basiques Motion Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets se déplacent dans ce domaine de deux façons. Un objet traduit, ou modifie l'emplacement, d'un point à l'autre. Et un objet tourne, ou change d'attitude. En général, le mouvement de tout objet implique [...]"
+      "summary_fr": "Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets se déplacent dans ce domaine de deux façons. Un objet traduit, ou modifie l'emplacement, d'un point à l'autre. Et un objet tourne, ou change son attitude. En général, le mouvement de tout objet implique à la fois la traduction et la rotation. Les traductions sont en réponse directe aux forces extérieures. Les rotations sont en réponse directe aux couples ou aux moments extérieurs (forces de balayage). Le mouvement d'un aéronef est particulièrement complexe parce que les rotations et les traductions sont couplées; une rotation affecte l'ampleur et la direction des forces aérodynamiques qui affectent la traduction. Sous"
     },
     {
       "title": "Motion of Free Falling Object",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
       "source": "NASA",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+      "summary": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. The acceleration is constant and equal to the gravitational acceleration g which is 9.8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner. Knowing the acceleration, we ca",
       "published": "2026-12-11T17:04:57+00:00",
-      "image": "",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
       "title_fr": "Motion de chute libre",
-      "summary_fr": "GUIDE DE L'AÉRONAUTIQUE Motion de chute libre Objet de chute libre Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. Un objet qui se déplace seulement à cause de l'action de la gravité est dit être la chute libre et son mouvement est décrit par la deuxième loi de [...]"
+      "summary_fr": "Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. Un objet qui se déplace seulement à cause de l'action de la gravité est dit être la chute libre et son mouvement est décrit par la deuxième loi de Newton. Avec l'algèbre nous pouvons résoudre pour l'accélération d'un objet de chute libre. L'accélération est constante et égale à l'accélération gravitationnelle g qui est de 9,8 mètres par seconde carrée au niveau de la mer sur la Terre. Le poids, la taille et la forme de l'objet ne sont pas un facteur dans la description d'une chute libre. Dans un vide, une balle de plage tombe avec la même accélération qu'un avion de ligne. Connaissant l'accélération, nous ca"
     },
     {
       "title": "Free Fall without Air Resistance",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
       "source": "NASA",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
+      "summary": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g : the value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be free falling . If the object falls through the atmosphere, there is an additional drag force acting on ",
       "published": "2026-12-11T17:04:40+00:00",
-      "image": "",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
       "title_fr": "Chute libre sans résistance à l'air",
-      "summary_fr": "GUIDE DES BEGINNERIQUES AUX AÉRONAUTIQUES Chute libre sans équation de poids de résistance à l'air Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. L'équation de poids définit le poids W comme étant égal à la masse de l'objet m multipliée par l'accélération gravitationnelle g: \\[\\LARGE W=m\\cdot g\\ \\] La chute libre de la valeur de g est de 9,8 [...]"
+      "summary_fr": "Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. L'équation de poids définit le poids W comme étant égal à la masse de l'objet m fois l'accélération gravitationnelle g : la valeur de g est de 9,8 mètres par seconde carrée sur la surface de la terre. L'accélération gravitationnelle g diminue avec le carré de la distance du centre de la terre. Mais pour de nombreux problèmes pratiques, nous pouvons supposer que ce facteur est constant. Un objet qui se déplace à cause de l'action de la gravité seule est dit être la chute libre. Si l'objet tombe dans l'atmosphère, il y a une force de traînée supplémentaire agissant sur"
     },
     {
       "title": "Falling Object with Air Resistance",
@@ -65,40 +75,51 @@
       "title": "Aircraft Motion – Newton’s first law",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
       "source": "NASA",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+      "summary": "Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition of inertia . The key point here is that if there is no net force resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.",
       "published": "2026-12-11T17:03:30+00:00",
-      "image": "",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
       "title_fr": "Motion d'aéronef – Newton, première loi",
-      "summary_fr": "LE GUIDE DE BEGINNER'S À L'AÉRONAUTIQUE Aéronautique Motion – Newton's Première Loi Newton's Lois de motion Sir Isaac Newton a d'abord présenté ses trois lois de motion dans le principe mathématique Philosophie Naturalis en 1686. Sa première loi stipule que chaque objet reste au repos ou en mouvement uniforme dans une ligne droite à moins [...]"
+      "summary_fr": "Sir Isaac Newton a présenté pour la première fois ses trois lois de mouvement dans la Principia Mathematica Philosophiae Naturalis en 1686. Sa première loi stipule que chaque objet reste au repos ou en mouvement uniforme en ligne droite, à moins d'être contraint de changer d'état par l'action d'une force extérieure. Ceci est normalement considéré comme la définition de l'inertie . Le point clé ici est que s'il n'y a pas de force nette résultant de forces déséquilibrées agissant sur un objet (si toutes les forces externes s'annulent), l'objet maintient une vitesse constante. Si cette vitesse est nulle, l'objet reste au repos. Et si une force externe supplémentaire est appliquée, la vitesse change à cause de la force."
     },
     {
       "title": "Aircraft Translations",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
       "source": "NASA",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+      "summary": "We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate , or change location , from one point to another. And an object can rotate, or change its attitude . In general, the motion of an object involves both translation and rotation. The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the forces which affect translations.",
       "published": "2026-12-11T17:03:11+00:00",
-      "image": "",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
       "title_fr": "Traductions des aéronefs",
-      "summary_fr": "GUIDE DE L'AÉRONAUTIQUE Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets peuvent se déplacer dans ce domaine de deux façons. Un objet peut traduire, ou changer d'emplacement, d'un point à l'autre. Et un objet peut tourner, ou changer son attitude. En général, le mouvement d'un objet [...]"
+      "summary_fr": "Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets peuvent se déplacer dans ce domaine de deux façons. Un objet peut traduire , ou changer d'emplacement , d'un point à l'autre. Et un objet peut tourner, ou changer son attitude. En général, le mouvement d'un objet implique à la fois la traduction et la rotation. Le mouvement d'un aéronef est particulièrement complexe parce que les rotations et les traductions sont couplées; une rotation affecte l'ampleur et la direction des forces qui affectent les traductions."
     },
     {
       "title": "Airplane Parts and Function",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
       "source": "NASA",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+      "summary": "This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. For any airplane to fly, one must lift the weight of the airplane itself, the fuel, the passengers, and the cargo. The wings generate most of the lift to hold the plane in the air. To generate lift, the airplane must be pushed through the air. The air resists the motion in the form of aerodynamic drag. Modern airliners us",
       "published": "2026-12-11T17:02:03+00:00",
-      "image": "",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
       "title_fr": "Pièces d'avion et fonction",
-      "summary_fr": "GUIDE DE L'AÉRONAUTIQUE Cette page montre les parties d'un avion et leurs fonctions. Les avions sont des appareils de transport conçus pour transporter des personnes et du fret d'un endroit à un autre. Les avions sont de nombreuses formes et tailles différentes selon la mission de l'avion. L'avion montré sur cette diapositive est un [...]"
+      "summary_fr": "Cette page montre les parties d'un avion et leurs fonctions. Les avions sont des appareils de transport conçus pour transporter des personnes et du fret d'un endroit à un autre. Les avions ont plusieurs formes et tailles différentes selon la mission de l'avion. L'avion montré sur cette diapositive est un avion de ligne à turbine qui a été choisi comme avion représentatif. Pour que tout avion vole, il faut soulever le poids de l'avion lui-même, le carburant, les passagers et la cargaison. Les ailes génèrent la plupart de l'ascenseur pour tenir l'avion dans l'air. Pour générer l'ascenseur, l'avion doit être poussé dans l'air. L'air résiste au mouvement sous forme de traînée aérodynamique. Les avions modernes nous"
     },
     {
-      "title": "Fuselage",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-      "source": "NASA",
-      "summary": "The fuselage , or body of the airplane, is a long hollow tube which holds all the pieces of an airplane together. The fuselage is hollow to reduce weight. As with most other parts of the airplane, the shape of the fuselage is normally determined by the mission of the aircraft. A supersonic fighter plane has a very slender, streamlined fuselage to reduce the drag associated with high speed flight. An airliner has a wider fuselage to carry the maximum number of passengers. On an airliner, the pilots sit in a cockpit at the front of the fuselage. Passengers and cargo are carried in the rear of the fuselage and the fuel is usually stored in the wings. For a fighter plane, the cockpit is normally",
-      "published": "2026-12-11T17:01:46+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
-      "summary_fr": "Le fuselage, ou corps de l'avion, est un long tube creux qui retient tous les morceaux d'un avion ensemble. Le fuselage est creux pour réduire le poids. Comme pour la plupart des autres parties de l'avion, la forme du fuselage est normalement déterminée par la mission de l'avion. Un avion de chasse supersonique a un fuselage très mince et simplifié pour réduire la traînée associée au vol à grande vitesse. Un avion de ligne a un fuselage plus large pour transporter le nombre maximum de passagers. Sur un avion de ligne, les pilotes sont assis dans un cockpit à l'avant du fuselage. Les passagers et le fret sont transportés à l'arrière du fuselage et le carburant est habituellement entreposé dans les ailes. Pour un avion de chasse, le cockpit est normalement"
+      "title": "Close Black Hole Pair Confirmed by Chandra",
+      "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
+      "source": "NASA Images",
+      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
+      "published": "2026-12-11T15:18:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg",
+      "title_fr": "Fermer Paire de trous noirs confirmée par Chandra",
+      "summary_fr": "Selon de nouvelles recherches publiées mercredi, les astronomes ont trouvé des preuves directes de la paire de trous noirs supermassive la plus serrée en orbite dans le jeune univers en utilisant l'Observatoire des rayons X de la NASA."
+    },
+    {
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
+      "source": "NASA Images",
+      "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
+      "published": "2026-12-10T16:13:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+      "title_fr": "Réplique combinaison spatiale à l'ambassade d'Italie",
+      "summary_fr": "Une réplique de combinaison spatiale est vue à la Journée italienne de l'espace, mardi 8 décembre 2026 à l'ambassade d'Italie à Washington."
     },
     {
       "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
@@ -121,6 +142,26 @@
       "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? BepiColombo est une mission scientifique de classe mondiale dirigée par l'Agence spatiale européenne ( ESA ) en étroite collaboration avec l'Agence japonaise d'exploration aérospatiale ( JAXA ). Il s'agira de la première mission d'orbiter Mercure avec deux engins spatiaux, avec l'ESA ( Mercury Planetary Orbiter) ( MPO ) et JAXA ( Mercury Magnetospheric Orbiter ( Mio ) orbitant la planète en même temps."
     },
     {
+      "title": "A Colorful View from the International Space Station",
+      "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+      "source": "NASA Images",
+      "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+      "published": "2026-12-09T18:52:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+      "title_fr": "Une vue colorée de la Station spatiale internationale",
+      "summary_fr": "Les lumières colorées des bateaux de pêche et des villes à travers l'Asie du Sud-Est illuminent cette longue photographie d'exposition de la Station spatiale internationale alors qu'elle était en orbite au-dessus de la Terre."
+    },
+    {
+      "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+      "url": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
+      "source": "NASA Images",
+      "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel).",
+      "published": "2026-12-09T17:10:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
+      "title_fr": "Webb's Near-infrared View Faits saillants Heavyweight Stars",
+      "summary_fr": "Le panorama misty révélé dans la dernière image ESA/Webb du mois nous vient de la Nebula Carina, à 7 500 années-lumière de la constellation éponyme Carina (le Keel)."
+    },
+    {
       "title": "First images from Roman space telescope unveiled",
       "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
       "source": "ESA Science",
@@ -131,54 +172,164 @@
       "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Sept nouvelles vues du télescope spatial romain Nancy Grace dirigé par la NASA mettent en évidence la puissance d'arpentage rapide de l'Univers en haute résolution et prouvent de nouvelles technologies qui seront finalement utilisées pour imager directement des planètes en dehors de notre système solaire."
     },
     {
+      "title": "NASA's Roman Space Telescope First Images Revealed",
+      "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+      "source": "NASA Images",
+      "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+      "published": "2026-12-07T23:13:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+      "title_fr": "Les premières images du télescope spatial romain de la NASA sont révélées",
+      "summary_fr": "La NASA dévoile les premières images du télescope spatial romain Nancy Grace lors de la réunion annuelle de l'American Geophysical Union (AGU) en 2026, la première conférence sur les sciences de la Terre et de l'espace, au Moscone Center de San Francisco, en Californie."
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+      "source": "NASA Images",
+      "summary": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
+      "published": "2026-12-04T17:21:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+      "title_fr": "Artemis III Inspecte l'Orion",
+      "summary_fr": "L'équipage d'Artemis III sourit à travers un panneau de fenêtre de leur vaisseau spatial Orion lors d'une visite au centre spatial Kennedy de la NASA en Floride le mardi 17 novembre 2026."
+    },
+    {
       "title": "BepiColombo orbiters to separate on 9–10 December",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
+      "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
       "published": "2026-12-04T08:05:56+00:00",
       "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
       "title_fr": "Les orbiteurs BepiColombo se sépareront les 9 et 10 décembre",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Après avoir voyagé comme un seul vaisseau spatial composite au cours des huit dernières années, la mission ESA/JAXA BepiColombo est prête à devenir deux. Dans la nuit du 9 décembre, l'agence spatiale européenne Mercury Planetary Orbiter (MPO) et l'agence japonaise d'exploration aérospatiale (Aérospatial Exploration Agency) se sépareront l'un de l'autre. Cela fera de BepiColombo la première mission d'orbite de la planète Mercure avec deux engins spatiaux en même temps."
+      "summary_fr": "Après avoir voyagé comme un seul vaisseau spatial composite au cours des huit dernières années, la mission ESA/JAXA BepiColombo est prête à devenir deux. Dans la nuit du 9 décembre, l'agence spatiale européenne Mercury Planetary Orbiter (MPO) et l'agence japonaise d'exploration aérospatiale. Cela fera de BepiColombo la première mission d'orbite de la planète Mercure avec deux engins spatiaux en même temps."
+    },
+    {
+      "title": "Astronaut Installs IROSA",
+      "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
+      "source": "NASA Images",
+      "summary": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.",
+      "published": "2026-12-03T15:41:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+      "title_fr": "Astronaute installe IROSA",
+      "summary_fr": "En 2026, deux autres rayons solaires roulants de la Station spatiale internationale (IROSA) ont été déployés, augmentant de plus de 160kW la puissance de recherche et d'exploitation."
+    },
+    {
+      "title": "Approach Above Africa",
+      "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
+      "source": "NASA Images",
+      "summary": "The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.",
+      "published": "2026-12-02T18:18:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg",
+      "title_fr": "Approche au-dessus de l'Afrique",
+      "summary_fr": "Le vaisseau spatial Progress 97 s'approche de la Station spatiale internationale le 26 novembre."
     },
     {
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? The European Space Agency ’s Milky Way-mapper, Gaia , has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+      "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
       "published": "2026-12-02T09:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__fit_large/gaia-dr4-rgb-cartesian-2000x1000.6ca46ae2.webp",
       "title_fr": "Gaia dévoile une carte de deux milliards d'étoiles de notre galaxie et au-delà",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? L'Agence Spatiale Européenne, Gaia, a publié une mine d'or extraordinaire de données cosmiques : la moitié des observations recueillies au cours de la mission, 11 ans. Il révèle des milliers de nouvelles exoplanètes possibles et le plus grand nombre de trous noirs «dormant» jamais trouvé se rôdant autour d'autres étoiles, et forme la plus vaste étude de notre galaxie et de ses environs."
+      "summary_fr": "Gaia, le mapper Milky Way de l'ESA, a publié une mine d'or extraordinaire de données cosmiques : la moitié des observations recueillies sur la durée de vie de 11 ans de la mission. Il révèle des milliers de nouvelles exoplanètes possibles et le plus grand nombre de trous noirs «dormant» jamais trouvé se cachant autour d'autres"
+    },
+    {
+      "title": "Hubble Spots Sea of Stars",
+      "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
+      "source": "NASA Images",
+      "summary": "Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.",
+      "published": "2026-12-01T16:14:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+      "title_fr": "Mer d'étoiles",
+      "summary_fr": "Avec des étoiles dans un arc-en-ciel de couleurs, cette image du télescope spatial Hubble de la NASA aidera les chercheurs à interpréter les futures données du télescope spatial romain Nancy Grace de la même région."
+    },
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+      "source": "NASA Images",
+      "summary": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).",
+      "published": "2026-11-30T16:17:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+      "title_fr": "Études Hubble Galaxy similaire à la Voie lactée",
+      "summary_fr": "Une galaxie brillante avec un bar galactique prend le devant de la scène aujourd'hui dans ESA/Hubble Picture of the Month. Cette galaxie s'appelle NGC 4394, et elle est située dans la constellation Coma Berenices (Hair de Berenice)."
+    },
+    {
+      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+      "url": "https://www.nasa.gov/image-detail/afs-8-101-1328/",
+      "source": "NASA Images",
+      "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
+      "published": "2026-11-27T15:02:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
+      "title_fr": "Artemis III Astronaute Andre Douglas visite VAB",
+      "summary_fr": "L'astronaute de la NASA Andre Douglas, spécialiste de mission Artemis III, se trouve dans un article d'essai moteur RS-25 lors d'une visite au bâtiment d'assemblage de véhicules au Centre spatial Kennedy de la NASA, en Floride, le mardi 17 novembre 2026."
     },
     {
       "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? Based on half the observations gathered over the mission’s 11-year lifetime, this treasure trove of cosmic data is set to offer unprecedented insights into our Milky Way galaxy and our galactic neighbourhood.",
+      "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
       "published": "2026-11-26T12:39:02+00:00",
       "image": "https://media.esa.int/global/public/common/misc/2026/11/402750/image-thumb__402750__fit_large/gaia-artist-impression-science-int.e219a70d.webp",
       "title_fr": "Regardez en direct : Gaia publie sa plus grande mine d'or jamais créée de données cosmiques",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Sur la base de la moitié des observations recueillies au cours de la durée de vie de 11 ans de la mission, ce trésor de données cosmiques est destiné à offrir des aperçus sans précédent sur notre galaxie de la Voie lactée et notre voisinage galactique."
+      "summary_fr": "Rejoignez les représentants de l'Agence spatiale européenne et de la mission Gaia le mercredi 2 décembre pour le dévoilement de Gaia Data Release 4, la première publication principale de la mission."
+    },
+    {
+      "title": "Eye of the Sahara",
+      "url": "https://www.nasa.gov/image-detail/iss075e0274930/",
+      "source": "NASA Images",
+      "summary": "The Richat Structure, also known as the \"Eye of the Sahara,\" pictured from the International Space Station as it orbited above Africa, is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania.",
+      "published": "2026-11-25T16:22:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0274930orig.jpg",
+      "title_fr": "L'œil du Sahara",
+      "summary_fr": "La structure Richat, également connue sous le nom de « Ye of the Sahara », représentée par la Station spatiale internationale en orbite au-dessus de l'Afrique, est un dôme géologique érodé d'environ 100 millions d'années créé par l'activité ignée et l'élévation dans la nation mauritanienne."
+    },
+    {
+      "title": "Webb Reveals New Details in Supernova Remnant",
+      "url": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
+      "source": "NASA Images",
+      "summary": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A. The composition of its dust provides clues to the structure of Cassiopeia A’s original star.",
+      "published": "2026-11-24T16:52:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/cas-a-webb-miri.png",
+      "title_fr": "Webb révèle de nouveaux détails dans Supernova Remnant",
+      "summary_fr": "Le télescope spatial James Webb de la NASA révèle la poussière chaude qui compose Cassiopeia A. La composition de sa poussière fournit des indices sur la structure de l'étoile originale de Cassiopée A."
     },
     {
       "title": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
       "url": "https://www.esa.int/articles/about-us/directorates/science/plato/meet-the-winners-of-plato-s-find-a-new-earth-art-challenge",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? This colourful artwork has been chosen as the first prize winner of Plato’s Find-a-New-Earth Art Challenge and will be displayed on the fairing of the Ariane 6 rocket carrying Plato into space.",
+      "summary": "Lilo’s colourful artwork has been chosen as the first prize winner of Plato’s Find-a-New-Earth Art Challenge.",
       "published": "2026-11-24T10:21:57+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/11/402720/image-thumb__402720__fit_large/lilo-5-germany.12688f3d.webp",
       "title_fr": "Rencontrez les gagnants du Défi Art de la Nouvelle Terre de Platon",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Cette œuvre colorée a été choisie comme la première gagnante de Platon's Find-a-New-Eart Challenge et sera exposée sur le carénage de la fusée Ariane 6 transportant Platon dans l'espace."
+      "summary_fr": "Les œuvres colorées de Lilo ont été choisies comme le premier lauréat du Platon's Find-a-New-Eart Challenge."
     },
     {
       "title": "Euclid breaks own quasar record by 40 million years",
       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? The European Space Agency’s Euclid space telescope has discovered the most distant quasar to date: a rare 360 million-sun-mass galactic core seen just 630 million years after the Big Bang. The discovery breaks Euclid’s own previous record, announced only a few months ago , by peering back in time an additional 40 million years. It also raises a compelling question: how could such an enormous black hole have formed and grown so rapidly after the Big Bang?",
+      "summary": "The European Space Agency’s Euclid space telescope has discovered the most distant quasar to date: a rare 360 million-sun-mass galactic core seen just 630 million years after the Big Bang. The discovery breaks Euclid’s own previous record, announced only a few months ago[1.1], by peering back in time an additional 40 million years. It also raises a compelling question: how could such an enormous black hole have formed and grown so rapidly after the Big Bang?",
       "published": "2026-11-24T08:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/11/402420/image-thumb__402420__fit_large/j1504-6252-euclid-press-master-16bit-jpg.bfc2f054.webp",
       "title_fr": "Euclid brise son record de quasar de 40 millions d'années",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Le télescope spatial Euclid de l'Agence spatiale européenne a découvert le quasar le plus lointain à ce jour : un noyau galactique rare de 360 millions de soleils vu seulement 630 millions d'années après le Big Bang. La découverte rompt Euclide son précédent record, annoncé il y a seulement quelques mois, en regardant dans le temps 40 millions d'années supplémentaires. Il soulève également une question convaincante: comment un tel trou noir a-t-il pu se former et se développer si rapidement après le Big Bang?"
+      "summary_fr": "Le télescope spatial Euclid de l'Agence spatiale européenne a découvert le quasar le plus lointain à ce jour : un noyau galactique rare de 360 millions de soleils vu seulement 630 millions d'années après le Big Bang. La découverte rompt le record d'Euclide, annoncé il y a seulement quelques mois[1.1], en regardant dans le temps 40 millions d'années supplémentaires. Il soulève également une question convaincante: comment un tel trou noir a-t-il pu se former et se développer si rapidement après le Big Bang?"
+    },
+    {
+      "title": "Studying Cancer Cells in Microgravity",
+      "url": "https://www.nasa.gov/image-detail/jsc2026e426880/",
+      "source": "NASA Images",
+      "summary": "The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity.",
+      "published": "2026-11-23T17:29:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e426880orig.jpg",
+      "title_fr": "Étude des cellules cancéreuses dans la microgravité",
+      "summary_fr": "L'étude Encapsulate-1 étudie des échantillons de tumeurs provenant de patients à bord de la Station spatiale internationale pour mieux comprendre comment les cellules cancéreuses se déplacent et interagissent en microgravité."
+    },
+    {
+      "title": "NASA's Curiosity Mars Rover Collects Samples",
+      "url": "https://www.nasa.gov/image-detail/pia26804/",
+      "source": "NASA Images",
+      "summary": "This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026.",
+      "published": "2026-11-20T15:54:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
+      "title_fr": "La curiosité Mars Rover de la NASA recueille des échantillons",
+      "summary_fr": "Ce collage montre 49 trous de forage capturés par le rover de Curiosity Mars de la NASA en novembre 2026."
     },
     {
       "title": "10 winners welcome BepiColombo to Mercury",
@@ -191,6 +342,16 @@
       "summary_fr": "Tissu croisé, modèles en argile, vaisseau spatial à ferraille, illustrations, chansons et poèmes : plus de 60 personnes du monde entier ont envoyé leurs messages « Bienvenue à Mercury » à la mission ESA/JAXA BepiColombo. Le premier prix a été décerné à une pièce de marionnettes d'ombre accompagnée d'un poème et d'une musique originale."
     },
     {
+      "title": "Lake Pelku",
+      "url": "https://www.nasa.gov/image-detail/iss075e0267074/",
+      "source": "NASA Images",
+      "summary": "Lake Pelku (near center), on the Chinese side of the snow-capped Himalayas with Nepal on the adjacent side, is pictured from the International Space Station as it orbited above Asia.",
+      "published": "2026-11-19T15:33:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0267074orig.jpg",
+      "title_fr": "Lac Pelku",
+      "summary_fr": "Le lac Pelku (près du centre), du côté chinois de l'Himalaya enneigé avec le Népal sur le côté adjacent, est représenté à partir de la Station Spatiale Internationale en orbite au-dessus de l'Asie."
+    },
+    {
       "title": "Seven-spacecraft observatory to study plasma universe",
       "url": "https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe",
       "source": "ESA Science",
@@ -199,6 +360,16 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402687/image-thumb__402687__fit_large/magnetospheric-system.ab6b8163.webp",
       "title_fr": "Observatoire de sept engins spatiaux pour étudier l'univers plasma",
       "summary_fr": "Les États membres de l'ESA ont choisi l'Observatoire du plasma comme prochaine mission de classe moyenne. Ses sept engins spatiaux coordonnés traqueront comment l'énergie du Soleil traverse le bouclier magnétique de la Terre, à travers différentes échelles de distance et de temps."
+    },
+    {
+      "title": "Empire State Building Goes Gold for Voyager",
+      "url": "https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
+      "source": "NASA Images",
+      "summary": "The Empire State Building is seen illuminated in gold to celebrate NASA's Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.",
+      "published": "2026-11-18T17:52:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55658604092-c6f0765cc5-o.jpg",
+      "title_fr": "L'Empire State Building est en or pour Voyager",
+      "summary_fr": "L'Empire State Building est vu illuminé en or pour célébrer l'engin spatial Voyager 1 de la NASA car il est sur le point de passer un jour-lumière de la Terre, une distance atteinte par aucun autre objet de fabrication humaine, mardi 17 novembre 2026, à New York."
     },
     {
       "title": "In the shadow of volcanic giants",
@@ -211,6 +382,16 @@
       "summary_fr": "Même Mars plus modestes volcans exigent l'attention. Ce mois-ci, le snapshot de l'ESA sur Mars Express met en lumière Tharsis Tholus, un pic fascinant avec un passé mouvementé."
     },
     {
+      "title": "Space Selfie",
+      "url": "https://www.nasa.gov/image-detail/iss075e0253155/",
+      "source": "NASA Images",
+      "summary": "NASA astronaut and Expedition 75 flight engineer Anil Menon takes an out-of-this-world “space selfie.”",
+      "published": "2026-11-17T16:52:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253155orig.jpg",
+      "title_fr": "Espace Selfie",
+      "summary_fr": "Anil Menon, astronaute de la NASA et ingénieur de vol de l'Expédition 75, prend un selfie spatial hors de ce monde."
+    },
+    {
       "title": "Prodex at 40: advancing European space science",
       "url": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
       "source": "ESA Science",
@@ -219,6 +400,36 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402538/image-thumb__402538__fit_large/prodex-40years.cdd4e894.webp",
       "title_fr": "Prodex à 40 ans: progrès des sciences spatiales européennes",
       "summary_fr": "Depuis quarante ans, Prodex, le programme de l'Agence spatiale européenne pour le développement des expériences scientifiques, transforme les ambitions scientifiques de ses Etats participants en instruments et expériences embarqués dans l'espace."
+    },
+    {
+      "title": "Thunderbirds in Formation",
+      "url": "https://www.nasa.gov/image-detail/11072026-ksc-max-power-airdotshow-2orig/",
+      "source": "NASA Images",
+      "summary": "U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida.",
+      "published": "2026-11-16T18:35:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/11072026-ksc-max-power-airdotshow-2orig.jpg",
+      "title_fr": "Les Thunderbirds en formation",
+      "summary_fr": "Les avions de chasse Thunderbirds de la Force aérienne américaine passent au-dessus de l'agence MAX POWER expo et spectacle aérien le samedi 7 novembre 2026, au centre spatial Kennedy de la NASA en Floride."
+    },
+    {
+      "title": "Outbursts from a Massive Star",
+      "url": "https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/",
+      "source": "NASA Images",
+      "summary": "Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star.",
+      "published": "2026-11-13T16:41:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/at2016blu.jpg",
+      "title_fr": "Des explosions d'une étoile massive",
+      "summary_fr": "À l'aide de Chandra, les astronomes ont découvert un trou noir ou un compagnon d'étoiles à neutrons qui déclenche des explosions répétées d'une étoile géante et instable."
+    },
+    {
+      "title": "Heart in the Sky at NASA Kennedy",
+      "url": "https://www.nasa.gov/image-detail/55640210122-dae9d5e6b9-o/",
+      "source": "NASA Images",
+      "summary": "The U.S. Air Force Thunderbirds create a heart-shaped smoke trail during a flight maneuver near NASA’s Vehicle Assembly Building during the agency’s MAX POWER expo and air show on Sunday, Nov. 8, 2026, at NASA’s Kennedy Space Center in Florida.",
+      "published": "2026-11-12T19:14:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55640210122-dae9d5e6b9-o.jpg",
+      "title_fr": "Le cœur dans le ciel à la NASA Kennedy",
+      "summary_fr": "Les Thunderbirds de l'armée de l'air américaine créent un sentier de fumée en forme de cœur lors d'une manœuvre de vol près du bâtiment d'assemblage de véhicules de NASA pendant l'exposition de l'agence MAX POWER et le spectacle aérien le dimanche 8 novembre 2026, au centre spatial Kennedy de NASA en Floride."
     },
     {
       "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
@@ -231,6 +442,85 @@
       "summary_fr": "La mission Euclid de l'Agence spatiale européenne a publié son premier grand lot de données. Avec cette sortie, qui capture la lumière de plus d'un milliard d'objets et couvre une zone de ciel aussi grande que 9500 pleines Lunes, le détective de l'ESA dark Universe jette les bases de sa plus grande carte 3D du cosmos."
     },
     {
+      "title": "CHAPEA Crew Leaves a Mark",
+      "url": "https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/",
+      "source": "NASA Images",
+      "summary": "Photos of the CHAPEA Mission 2 crew are arranged around a boot print in the simulated Martian sand outside their habitat.",
+      "published": "2026-11-10T15:39:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e425219orig.jpg",
+      "title_fr": "L'équipage de CHAPEA laisse une marque",
+      "summary_fr": "Des photos de l'équipage de la mission 2 de CHAPEA sont disposées autour d'une empreinte de bottes dans le sable martien simulé à l'extérieur de leur habitat."
+    },
+    {
+      "title": "Astronauts Across Generations Share the Stage",
+      "url": "https://www.nasa.gov/image-detail/20261106-artemiscelebrationgala-sl1-4202/",
+      "source": "NASA Images",
+      "summary": "On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA's Kennedy Space Center Visitor Complex in Merritt Island, Florida. Held on the eve of NASA's MAX POWER event, the gala celebrated the explorers, innovators, and visionaries advancing the next era of human spaceflight. The event honored the successful completion of the agency's Artemis II mission, marking a historic milestone in America's return to deep space exploration. As one of the signature events concluding the nation's 250th anniversary celebration, the gala commemorated the achievements of Artemis II while looking ahead to humanity's return to the lunar surface through the Artemis campaign.",
+      "published": "2026-11-09T16:57:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/20261106-artemiscelebrationgala-sl1-4202.jpg",
+      "title_fr": "Astronautes au cours des générations Partager l'étape",
+      "summary_fr": "Le 6 novembre 2026, Purpose Entertainment a accueilli le Gala de célébration Artemis au complexe d'accueil Kennedy Space Center de la NASA à Merritt Island, en Floride. Organisé à la veille de l'événement MAX POWER de la NASA, le gala a célébré les explorateurs, les innovateurs et les visionnaires qui ont fait avancer la prochaine ère du vol spatial humain. L'événement a honoré la réussite de la mission Artemis II de l'agence, marquant une étape historique dans le retour de l'Amérique à l'exploration spatiale profonde. Comme l'un des événements marquants qui ont marqué le 250e anniversaire de la nation, le gala a commémoré les réalisations d'Artémis II tout en envisageant le retour de l'humanité à la surface lunaire par la campagne Artémis."
+    },
+    {
+      "title": "M30's Sparkling Stars",
+      "url": "https://www.nasa.gov/image-detail/hubble-m30-potm2610a/",
+      "source": "NASA Images",
+      "summary": "This NASA/ESA Hubble Space Telescope image features the globular star cluster called Messier 30 (M30), also called NGC 7099.",
+      "published": "2026-11-06T16:28:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/hubble-m30-potm2610a.jpg",
+      "summary_fr": "Cette image du télescope spatial Hubble de la NASA/ESA présente l'amas globulaire appelé Messier 30 (M30), également appelé NGC 7099."
+    },
+    {
+      "title": "Midwestern City Lights",
+      "url": "https://www.nasa.gov/image-detail/iss075e0227352/",
+      "source": "NASA Images",
+      "summary": "City lights from the midwestern United States to the East Coast sparkle across the landscape a couple of hours before sunrise.",
+      "published": "2026-11-05T15:23:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0227352orig.jpg",
+      "title_fr": "Lumières de la ville du Midwest",
+      "summary_fr": "Les lumières de la ville du centre-ouest des États-Unis à la côte est brillent à travers le paysage quelques heures avant le lever du soleil."
+    },
+    {
+      "title": "Hubble Reveals Cosmic Mystery",
+      "url": "https://www.nasa.gov/image-detail/full-res-for-display-1-3/",
+      "source": "NASA Images",
+      "summary": "This is an image from NASA’s Hubble Space Telescope of NGC 4449, one of the dwarf galaxies in the Galaxies Losing Oxygen via Winds (GLOW) study. Researchers found that dwarf galaxies can hold onto only a small fraction of the oxygen made by their stars.",
+      "published": "2026-11-04T16:07:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/full-res-for-display-1.png",
+      "title_fr": "Hubble dévoile le mystère cosmique",
+      "summary_fr": "C'est une image du télescope spatial Hubble de la NASA de NGC 4449, l'une des galaxies naines de l'étude Galaxies Perdre de l'oxygène par le vent (GLOW). Les chercheurs ont découvert que les galaxies naines ne peuvent contenir qu'une petite fraction de l'oxygène produit par leurs étoiles."
+    },
+    {
+      "title": "Astronaut and Earth",
+      "url": "https://www.nasa.gov/image-detail/iss075e0253663/",
+      "source": "NASA Images",
+      "summary": "CSA (Canadian Space Agency) astronaut and Expedition 75 flight engineer Joshua Kutryk is pictured during a spacewalk with his spacesuit's helmet visor down to install a new roll-out solar array on the International Space Station's port side truss structure.",
+      "published": "2026-11-03T16:38:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253663orig.jpg",
+      "title_fr": "Astronaute et Terre",
+      "summary_fr": "L'astronaute de l'ASC (Agence spatiale canadienne) et l'ingénieur en vol de l'Expédition 75 Joshua Kutryk est photographié lors d'une sortie dans l'espace avec la visière de casque de sa combinaison pour installer un nouveau réseau solaire de déploiement sur la structure de la structure de la structure de la structure côté bâbord de la Station spatiale internationale."
+    },
+    {
+      "title": "NASA's CHAPEA Crew \"Returns\" to Earth",
+      "url": "https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/",
+      "source": "NASA Images",
+      "summary": "The four-member Crew Health and Performance Exploration Analog (CHAPEA) crew poses outside for the first time in more than a year following the end of their simulated Mars journey on Oct. 31, 2026.",
+      "published": "2026-11-02T18:51:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e424293orig.jpg",
+      "title_fr": "L'équipage de CHAPEA de la NASA « retourne sur Terre »",
+      "summary_fr": "L'équipage de quatre membres de l'équipe d'Exploration analogique de la santé et de la performance (CHAPEA) se pose à l'extérieur pour la première fois depuis plus d'un an après la fin de leur voyage simulé sur Mars le 31 octobre 2026."
+    },
+    {
+      "title": "NASA's James Webb Space Telescope Captures Eerie Cat's Head",
+      "url": "https://www.nasa.gov/image-detail/full-res-for-display-6/",
+      "source": "NASA Images",
+      "summary": "NASA’s James Webb Space Telescope’s mid-infrared view reveals intricate structures within the Cat's Head Nebula, traced by the emission from warm dust and carbon-based molecules excited by starlight.",
+      "published": "2026-10-30T15:57:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/full-res-for-display.png",
+      "title_fr": "James Webb Space Telescope Captures Eerie Cat's Head de la NASA",
+      "summary_fr": "Le télescope spatial James Webb de la NASA révèle des structures complexes à l'intérieur de la nébuleuse principale de Cat, tracées par l'émission de poussières chaudes et de molécules à base de carbone excitées par la lumière des étoiles."
+    },
+    {
       "title": "Ghostly Cat’s Head Nebula lurks within sight of Hubble and Webb",
       "url": "https://www.esa.int/articles/about-us/directorates/science/webb/ghostly-cat-s-head-nebula-lurks-within-sight-of-hubble-and-webb",
       "source": "ESA Science",
@@ -241,6 +531,66 @@
       "summary_fr": "La NASA/ESA Hubble et les télescopes spatiaux James Webb de la NASA/ESA/CSA ont récemment regardé une scène de formation d'étoiles dans la nébuleuse Carina, un nuage de gaz et de poussière massif situé à environ 7500 années-lumière de la Terre. Les deux télescopes offrent des vues complémentaires de la forme ombreuse, surnommée la nébuleuse de tête Cats, qui reflète le processus « magique » de formation des étoiles. La vue de la lumière visible de Hubble montre le chat comme un pilier de poussière sombre et allongé et des indices de jeunes étoiles formant, tandis que l'imagerie de la lumière infrarouge de Webbe dévoile de nombreuses étoiles et d'autres détails cachés."
     },
     {
+      "title": "NASA's Hubble Marks Way for Roman Space Telescope",
+      "url": "https://www.nasa.gov/image-detail/55606049603-e8822462fe-o/",
+      "source": "NASA Images",
+      "summary": "A sinuous spiral galaxy (center) appears in the same field of view as a vivid gravitational lens (right corner) in this Hubble image.",
+      "published": "2026-10-29T15:02:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55606049603-e8822462fe-o.jpg",
+      "title_fr": "Hubble Marks Way de la NASA pour le télescope spatial romain",
+      "summary_fr": "Une galaxie spirale sinueuse (centre) apparaît dans le même champ de vision qu'une lentille gravitationnelle vive (angle droit) dans cette image Hubble."
+    },
+    {
+      "title": "Webb Sees Turbulent Star Nursery",
+      "url": "https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/",
+      "source": "NASA Images",
+      "summary": "In this Picture of the Month from the NASA/ESA James Webb Space Telescope, we visit a turbulent cauldron of star formation to see what is brewing inside dense clumps of gas.",
+      "published": "2026-10-28T15:35:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55604475252-31d25bf2e0-o.jpg",
+      "title_fr": "Webb voit la pépinière Star Turbulent",
+      "summary_fr": "Dans cette photo du mois du télescope spatial NASA/ESA James Webb, nous visitons un chaudron turbulent de formation d'étoiles pour voir ce qui brasse à l'intérieur de touffes denses de gaz."
+    },
+    {
+      "title": "NASA's Neo Surveyor Sunshade",
+      "url": "https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/",
+      "source": "NASA Images",
+      "summary": "The large sunshade of NASA’s Near-Earth Object Surveyor mission is inspected by a technician at BAE Systems Space & Mission Systems in Boulder, Colorado, in late July.",
+      "published": "2026-10-27T18:02:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26715-bae-sunshade-inspection-1.jpg",
+      "title_fr": "Neo Surveyor Sunshade de la NASA",
+      "summary_fr": "Le grand pare-soleil de la mission d'arpenteur d'objets géocroiseurs de la NASA est inspecté par un technicien de BAE Systems Space & Mission Systems à Boulder, Colorado, fin juillet."
+    },
+    {
+      "title": "NASA's X-59 Aircraft and Test Pilot",
+      "url": "https://www.nasa.gov/image-detail/mike-lippert-x-59-lbfd-flight-39-3/",
+      "source": "NASA Images",
+      "summary": "NASA test pilot Mike Lippert poses for a photo ahead of his first time flying the agency's X-59 quiet supersonic research aircraft on Oct. 21, 2026.",
+      "published": "2026-10-26T15:29:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/afrc2026-0227-51.jpg",
+      "title_fr": "Le pilote d'avion et d'essai X-59 de la NASA",
+      "summary_fr": "Le pilote d'essai de la NASA, Mike Lippert, pose pour une photo avant sa première prise de vol de l'avion de recherche supersonique X-59 de l'agence le 21 octobre 2026."
+    },
+    {
+      "title": "RS-25 Engine Tests at NASA Stennis",
+      "url": "https://www.nasa.gov/image-detail/ssc-20261021-s00947horig/",
+      "source": "NASA Images",
+      "summary": "Teams at NASA’s Stennis Space Center near Bay St. Louis, Mississippi tested RS-25 engine No. 10001 on Oct. 21, 2026.",
+      "published": "2026-10-23T18:59:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947horig.jpg",
+      "title_fr": "RS-25 Essais de moteur à la NASA Stennis",
+      "summary_fr": "Les équipes du Centre spatial de Stennis près de Bay St. Louis, Mississippi, ont testé le moteur RS-25 no 10001 le 21 octobre 2026."
+    },
+    {
+      "title": "Spiral's Edge",
+      "url": "https://www.nasa.gov/image-detail/hubble-ngc1827-1-flat-final/",
+      "source": "NASA Images",
+      "summary": "This NASA Hubble Space Telescope image features the edge-on, intermediate spiral galaxy NGC 1827, located roughly 37 million light-years away in the constellation Columba, the Dove.",
+      "published": "2026-10-22T21:36:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/hubble-ngc1827-1-flat-final.jpg",
+      "title_fr": "Bord de la spirale",
+      "summary_fr": "Cette image du télescope spatial Hubble de la NASA présente la galaxie en spirale intermédiaire NGC 1827, située à environ 37 millions d'années-lumière dans la constellation Columba, la colombe."
+    },
+    {
       "title": "Stars brewing in a nebulous cauldron",
       "url": "https://www.esa.int/articles/about-us/directorates/science/webb/stars-brewing-in-a-nebulous-cauldron",
       "source": "ESA Science",
@@ -249,6 +599,255 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402224/image-thumb__402224__fit_large/stars-brewing-in-a-nebulous-cauldron.e4da8aaa.webp",
       "title_fr": "Des étoiles brassant dans un chaudron nébuleux",
       "summary_fr": "Dans cette photo du mois du télescope spatial NASA/ESA James Webb, nous visitons un chaudron turbulent de formation d'étoiles pour voir ce qui brasse à l'intérieur de touffes denses de gaz. C'est une région stellaire nommée LHA 120-N 159, ou tout simplement N159, située à 161 000 années-lumière dans le Grand Nuage Magellan (LMC), l'une des galaxies satellites orbitant la galaxie de la Voie lactée. Cette image s'étend sur environ 230 années-lumière."
+    },
+    {
+      "title": "Science on the Space Station with NASA Astronaut Jessica Watkins",
+      "url": "https://www.nasa.gov/image-detail/iss075e0190239/",
+      "source": "NASA Images",
+      "summary": "NASA astronaut and Expedition 75 flight engineer Jessica Watkins works inside the Kibo laboratory module's Life Science Glovebox, safely mixing living cell samples with a bioink and then filling a special cartridge with the cell‑ink mixture.",
+      "published": "2026-10-21T15:07:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg",
+      "title_fr": "Science sur la station spatiale avec l'astronaute de la NASA Jessica Watkins",
+      "summary_fr": "L'astronaute de la NASA et l'ingénieur en vol de l'Expedition 75 Jessica Watkins travaillent à l'intérieur de la Life Science Glovebox du module de laboratoire Kibo, mélangeant en toute sécurité des échantillons de cellules vivantes avec un bioink et remplissant ensuite une cartouche spéciale avec le mélange d'encre cellulaire."
+    },
+    {
+      "title": "Webb Captures Stellar Jets",
+      "url": "https://www.nasa.gov/image-detail/55572978759-545472774e-o/",
+      "source": "NASA Images",
+      "summary": "NASA’s James Webb Space Telescope has revealed many protostars and stars within the glowing gases of NGC 7129. Hot, atomic hydrogen gas is shown here in the golden region, while cooler, molecular hydrogen gas, shocked by embedded protostars, is represented in red.",
+      "published": "2026-10-20T14:45:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55572978759-545472774e-o.png",
+      "summary_fr": "Le télescope spatial James Webb de la NASA a révélé de nombreux protostars et étoiles dans les gaz lumineux du NGC 7129. Le gaz d'hydrogène atomique chaud est montré ici dans la région d'or, tandis que le gaz d'hydrogène moléculaire plus frais, choqué par des protostars embarqués, est représenté en rouge."
+    },
+    {
+      "title": "Martian Dawn",
+      "url": "https://www.nasa.gov/image-detail/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs-2/",
+      "source": "NASA Images",
+      "summary": "The captivating shapes of wind-carved crags called yardangs are revealed in this zoomed-in crop of a broader panorama captured by NASA’s Curiosity Mars rover. Scientists are eager to learn more about how the yardang layer formed.",
+      "published": "2026-10-19T16:05:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs.webp",
+      "title_fr": "Aube martienne",
+      "summary_fr": "Les formes captivantes des rochers sculptés par le vent appelés yardangs sont révélées dans cette récolte zoomée d'un panorama plus large capturé par le rover de Curiosité Mars de la NASA. Les scientifiques sont impatients d'en savoir plus sur la formation de la couche de yardang."
+    },
+    {
+      "title": "Artemis II Heat Shield After Splashdown",
+      "url": "https://www.nasa.gov/image-detail/afs-8-101-1320/",
+      "source": "NASA Images",
+      "summary": "Shortly after Artemis II splashdown on April 10, 2026, U.S. Navy divers captured underwater imagery of the Orion spacecraft’s heat shield.",
+      "published": "2026-10-16T16:33:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20260411-navy01-0045orig-rotated.jpg",
+      "title_fr": "Bouclier thermique Artemis II après l'éclatement",
+      "summary_fr": "Peu de temps après les éclaboussures d'Artemis II le 10 avril 2026, des plongeurs de la marine américaine ont capturé des images sous-marines du bouclier thermique du vaisseau spatial Orion."
+    },
+    {
+      "title": "Chandra Finds Possible Origin of 'Treble Clef' Waves",
+      "url": "https://www.nasa.gov/image-detail/shape-3601-3601/",
+      "source": "NASA Images",
+      "summary": "Astronomers have used NASA’s Chandra X-ray Observatory to break down the cause of a remarkable formation of radio waves they have nicknamed the “Treble Clef” because its distinct shape strongly resembles the musical symbol.",
+      "published": "2026-10-15T14:20:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/trebleclef-lg.jpg",
+      "title_fr": "Chandra trouve l'origine possible des vagues 'Treble Clef'",
+      "summary_fr": "Les astronomes ont utilisé l'observatoire des rayons X Chandra de la NASA pour briser la cause d'une formation remarquable d'ondes radio qu'ils ont surnommé le \"Treble Clef\" parce que sa forme distincte ressemble fortement au symbole musical."
+    },
+    {
+      "title": "NASA’s SpaceX CRS-35 Launch Jellyfish",
+      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crs-35-launch/",
+      "source": "NASA Images",
+      "summary": "The exhaust plumes of a SpaceX Falcon 9 rocket carrying the company’s Dragon spacecraft are seen illuminated by sunlight against the predawn sky during the launch of NASA’s SpaceX CRS-35 mission, Tuesday, Oct. 13, 2026, as seen from Cocoa Beach, Florida. The light makes the plumes look like a jellyfish in the sky.",
+      "published": "2026-10-14T15:19:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq20261013-admin-0005orig.jpg",
+      "title_fr": "SpaceX CRS-35 lance la Jellyfish",
+      "summary_fr": "Les panaches d'échappement d'une fusée SpaceX Falcon 9 transportant l'entreprise sont vus illuminés par la lumière du soleil contre le ciel prédateur lors du lancement de la mission SpaceX CRS-35 de NASA, mardi 13 octobre 2026, comme vu de Cocoa Beach, Floride. La lumière fait que les panaches ressemblent à une méduse dans le ciel."
+    },
+    {
+      "title": "Transporter-18 SmallSats Encapsulation",
+      "url": "https://www.nasa.gov/image-detail/afs-8-101-1315/",
+      "source": "NASA Images",
+      "summary": "Three NASA-supported small spacecraft, shown along with many commercial payloads, before being encapsulated in a SpaceX Falcon 9. The rocket launched the payloads into low-Earth orbit at 11:32 a.m. PDT Thursday, Oct. 1, 2026, as part of the company’s Transporter-18 mission from Space Launch Complex 4 East at Vandenberg Space Force Base in California.",
+      "published": "2026-10-13T17:52:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20261001-ph-spx01-0001orig.jpg",
+      "title_fr": "Transporteur-18 SmallSats Encapsulation",
+      "summary_fr": "Trois petits vaisseaux spatiaux soutenus par la NASA, montrés avec de nombreuses charges utiles commerciales, avant d'être encapsulés dans un Faucon SpaceX 9. La fusée a lancé les charges utiles sur orbite terrestre basse à 11 h 32 HAP jeudi 1er octobre 2026, dans le cadre de la mission Transporter-18 de la compagnie du complexe de lancement spatial 4 Est à la base de Vandenberg en Californie."
+    },
+    {
+      "title": "Cosmic House of Mirrors",
+      "url": "https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
+      "source": "NASA Images",
+      "summary": "This NASA/ESA/CSA James Webb Space Telescope Picture of the Month features galaxies in incredible detail that have been warped and multiplied like they’ve stepped into a house of mirrors.",
+      "published": "2026-10-09T14:28:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55558916046-731625cbe5-o.jpg",
+      "title_fr": "Maison cosmique des miroirs",
+      "summary_fr": "Cette image du télescope spatial James Webb de la NASA/ESA/CSA présente des galaxies dans des détails incroyables qui ont été déformées et multipliées comme elles ont pénétré dans une maison de miroirs."
+    },
+    {
+      "title": "Crew-12 Returns to Earth",
+      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-12-splashdown-2/",
+      "source": "NASA Images",
+      "summary": "The SpaceX Crew Dragon Freedom spacecraft is seen as it lands with NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev aboard in the Pacific Ocean off the coast of Los Angeles, Calif., Thursday, Oct. 8, 2026.",
+      "published": "2026-10-08T18:53:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55577377940-a59482db3e-o.jpg",
+      "title_fr": "Crew-12 revient sur Terre",
+      "summary_fr": "Le vaisseau spatial SpaceX Crew Dragon Freedom est vu comme il atterrit avec les astronautes de la NASA Jessica Meir et Jack Hathaway, l'astronaute de l'ESA (Agence spatiale européenne) Sophie Adenot, et le cosmonaute Roscosmos Andrey Fedyaev à bord dans l'océan Pacifique au large de Los Angeles, Californie, jeudi 8 octobre 2026."
+    },
+    {
+      "title": "Artemis II Crew Moon Photo Annotations",
+      "url": "https://www.nasa.gov/image-detail/fd07_impact-flashes/",
+      "source": "NASA Images",
+      "summary": "A visualization of a dark Moon eclipsing the Sun is marked with handwritten notes in this April 6, 2026, screenshot from an Artemis II crew member's tablet.",
+      "published": "2026-10-07T15:46:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/art002e016252.jpg",
+      "title_fr": "Artemis II Annotations photo de lune de l'équipage",
+      "summary_fr": "Une visualisation d'une lune sombre éclipsant le Soleil est marquée de notes manuscrites dans ce 6 avril 2026, screenshot d'une tablette d'équipage Artemis II."
+    },
+    {
+      "title": "Astronomers Solve Cosmic Cold Case with NASA Hubble Data",
+      "url": "https://www.nasa.gov/image-detail/stsci-01m3cbk3t6srkp4q7wv9cgfgw9/",
+      "source": "NASA Images",
+      "summary": "This artist’s concept depicts a possible explanation for the unusual chemical abundances NASA’s Hubble Space Telescope detected in the HS 0209+0832 system: a second-generation planet orbiting the white dwarf star.",
+      "published": "2026-10-06T16:17:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/stsci-01m3cbk3t6srkp4q7wv9cgfgw9.jpg",
+      "title_fr": "Les astronomes résolvent le cas du froid cosmique avec les données Hubble de la NASA",
+      "summary_fr": "Ce concept d'artiste décrit une explication possible de l'abondance chimique inhabituelle NASA.Le télescope spatial Hubble détecté dans le système HS 0209+0832 : une planète de deuxième génération autour de l'étoile naine blanche."
+    },
+    {
+      "title": "NASA Astronaut Christina Koch at Eagles vs. Rams",
+      "url": "https://www.nasa.gov/image-detail/nasas-inspiration-tour-at-lincoln-financial-field/",
+      "source": "NASA Images",
+      "summary": "NASA astronaut and mission specialist of the agency's Artemis II mission, Christina Koch, led the fans in singing the Eagles Fight Song from the field at an NFL game between the Philadelphia Eagles and the Los Angeles Rams at Lincoln Financial Field on Sunday, Oct. 4, 2026, in Philadelphia.",
+      "published": "2026-10-05T17:45:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq202610040010orig.jpg",
+      "title_fr": "L'astronaute de la NASA Christina Koch à Eagles vs Rams",
+      "summary_fr": "L'astronaute de la NASA et spécialiste de mission de la mission Artemis II de l'agence, Christina Koch, a dirigé les fans en chantant la chanson de combat Eagles du terrain lors d'un match NFL entre les Eagles de Philadelphie et les Rams de Los Angeles au Lincoln Financial Field le dimanche 4 octobre 2026, à Philadelphie."
+    },
+    {
+      "title": "NASA's DAVINCI Probe Can Stand the Heat",
+      "url": "https://www.nasa.gov/image-detail/davinci-heat-test-1/",
+      "source": "NASA Images",
+      "summary": "An engineering model of NASA’s DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) descent probe passed a key test that ran from Aug. 28 to Sept. 10, showing it can survive the extreme temperatures of Venus.",
+      "published": "2026-10-02T19:04:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/davinci-heat-test-1.jpg",
+      "title_fr": "La sonde DAVINCI de la NASA peut supporter la chaleur",
+      "summary_fr": "Un modèle d'ingénierie de la sonde de descente DAVINCI (Dep Atmosphere Venus Investigation of Noble Gas, Chemistry, and Imaging) de la NASA a passé un test clé qui s'est déroulé du 28 août au 10 septembre, montrant qu'il peut survivre aux températures extrêmes de Vénus."
+    },
+    {
+      "title": "NASA’s SpaceX Crew-13 Launches",
+      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
+      "source": "NASA Images",
+      "summary": "A SpaceX Falcon 9 rocket carrying the company's Dragon spacecraft is launched on NASA’s SpaceX Crew-13 mission to the International Space Station with NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov aboard, Thursday, Oct. 1, 2026, from Cape Canaveral Space Force Station in Florida.",
+      "published": "2026-10-01T18:07:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg",
+      "title_fr": "SpaceX Crew-13 lance",
+      "summary_fr": "Une fusée SpaceX Falcon 9 transportant l'engin spatial Dragon de la compagnie est lancée sur la mission SpaceX Crew-13 de la NASA à la Station spatiale internationale avec les astronautes Jessica Watkins et Luke Delaney, l'astronaute de l'ASC (Agence spatiale canadienne) Joshua Kutryk, et le cosmonaute Roscosmos Sergey Teteryatnikov à bord, jeudi 1er octobre 2026, de la station de la Force spatiale Cap Canaveral en Floride."
+    },
+    {
+      "title": "Star Trails",
+      "url": "https://www.nasa.gov/image-detail/iss075e0144232/",
+      "source": "NASA Images",
+      "summary": "This long-duration image shows star trails above Earth and the blue lights of fishing boats and the yellow lights of Indonesian cities stretching below the International Space Station as it orbited 258 miles above the Banda Sea.",
+      "published": "2026-09-30T17:51:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/iss075e0144232orig.jpg",
+      "title_fr": "Sentiers d'étoiles",
+      "summary_fr": "Cette image de longue durée montre les traces d'étoiles au-dessus de la Terre et les lumières bleues des bateaux de pêche et les lumières jaunes des villes indonésiennes s'étendant sous la Station Spatiale Internationale alors qu'elle était à 258 milles au-dessus de la mer de Banda."
+    },
+    {
+      "title": "Crew-13 Rocket and Spacecraft at Launch Pad",
+      "url": "https://www.nasa.gov/image-detail/afs-8-101-1312/",
+      "source": "NASA Images",
+      "summary": "Ahead of launch of NASA’s SpaceX Crew-13 mission, a SpaceX Falcon 9 rocket, with the Dragon spacecraft atop, is vertical at the launch pad of Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida on Sunday, Sept. 27, 2026.",
+      "published": "2026-09-29T15:33:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55555912182-5c7a52ae0f-o.jpg",
+      "title_fr": "Crew-13 Rocket et Spacecraft au lanceur Pad",
+      "summary_fr": "Avant le lancement de la mission SpaceX Crew-13 de la NASA, une fusée SpaceX Falcon 9, avec le vaisseau spatial Dragon au sommet, est verticale au point de lancement du complexe de lancement spatial 40 à Cap Canaveral, en Floride, le dimanche 27 septembre 2026."
+    },
+    {
+      "title": "Space Station View of Earth at Night",
+      "url": "https://www.nasa.gov/image-detail/gmt251_08_43_jessica-meir_northern-aurora-cupola-14mm/",
+      "source": "NASA Images",
+      "summary": "This nighttime view of the United States, dotted with city lights looking toward New York City (center), was taken at approximately 3:40 a.m. local time from the International Space Station as it orbited 259 miles above Earth.",
+      "published": "2026-09-28T15:22:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55534901810-95d2f06788-o.jpg",
+      "title_fr": "Vue de la Terre de nuit sur la station spatiale",
+      "summary_fr": "Cette vue nocturne des États-Unis, parsemée de lumières de ville tournées vers New York (centre), a été prise vers 3 h 40 heure locale de la Station spatiale internationale alors qu'elle était en orbite à 259 milles au-dessus de la Terre."
+    },
+    {
+      "title": "Hubble Spots Chaotic Secret in Galaxy",
+      "url": "https://www.nasa.gov/image-detail/a-galaxy-spinning-out-of-sync/",
+      "source": "NASA Images",
+      "summary": "Though the spiral galaxy in this ESA/Hubble Picture of the Month seems serene, it hides a chaotic secret.",
+      "published": "2026-09-25T15:54:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55534741297-34e5a9d414-o.jpg",
+      "title_fr": "Hubble Spots Chaotique Secret dans Galaxy",
+      "summary_fr": "Bien que la galaxie spirale dans cette image ESA/Hubble du mois semble sereine, elle cache un secret chaotique."
+    },
+    {
+      "title": "Practicing for Safe Landings on the Moon and Beyond",
+      "url": "https://www.nasa.gov/image-detail/nasa-navigation-experiment-shows-promise-for-landing-on-other-planets/",
+      "source": "NASA Images",
+      "summary": "An Alta-X drone flies an advanced guidance and navigation system known as the Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) experiment near NASA’s Armstrong Flight Research Center in Edwards, California, on Thursday, Aug. 27, 2026.",
+      "published": "2026-09-24T16:36:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/afrc2026-0179-18orig.jpg",
+      "title_fr": "Pratiquer pour des atterrissages sûrs sur la Lune et au-delà",
+      "summary_fr": "Un drone Alta-X pilote un système avancé de guidage et de navigation connu sous le nom d'expérience Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) près de NASA."
+    },
+    {
+      "title": "NASA's Hubble Telescope Reaches Milestone, Looks for Elusive Supernova",
+      "url": "https://www.nasa.gov/image-detail/stsci-h-p26023a-m-2000x1207/",
+      "source": "NASA Images",
+      "summary": "An image from NASA's Hubble Space Telescope of galaxy cluster MACS J0417 is part of repeated observations to monitor for the reappearance of supernova Athena, which can help astronomers measure the expansion rate of the universe.",
+      "published": "2026-09-23T18:45:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/stsci-h-p26023a-m-2000x1207-1.jpg",
+      "title_fr": "Le télescope Hubble de la NASA atteint Milestone, cherche une supernova insaisissable",
+      "summary_fr": "Une image du télescope spatial Hubble de la NASA du groupe de galaxies MACS J0417 fait partie d'observations répétées pour surveiller la réapparition de la supernova Athena, qui peut aider les astronomes à mesurer le taux d'expansion de l'univers."
+    },
+    {
+      "title": "NASA's Chandra Finds Unusual Objects in Pinwheel Galaxy",
+      "url": "https://www.nasa.gov/image-detail/m101-lg/",
+      "source": "NASA Images",
+      "summary": "Using NASA’s Chandra X-ray Observatory, scientists have discovered a new class of objects behaving unlike any they have seen before.",
+      "published": "2026-09-22T15:44:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/m101-lg.jpg",
+      "title_fr": "Chandra de la NASA trouve des objets inhabituels dans Pinwheel Galaxy",
+      "summary_fr": "À l'aide de l'Observatoire des rayons X Chandra de la NASA, les scientifiques ont découvert une nouvelle classe d'objets qui se comportent différemment de ceux qu'ils ont vus auparavant."
+    },
+    {
+      "title": "NASA Astronaut Reid Wiseman Attends Ravens vs. Saints Game",
+      "url": "https://www.nasa.gov/image-detail/nasas-inspiration-tour-at-mt-bank-stadium/",
+      "source": "NASA Images",
+      "summary": "NASA astronaut and commander of the agency’s Artemis II mission, Reid Wiseman, a Baltimore native, takes a selfie with fans at an NFL game between the New Orleans Saints and the Baltimore Ravens at M&T Bank Stadium, Sunday, Sept. 20, 2026, in Baltimore.",
+      "published": "2026-09-21T18:46:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55540215826-eb77fe7409-o.jpg",
+      "title_fr": "L'astronaute Reid Wiseman assiste à Ravens contre Saints Game",
+      "summary_fr": "L'astronaute de la NASA et commandant de la mission Artemis II, Reid Wiseman, originaire de Baltimore, prend un selfie avec des fans lors d'un match NFL entre les Saints de la Nouvelle-Orléans et les Ravens de Baltimore au stade M&T Bank, dimanche 20 septembre 2026, à Baltimore."
+    },
+    {
+      "title": "COSI Telescope Comes Together",
+      "url": "https://www.nasa.gov/image-detail/cosi-2026july-01/",
+      "source": "NASA Images",
+      "summary": "UC Berkeley engineers and managers watch as the COSI (Compton Spectrometer and Imager) detector assembly is slowly raised from a table in this July 8, 2026, image.",
+      "published": "2026-09-18T15:46:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cosi-2026july-01.jpg",
+      "title_fr": "Le télescope COSI se réunit",
+      "summary_fr": "Les ingénieurs et gestionnaires de l'UC Berkeley observent que l'assemblage du détecteur COSI (Compton Spectrometer and Imager) est lentement relevé d'une table dans ce 8 juillet 2026, image."
+    },
+    {
+      "title": "NASA Unveils Enterprise, the First Space Shuttle",
+      "url": "https://www.nasa.gov/image-detail/the-shuttle-enterprise-with-star-trek-cast/",
+      "source": "NASA Images",
+      "summary": "The rollout ceremony for NASA’s first space shuttle, OV-101, coincided with Constitution Day of the nation’s bicentennial on Sept.17, 1976. Although the orbiter was originally planned to be named Constitution, Star Trek fans successfully convinced President Gerald Ford to name it Enterprise after the series’ fictional starship.",
+      "published": "2026-09-17T15:23:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/9467279838-faa6134db8-o.jpg",
+      "title_fr": "La NASA dévoile Enterprise, la première navette spatiale",
+      "summary_fr": "La cérémonie de déploiement de la première navette spatiale de la NASA, OV-101, a coïncidé avec le bicentenaire du Jour de la Constitution de la nation, le 17 septembre 1976. Bien que l'orbiteur ait été initialement prévu pour être nommé Constitution, les fans de Star Trek ont réussi à convaincre le président Gerald Ford de le nommer Enterprise d'après le vaisseau fictif de la série."
+    },
+    {
+      "title": "Indonesia's Anak Krakatau",
+      "url": "https://www.nasa.gov/image-detail/krakatau-oli-20260905-lrg/",
+      "source": "NASA Images",
+      "summary": "Anak Krakatau erupts ash and volcanic gases in this image acquired with the OLI (Operational Land Imager) on Landsat 8 on Sept. 5, 2026.",
+      "published": "2026-09-16T15:28:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/krakatau-oli-20260905-lrg.jpg",
+      "title_fr": "L'Indonésie Anak Krakatau",
+      "summary_fr": "Anak Krakatau fait éruption de cendres et de gaz volcaniques dans cette image acquise avec le OLI (Operational Land Imager) sur Landsat 8 le 5 septembre 2026."
     }
   ],
   "sources": [
@@ -259,8 +858,8 @@
     },
     {
       "source": "NASA Images",
-      "status": "error",
-      "detail": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "count": 60
     },
     {
       "source": "ESA",
