@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-14T06:26:04.714229+00:00",
+  "updated_at": "2026-12-15T05:04:31.725003+00:00",
   "articles": [
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "source": "NASA",
+      "summary": "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed to support future crew rotations as early as 2028. The spacecraft also will carry some cargo and supplies to the orbiting laboratory. Starliner will launch on a United Launch Alliance Atlas V rocket from Space Launch Complex-41 at Cape Canaveral Space Force Station in Florida. Mission teams currently are completing mission readiness assessments, and an official launch target date has not been set.",
+      "published": "2026-12-14T21:57:22+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
+      "title_fr": "La NASA invite les médias au lancement de BoeingS Starliner",
+      "summary_fr": "La NASA et Boeing se préparent à piloter un vaisseau spatial Starliner CST-100 sans équipage dès janvier 2027 dans le cadre d'une mission d'ingénierie appelée Starliner-1. La mission évaluera les performances techniques du système et éclairera les plans de refonte des engins spatiaux nécessaires pour appuyer les futures rotations de l'équipage dès 2028. Le vaisseau transportera également des cargaisons et des fournitures au laboratoire en orbite. Starliner lancera une fusée Atlas V de United Launch Alliance à partir du complexe de lancement spatial 41 à la station de la Force spatiale de Cap Canaveral en Floride. Les équipes de la mission achèvent actuellement les évaluations de l'état de préparation de la mission, et aucune date de lancement officielle n'a été fixée."
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+      "source": "NASA Images",
+      "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026.",
+      "published": "2026-12-14T19:09:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+      "title_fr": "Cyclones Spinning en direction opposée",
+      "summary_fr": "Deux cyclones tropicaux tourbillonnent de part et d'autre de l'équateur sur l'océan Indien dans cette image acquise par le VIIRS (Visible Infrared Imaging Radiometer Suite) sur le satellite NOAA-20 le 10 décembre 2026."
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "source": "NASA",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+      "published": "2026-12-14T19:08:48+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+      "title_fr": "Cyclones Spinning en direction opposée",
+      "summary_fr": "La VIIRS (Visible Infrared Imaging Radiometer Suite) du satellite NOAA-20 a capturé cette image le 10 décembre 2026. Deux cyclones tropicaux y sont apparus côte à côte comme des images proches de l'océan Indien. Kaani, au nord de l'équateur, tournait dans le sens contraire des aiguilles d'une montre, tandis que Bertrand, au sud de la ligne imaginaire, filait dans le sens des aiguilles d'une montre. En savoir plus. Crédit texte: NASA/Kathryn [...]"
+    },
+    {
+      "title": "NASA Data to Discovery Challenge",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "source": "NASA",
+      "summary": "NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes. While each study was designed to address its own unique question, together the studies could yield more insights than anticipated. Because OSDR records follow shared ontologies and metadata formats, data from different studies can be compared, combined, and reanalyzed to reveal findings that no single experiment was built to find.",
+      "published": "2026-12-14T14:44:48+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
+      "title_fr": "Défi Données à la découverte de la NASA",
+      "summary_fr": "Le dépôt ouvert de données scientifiques de la NASA (OSDR) contient des données biologiques et environnementales issues d'expériences en vol spatial et dans des conditions spatiales simulées, couvrant des souris, des mouches de fruits, des plantes, des humains et des microbes. Bien que chaque étude ait été conçue pour répondre à sa propre question, les études ensemble pourraient donner plus de renseignements que prévu. Comme les enregistrements OSDR suivent des ontologies partagées et des formats de métadonnées, les données provenant de différentes études peuvent être comparées, combinées et réanalyses pour révéler les résultats qu'aucune expérience n'a été construite pour trouver."
+    },
+    {
+      "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+      "source": "ESA Science",
+      "summary": "is your current language. Based on your location, would you like to switch to ? Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments hundreds of millions of kilometres away from us?",
+      "published": "2026-12-14T14:00:00+00:00",
+      "image": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp",
+      "title_fr": "Comment une poussière secrète a-t-elle aidé à tester aveuglément les instruments Bepi Colombos?",
+      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Rencontrez Mercure Y, une poussière secrète créée en Allemagne et postée dans des laboratoires du monde entier pour les essais. Ont-ils réussi à identifier le contenu? Comment cela se traduit-il par des instruments à des centaines de millions de kilomètres de nous?"
+    },
     {
       "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
       "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
@@ -72,36 +122,6 @@
       "summary_fr": "Nous vivons dans un monde qui est défini par trois dimensions spatiales et une dimension temporelle. Les objets se déplacent dans ce domaine de deux façons. Un objet traduit, ou modifie l'emplacement, d'un point à l'autre. Et un objet tourne, ou change son attitude. En général, le mouvement de tout objet implique à la fois la traduction et la rotation. Les traductions sont en réponse directe aux forces extérieures. Les rotations sont en réponse directe aux couples ou aux moments extérieurs (forces de balayage). Le mouvement d'un aéronef est particulièrement complexe parce que les rotations et les traductions sont couplées; une rotation affecte l'ampleur et la direction des forces aérodynamiques qui affectent la traduction. Sous"
     },
     {
-      "title": "Motion of Free Falling Object",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "source": "NASA",
-      "summary": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. The acceleration is constant and equal to the gravitational acceleration g which is 9.8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner. Knowing the acceleration, we ca",
-      "published": "2026-12-11T17:04:57+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
-      "title_fr": "Motion de chute libre",
-      "summary_fr": "Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. Un objet qui se déplace seulement à cause de l'action de la gravité est dit être la chute libre et son mouvement est décrit par la deuxième loi de Newton. Avec l'algèbre nous pouvons résoudre pour l'accélération d'un objet de chute libre. L'accélération est constante et égale à l'accélération gravitationnelle g qui est de 9,8 mètres par seconde carrée au niveau de la mer sur la Terre. Le poids, la taille et la forme de l'objet ne sont pas un facteur dans la description d'une chute libre. Dans un vide, une balle de plage tombe avec la même accélération qu'un avion de ligne. Connaissant l'accélération, nous ca"
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "source": "NASA",
-      "summary": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g : the value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be free falling . If the object falls through the atmosphere, there is an additional drag force acting on ",
-      "published": "2026-12-11T17:04:40+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
-      "title_fr": "Chute libre sans résistance à l'air",
-      "summary_fr": "Un objet qui tombe dans un vide est soumis à une seule force extérieure, la force gravitationnelle, exprimée comme le poids de l'objet. L'équation de poids définit le poids W comme étant égal à la masse de l'objet m fois l'accélération gravitationnelle g : la valeur de g est de 9,8 mètres par seconde carrée sur la surface de la terre. L'accélération gravitationnelle g diminue avec le carré de la distance du centre de la terre. Mais pour de nombreux problèmes pratiques, nous pouvons supposer que ce facteur est constant. Un objet qui se déplace à cause de l'action de la gravité seule est dit être la chute libre. Si l'objet tombe dans l'atmosphère, il y a une force de traînée supplémentaire agissant sur"
-    },
-    {
-      "title": "Falling Object with Air Resistance",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "source": "NASA",
-      "summary": "An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g : The value of g is 9.8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on t",
-      "published": "2026-12-11T17:04:24+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
-      "title_fr": "Objet en chute avec résistance à l'air",
-      "summary_fr": "Un objet qui tombe dans l'atmosphère est soumis à deux forces extérieures. La première force est la force gravitationnelle, exprimée en poids de l'objet, et la seconde force est la traînée aérodynamique de l'objet. L'équation de poids définit le poids W comme étant égal à la masse m de l'objet multipliée par l'accélération gravitationnelle g : La valeur de g est de 9,8 mètres par seconde carrée sur la surface de la terre. L'accélération gravitationnelle diminue avec le carré de la distance du centre de la terre. Mais pour la plupart des problèmes pratiques dans l'atmosphère, nous pouvons supposer que ce facteur est constant. Si l'objet tombait dans un vide, ce serait la seule force agissant sur t"
-    },
-    {
       "title": "Close Black Hole Pair Confirmed by Chandra",
       "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
       "source": "NASA Images",
@@ -165,11 +185,11 @@
       "title": "First images from Roman space telescope unveiled",
       "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? Seven new views from the NASA-led Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+      "summary": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
       "published": "2026-12-08T08:00:00+00:00",
       "image": "https://media.esa.int/global/public/on-demand/image/2026/12/402970/image-thumb__402970__fit_large/carina-4k.12690276.webp",
       "title_fr": "Les premières images du télescope spatial romain dévoilées",
-      "summary_fr": "est votre langue actuelle. En fonction de votre emplacement, souhaitez-vous passer à ? Sept nouvelles vues du télescope spatial romain Nancy Grace dirigé par la NASA mettent en évidence la puissance d'arpentage rapide de l'Univers en haute résolution et prouvent de nouvelles technologies qui seront finalement utilisées pour imager directement des planètes en dehors de notre système solaire."
+      "summary_fr": "Sept nouvelles vues du télescope spatial romain Nancy Grace montrent la puissance d'arpentage rapide de l'Univers en haute résolution et prouvent de nouvelles technologies qui seront utilisées en fin de compte pour imager directement des planètes en dehors de notre système solaire."
     },
     {
       "title": "NASA's Roman Space Telescope First Images Revealed",
@@ -591,16 +611,6 @@
       "summary_fr": "Cette image du télescope spatial Hubble de la NASA présente la galaxie en spirale intermédiaire NGC 1827, située à environ 37 millions d'années-lumière dans la constellation Columba, la colombe."
     },
     {
-      "title": "Stars brewing in a nebulous cauldron",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/stars-brewing-in-a-nebulous-cauldron",
-      "source": "ESA Science",
-      "summary": "In this Picture of the Month from the NASA/ESA James Webb Space Telescope, we visit a turbulent cauldron of star formation to see what is brewing inside dense clumps of gas. This is a star-forming region named LHA 120-N 159, or simply N159, located 161 000 light-years away in the Large Magellanic Cloud (LMC), one of the satellite galaxies orbiting the Milky Way galaxy. This image spans about 230 light-years across.",
-      "published": "2026-10-22T08:00:00+00:00",
-      "image": "https://media.esa.int/global/public/common/image/2026/11/402224/image-thumb__402224__fit_large/stars-brewing-in-a-nebulous-cauldron.e4da8aaa.webp",
-      "title_fr": "Des étoiles brassant dans un chaudron nébuleux",
-      "summary_fr": "Dans cette photo du mois du télescope spatial NASA/ESA James Webb, nous visitons un chaudron turbulent de formation d'étoiles pour voir ce qui brasse à l'intérieur de touffes denses de gaz. C'est une région stellaire nommée LHA 120-N 159, ou tout simplement N159, située à 161 000 années-lumière dans le Grand Nuage Magellan (LMC), l'une des galaxies satellites orbitant la galaxie de la Voie lactée. Cette image s'étend sur environ 230 années-lumière."
-    },
-    {
       "title": "Science on the Space Station with NASA Astronaut Jessica Watkins",
       "url": "https://www.nasa.gov/image-detail/iss075e0190239/",
       "source": "NASA Images",
@@ -838,16 +848,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/9467279838-faa6134db8-o.jpg",
       "title_fr": "La NASA dévoile Enterprise, la première navette spatiale",
       "summary_fr": "La cérémonie de déploiement de la première navette spatiale de la NASA, OV-101, a coïncidé avec le bicentenaire du Jour de la Constitution de la nation, le 17 septembre 1976. Bien que l'orbiteur ait été initialement prévu pour être nommé Constitution, les fans de Star Trek ont réussi à convaincre le président Gerald Ford de le nommer Enterprise d'après le vaisseau fictif de la série."
-    },
-    {
-      "title": "Indonesia's Anak Krakatau",
-      "url": "https://www.nasa.gov/image-detail/krakatau-oli-20260905-lrg/",
-      "source": "NASA Images",
-      "summary": "Anak Krakatau erupts ash and volcanic gases in this image acquired with the OLI (Operational Land Imager) on Landsat 8 on Sept. 5, 2026.",
-      "published": "2026-09-16T15:28:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/krakatau-oli-20260905-lrg.jpg",
-      "title_fr": "L'Indonésie Anak Krakatau",
-      "summary_fr": "Anak Krakatau fait éruption de cendres et de gaz volcaniques dans cette image acquise avec le OLI (Operational Land Imager) sur Landsat 8 le 5 septembre 2026."
     }
   ],
   "sources": [
