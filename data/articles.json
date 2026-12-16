@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-16T03:43:32.658977+00:00",
+  "updated_at": "2026-12-16T15:23:03.468043+00:00",
   "articles": [
+    {
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "source": "NASA",
+      "summary": "For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping at America’s largest rocket propulsion test site to make sure rocket fuel, gases, and cryogenic liquid systems flow safely and without leaks. After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies.",
+      "published": "2026-12-16T13:16:11+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg",
+      "title_fr": "Entrepreneur de la fonction publique : la NASA accueille Micah Jones",
+      "summary_fr": "Pendant près de trois décennies, il a contribué à la construction et à l'entretien de systèmes complexes, de tubes de composants et de tuyauteries métalliques sur le plus grand site d'essai de propulsion de fusées d'Amérique pour s'assurer que le carburant, les gaz et les systèmes liquides cryogéniques circulent en toute sécurité et sans fuites. Après avoir passé la majeure partie de sa carrière de 27 ans comme entrepreneur, il a officiellement rejoint l'agence comme fonctionnaire en juin dernier dans le cadre d'une initiative visant à rétablir les compétences de base."
+    },
+    {
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "source": "NASA",
+      "summary": "This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant. The observation is part of General Observer Program 17410 , which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant. Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far a",
+      "published": "2026-12-16T13:06:22+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
+      "title_fr": "La NASA s'empare d'une étoile en explosion",
+      "summary_fr": "Cette nouvelle image du télescope spatial Hubble de la NASA s'appuie sur l'une des missions qui définissent les legs scientifiques : mesurer le taux d'expansion de l'univers, ou le Hubble Constant. L'observation s'inscrit dans le cadre du Programme général d'observation 17410 , qui profite de la couverture multi-onde d'instruments Hubble pour regarder des étoiles explosant dans différents types de lumière. Appelées supernovae de type Ia, ces étoiles explosantes servent de repères de distance fiables (ou bougies standard) que les astronomes utilisent pour mesurer le Hubble Constant. Parce que les scientifiques connaissent leur luminosité réelle, ils peuvent comparer cette valeur à la luminosité apparente d'une supernova de type Ia dans une image donnée pour mesurer jusqu'où un"
+    },
+    {
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula . It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud , a network of cold clouds of dust and molecular hydrog",
+      "published": "2026-12-16T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&h=1024&fit=clip",
+      "title_fr": "APOD: 2026 Décembre 16 – LBN 777: la nébuleuse de l'aigle bébé",
+      "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication: De Baby Eagle à baby stars! Aujourd'hui l'image révèle LBN 777 , également connu sous le nom de nébuleuse de l'aigle bébé . Bien que relativement faible, cette nébuleuse est répertoriée dans Beverly Lynds. Sa lueur jaune-brun n'est pas produite par le nuage lui-même. Au lieu de cela, la lumière étoilée disperse de minuscules grains de poussière, transformant une autre région sombre de l'espace en nébuleuse réfléchissante. Il convient que le Baby Eagle soit situé dans le nuage moléculaire Taurus, un réseau de nuages froids de poussière et d'hydrog moléculaire"
+    },
+    {
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "source": "NASA",
+      "summary": "Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’s the season when many farmers in Punjab and other states rush to burn off plant \"stubble\" after the rice harvest as they prepare to sow winter wheat. The practice contributes to pollution surges that can push particulate matter concentrations well above the amount considered safe, affecting hundreds of millions of people in the densely populated Indo-Gangetic Plain . Remote-sensing scientists and other observers track the burning season every year using a range of satellites. Monitoring the 2026 burning season has been particularly illuminating, NASA research",
+      "published": "2026-12-16T05:01:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip",
+      "title_fr": "Yeux Aqua Satellite Feu de Punjab",
+      "summary_fr": "Au cours des dernières décennies, les images satellitaires du nord de l'Inde sont devenues routinières, en particulier d'octobre à décembre. C'est la saison où de nombreux fermiers du Pendjab et d'autres États se précipitent pour brûler des plantes « bouillies » après la récolte de riz alors qu'ils se préparent à semer du blé d'hiver. Cette pratique contribue aux poussées de pollution qui peuvent pousser les concentrations de particules bien au-dessus de la quantité considérée comme sûre, affectant des centaines de millions de personnes dans la plaine indo-gangétique densément peuplée. Des scientifiques à télédétection et d'autres observateurs suivent la saison de brûlage chaque année à l'aide d'une gamme de satellites. La surveillance de la saison de brûlage 2026 a été particulièrement éclairante, recherche de la NASA"
+    },
     {
       "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
       "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
@@ -72,26 +112,6 @@
       "summary_fr": "Découvrez le cosmos ! Chaque jour est présentée une image ou une photographie différente de notre univers fascinant, ainsi qu'une brève explication écrite par un astronome professionnel. Explication : Pourquoi le soleil ressemble-t-il à une balle de tennis floue ? Aujourd'hui, l'image de lumière de l'hydrogène est un composite de 12 jours à partir de mai 2026, inversée en luminosité pour mettre en évidence les filaments plus froids, généralement sombres du plasma dans la chromosphère magnétique active du Soleil. Alors que le Soleil tourne de gauche à droite, un motif émerge : les filaments flous, en forme de ruban, près de l'équateur. Pourquoi ? Parce que le Soleil n'est pas solide. La croûte terrestre maintient chaque morceau en mouvement au même rythme. Contrairement à la Terre, le Soleil est une énorme boule de plasma de type liquide"
     },
     {
-      "title": "Many Shades of Lake Magadi",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "source": "NASA",
-      "summary": "Nestled within faults in the Great Rift Valley , Lake Magadi in Kenya puts on colorful displays that can seem more like the stuff of holiday decor than products of the natural world. With a crust of sodium salts forming its base, the hypersaline lake is fed by hot springs and ephemeral streams along its perimeter. Its water level and salinity fluctuate with the seasons, and different conditions produce various shades of pink, green, and red. Lake Magadi shows some of its many colors in these images, captured in November and December 2026 with the OLI (Operational Land Imager) on Landsat 8 and Landsat 9 , respectively. On November 19, the lake holds some water amid Kenya’s short rainy season ",
-      "published": "2026-12-15T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_th.jpg?w=1024&h=682&fit=clip",
-      "title_fr": "Plusieurs nuances du lac Magadi",
-      "summary_fr": "Niché dans des failles dans la grande vallée du Rift, le lac Magadi au Kenya met sur des écrans colorés qui peuvent sembler plus comme la matière de la décoration de vacances que les produits du monde naturel. Avec une croûte de sels de sodium formant sa base, le lac hypersaline est alimenté par des sources chaudes et des ruisseaux éphémères le long de son périmètre. Son niveau d'eau et salinité fluctuent avec les saisons, et différentes conditions produisent diverses nuances de rose, vert et rouge. Le lac Magadi montre certaines de ses nombreuses couleurs dans ces images, capturées en novembre et décembre 2026 avec le OLI (Operational Land Imager) sur Landsat 8 et Landsat 9 , respectivement. Le 19 novembre, le lac tient un peu d'eau au milieu du Kenya"
-    },
-    {
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "source": "NASA",
-      "summary": "NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed to support future crew rotations as early as 2028. The spacecraft also will carry some cargo and supplies to the orbiting laboratory. Starliner will launch on a United Launch Alliance Atlas V rocket from Space Launch Complex-41 at Cape Canaveral Space Force Station in Florida. Mission teams currently are completing mission readiness assessments, and an official launch target date has not been set.",
-      "published": "2026-12-14T21:57:22+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
-      "title_fr": "La NASA invite les médias au lancement de BoeingS Starliner",
-      "summary_fr": "La NASA et Boeing se préparent à piloter un vaisseau spatial Starliner CST-100 sans équipage dès janvier 2027 dans le cadre d'une mission d'ingénierie appelée Starliner-1. La mission évaluera les performances techniques du système et éclairera les plans de refonte des engins spatiaux nécessaires pour appuyer les futures rotations de l'équipage dès 2028. Le vaisseau transportera également des cargaisons et des fournitures au laboratoire en orbite. Starliner lancera une fusée Atlas V de United Launch Alliance à partir du complexe de lancement spatial 41 à la station de la Force spatiale de Cap Canaveral en Floride. Les équipes de la mission achèvent actuellement les évaluations de l'état de préparation de la mission, et aucune date de lancement officielle n'a été fixée."
-    },
-    {
       "title": "Cyclones Spinning in Opposite Directions",
       "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
       "source": "NASA Images",
@@ -100,26 +120,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
       "title_fr": "Cyclones Spinning en direction opposée",
       "summary_fr": "Deux cyclones tropicaux tourbillonnent de part et d'autre de l'équateur sur l'océan Indien dans cette image acquise par le VIIRS (Visible Infrared Imaging Radiometer Suite) sur le satellite NOAA-20 le 10 décembre 2026."
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "source": "NASA",
-      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
-      "published": "2026-12-14T19:08:48+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-      "title_fr": "Cyclones Spinning en direction opposée",
-      "summary_fr": "La VIIRS (Visible Infrared Imaging Radiometer Suite) du satellite NOAA-20 a capturé cette image le 10 décembre 2026. Deux cyclones tropicaux y sont apparus côte à côte comme des images proches de l'océan Indien. Kaani, au nord de l'équateur, tournait dans le sens contraire des aiguilles d'une montre, tandis que Bertrand, au sud de la ligne imaginaire, filait dans le sens des aiguilles d'une montre. En savoir plus. Crédit texte: NASA/Kathryn [...]"
-    },
-    {
-      "title": "NASA Data to Discovery Challenge",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "source": "NASA",
-      "summary": "NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes. While each study was designed to address its own unique question, together the studies could yield more insights than anticipated. Because OSDR records follow shared ontologies and metadata formats, data from different studies can be compared, combined, and reanalyzed to reveal findings that no single experiment was built to find.",
-      "published": "2026-12-14T14:44:48+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
-      "title_fr": "Défi Données à la découverte de la NASA",
-      "summary_fr": "Le dépôt ouvert de données scientifiques de la NASA (OSDR) contient des données biologiques et environnementales issues d'expériences en vol spatial et dans des conditions spatiales simulées, couvrant des souris, des mouches de fruits, des plantes, des humains et des microbes. Bien que chaque étude ait été conçue pour répondre à sa propre question, les études ensemble pourraient donner plus de renseignements que prévu. Comme les enregistrements OSDR suivent des ontologies partagées et des formats de métadonnées, les données provenant de différentes études peuvent être comparées, combinées et réanalyses pour révéler les résultats qu'aucune expérience n'a été construite pour trouver."
     },
     {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
