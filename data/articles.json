@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T20:33:55.918877+00:00",
+  "updated_at": "2026-12-18T05:20:07.617666+00:00",
   "articles": [
+    {
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "source": "NASA",
+      "summary": "As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, how they are supported from Earth will be critical to mission operations. Tune in to learn more about what the future of mission control looks like with the NASA administrator, current and former flight operations team members, and Moon Base leadership. The event will stream on a variety of platforms. Learn where to watch online:",
+      "published": "2026-12-17T23:11:51+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "source": "NASA",
+      "summary": "Written by Lucy Lim, Planetary Scientist at NASA's Goddard Space Flight Center This week we had to say goodbye to one of Curiosity's longtime data relay partners, the Mars Odyssey orbiter . Odyssey had its own very productive 25-year science mission , of course, so it had been much more than a relay for the rovers . Of special note to Curiosity fans was the neutron spectrometer experiment on Odyssey, which worked on the same principles as Curiosity's own (later) DAN instrument. Because it could detect the effects of hydrogen several tens of centimeters below the visible surface and thus “see” through dust, the Odyssey neutron instrument provided some of the first evidence for how widespread ",
+      "published": "2026-12-17T22:05:52+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip"
+    },
     {
       "title": "Northern Coalsack Nebula",
       "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
@@ -80,22 +96,6 @@
       "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view of Earth as the spacecraft flew over the Atlantic Ocean. Leading up to the flyby, the spacecraft collected data used to simulate a view of Earth as though it were distant exoplanets, evaluating for potential signs of habitability .",
       "published": "2026-12-16T16:45:01+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
-    },
-    {
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-      "source": "NASA",
-      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. 16, 2026 in Nature . “This research was really about looking at Earth as if you had never seen it before, you didn’t know what was there,” said Amy Simon, OSIRIS-APEX project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “As the spacecraft approached the planet, Earth on",
-      "published": "2026-12-16T16:00:54+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=1024&h=768&fit=clip"
-    },
-    {
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "source": "NASA",
-      "summary": "For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping at America’s largest rocket propulsion test site to make sure rocket fuel, gases, and cryogenic liquid systems flow safely and without leaks. After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies.",
-      "published": "2026-12-16T13:16:11+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg"
     },
     {
       "title": "Great Egret at NASA Kennedy",
