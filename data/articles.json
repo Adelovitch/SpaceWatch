@@ -1,21 +1,101 @@
 {
-  "updated_at": "2026-12-18T05:20:07.617666+00:00",
+  "updated_at": "2026-12-18T20:30:47.480980+00:00",
   "articles": [
     {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "source": "NASA",
-      "summary": "As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, how they are supported from Earth will be critical to mission operations. Tune in to learn more about what the future of mission control looks like with the NASA administrator, current and former flight operations team members, and Moon Base leadership. The event will stream on a variety of platforms. Learn where to watch online:",
-      "published": "2026-12-17T23:11:51+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg"
+      "summary": "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration. The research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard. Engineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link. Teams in the air and on the ground monitored the quantum signal, collected data, and adjusted the systems as conditions ",
+      "published": "2026-12-18T19:22:10+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg"
     },
     {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "title": "Space Station Festivities",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
       "source": "NASA",
-      "summary": "Written by Lucy Lim, Planetary Scientist at NASA's Goddard Space Flight Center This week we had to say goodbye to one of Curiosity's longtime data relay partners, the Mars Odyssey orbiter . Odyssey had its own very productive 25-year science mission , of course, so it had been much more than a relay for the rovers . Of special note to Curiosity fans was the neutron spectrometer experiment on Odyssey, which worked on the same principles as Curiosity's own (later) DAN instrument. Because it could detect the effects of hydrogen several tens of centimeters below the visible surface and thus “see” through dust, the Odyssey neutron instrument provided some of the first evidence for how widespread ",
-      "published": "2026-12-17T22:05:52+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip"
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "published": "2026-12-18T17:10:13+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
+    },
+    {
+      "title": "Space Station Festivities",
+      "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
+      "source": "NASA Images",
+      "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
+      "published": "2026-12-18T17:10:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "source": "NASA",
+      "summary": "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034. From a mounting point on one of Dragonfly’s landing skids and exposed to Titan’s frigid atmosphere, the DraGNS gamma-ray spectrometer uses gamma rays to characterize the ground beneath the rotorcraft each time it lands on Titan’s surface. The DraGNS neutron spectrometer is mounted in Dragonfly’s comparatively cozy interior, where it will measure neutrons reflected from Titan’s surface. Both neutrons and gamma rays allow scientists to assess the surface’s elemental composition and evaluate the best sites for more detailed chemical analyses.",
+      "published": "2026-12-18T16:56:28+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "source": "NASA",
+      "summary": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth's natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the Synthetic Aperture Radar (SAR) onboard the NISAR spacecraft launched on July 30, 2025. The instrument was developed with the help and support of the Earth Science Technology Office.",
+      "published": "2026-12-18T16:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/eic--esto/ESTO_Still2.png?w=1024&h=288&fit=clip"
+    },
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "source": "NASA",
+      "summary": "The multi-phase program funds early-stage ideas that could transform future NASA missions while engaging America’s innovators and entrepreneurs. These investments also strengthen NASA’s technology pipeline by exploring groundbreaking approaches to challenges across aeronautics, space exploration, and science. Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas. Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and b",
+      "published": "2026-12-18T15:42:24+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
+    },
+    {
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "source": "NASA",
+      "summary": "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start. We will advance the readiness of enabling technologies and deliver a technology roadmap and infusion path for",
+      "published": "2026-12-18T15:27:54+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png"
+    },
+    {
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "source": "NASA",
+      "summary": "On the first front of concept advancement, the key questions remaining after Phase I (in which a practical construction has been defined, operational stability bas been verified, performance and mission characteristics have been summarily probed, simulation tool development has begun, and new capabilities potentially enabled by advanced optics have been discovered) are addressed, with the underlying assumptions and associated risks thoroughly evaluated. The development of rigorous modeling capabilities for the newly proposed design is completed and applied to assess optical responses, to test the nature of system dynamics and viability of navigation, and, finally, to a Solar Polar Observatio",
+      "published": "2026-12-18T15:26:35+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png"
+    },
+    {
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "source": "NASA",
+      "summary": "The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a global scale mobility exceeding 40,000 km for a one-Martian-year mission, based on validated CFD simulations and mission analysis/design. CoFlow Jet technology enables a very thick-flapped airfoil of 21% thickness to be used in Mars’ low Reynolds number conditions for high lift and high aerodynamic efficiency. The Phase I research demonstrated the feasibility of the MAGGIE system and its components at a concep",
+      "published": "2026-12-18T15:23:15+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png"
+    },
+    {
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "source": "NASA",
+      "summary": "This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing and operating a jumping robot for cryogenic conditions; and developed and tested a robot prototype demonstrating aimed jumping in granular media simulants, in-flight orientation control, soft landing, rolling, and transitioning between rolling and jumping.",
+      "published": "2026-12-18T15:22:51+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png"
+    },
+    {
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "source": "NASA",
+      "summary": "The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. Vascular physiology is one such example of this complexity, and thrombosis risk remains unmitigated. Project STASH aims to advance the concept of utilizing hibernation in space to expand countermeasure options for pathologies such as thrombosis and enhance general physiological capabilities in spa",
+      "published": "2026-12-18T15:22:33+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png"
+    },
+    {
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+      "source": "ESA Science",
+      "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
+      "published": "2026-12-18T13:00:00+00:00",
+      "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp"
     },
     {
       "title": "Northern Coalsack Nebula",
@@ -26,75 +106,11 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
     },
     {
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "source": "NASA",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.",
-      "published": "2026-12-17T17:13:58+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "source": "NASA",
-      "summary": "Geared toward a technical audience, the documents capture progress toward crewed deep space exploration initiatives announced by NASA Administrator Jared Isaacman, including the evolutionary architecture of the Moon Base and Artemis . They refine and replace NASA’s previous Moon to Mars architecture definition documents. Volumes on systems engineering foundations, Artemis, the Moon Base, and Mars detail NASA’s architecture strategy and exploration objectives, including the systems and infrastructure needed for long-term human exploration at the Moon, and look forward to the steps NASA is taking to enable future crewed missions to Mars.",
-      "published": "2026-12-17T16:52:46+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere 's winter . If you missed the peak, you may still be able to catch some stragglers",
-      "published": "2026-12-17T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Gemiìnidas.jpeg?w=1024&fit=clip"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "source": "NASA",
-      "summary": "When NASA’s Terra satellite captured its first images in February 2000, music came on CDs, the internet came through a phone line, and the International Space Station had yet to host its first crew. Almost 27 years later, the satellite has taken its last look at Earth. This image on the left, acquired by Terra’s MODIS (Moderate Resolution Imaging Spectroradiometer) on February 24, 2000, was among the instrument’s first scenes and its first view of the Gulf Coast, shown here from the Texas Coastal Bend to the Mississippi River Delta. The image on the right shows Terra’s final image of the same area, captured by MODIS on November 30, 2026. (Terra stopped collecting science data on December 1, ",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&h=682&fit=clip"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "source": "NASA",
-      "summary": "In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one year before the rover began its ascent, a group of Mars 2020 scientists worked together to map the rock units of the rim and place them in their regional context. How do over 30 scientists make a map together? First, we divide Jezero crater’s rim into 36 quadrangles or “quads.” To help keep us organized, we informally name each quad after an Earth-based national park or preserve. We assemble a team of mappers to draw contacts (or boundaries be",
-      "published": "2026-12-16T23:03:19+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "source": "NASA",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-      "published": "2026-12-16T21:08:26+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=1024&h=557&fit=clip"
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "source": "NASA",
-      "summary": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Adapted from Fishwater Films' The Spectrum of Life for NASA's Earth Information Center, this short documentary features NASA's BioSCape campaign. BioSCape is NASA's first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems.",
-      "published": "2026-12-16T18:53:01+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/bioscapes/BIOSCAPE_STILLImage.png?w=1024&h=288&fit=clip"
-    },
-    {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
       "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
       "source": "NASA Images",
       "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
       "published": "2026-12-16T16:56:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "source": "NASA",
-      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view of Earth as the spacecraft flew over the Atlantic Ocean. Leading up to the flyby, the spacecraft collected data used to simulate a view of Earth as though it were distant exoplanets, evaluating for potential signs of habitability .",
-      "published": "2026-12-16T16:45:01+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
     },
     {
@@ -141,7 +157,7 @@
       "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
+      "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
       "published": "2026-12-10T09:40:00+00:00",
       "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp"
     },
@@ -458,14 +474,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/10/full-res-for-display.png"
     },
     {
-      "title": "Ghostly Cat’s Head Nebula lurks within sight of Hubble and Webb",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/webb/ghostly-cat-s-head-nebula-lurks-within-sight-of-hubble-and-webb",
-      "source": "ESA Science",
-      "summary": "The NASA/ESA Hubble and the NASA/ESA/CSA James Webb Space Telescopes recently stared at an eerie star-forming scene within the Carina Nebula, a massive gas and dust cloud located approximately 7500 light-years away from Earth. The two telescopes offer complementary views of the shadowy form, nicknamed the Cat’s Head Nebula, which reflects the 'magical' process of star formation. Hubble’s visible-light view shows the cat as a dark, elongated dust pillar and hints of young forming stars, while Webb’s infrared-light imagery unveils many stars and other hidden details.",
-      "published": "2026-10-29T15:24:10+00:00",
-      "image": "https://media.esa.int/global/public/common/image/2026/10/402110/image-thumb__402110__fit_large/weic2622a.d7afbbb2.webp"
-    },
-    {
       "title": "NASA's Hubble Marks Way for Roman Space Telescope",
       "url": "https://www.nasa.gov/image-detail/55606049603-e8822462fe-o/",
       "source": "NASA Images",
@@ -672,14 +680,6 @@
       "summary": "An image from NASA's Hubble Space Telescope of galaxy cluster MACS J0417 is part of repeated observations to monitor for the reappearance of supernova Athena, which can help astronomers measure the expansion rate of the universe.",
       "published": "2026-09-23T18:45:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/stsci-h-p26023a-m-2000x1207-1.jpg"
-    },
-    {
-      "title": "NASA's Chandra Finds Unusual Objects in Pinwheel Galaxy",
-      "url": "https://www.nasa.gov/image-detail/m101-lg/",
-      "source": "NASA Images",
-      "summary": "Using NASA’s Chandra X-ray Observatory, scientists have discovered a new class of objects behaving unlike any they have seen before.",
-      "published": "2026-09-22T15:44:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/m101-lg.jpg"
     }
   ],
   "sources": [
