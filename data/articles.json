@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-19T05:09:35.920085+00:00",
+  "updated_at": "2026-12-19T14:08:37.383621+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of c",
+      "published": "2026-12-19T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip"
+    },
     {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
@@ -80,14 +88,6 @@
       "summary": "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start. We will advance the readiness of enabling technologies and deliver a technology roadmap and infusion path for",
       "published": "2026-12-18T15:27:54+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png"
-    },
-    {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "source": "NASA",
-      "summary": "On the first front of concept advancement, the key questions remaining after Phase I (in which a practical construction has been defined, operational stability bas been verified, performance and mission characteristics have been summarily probed, simulation tool development has begun, and new capabilities potentially enabled by advanced optics have been discovered) are addressed, with the underlying assumptions and associated risks thoroughly evaluated. The development of rigorous modeling capabilities for the newly proposed design is completed and applied to assess optical responses, to test the nature of system dynamics and viability of navigation, and, finally, to a Solar Polar Observatio",
-      "published": "2026-12-18T15:26:35+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png"
     },
     {
       "title": "Evidence stacks up: Webb details some of first stars to form",
