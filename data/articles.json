@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-20T04:57:32.006909+00:00",
+  "updated_at": "2026-12-20T14:32:03.026849+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice , and furthest north of west on the June s",
+      "published": "2026-12-20T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
+    },
     {
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
@@ -80,14 +88,6 @@
       "summary": "The multi-phase program funds early-stage ideas that could transform future NASA missions while engaging America’s innovators and entrepreneurs. These investments also strengthen NASA’s technology pipeline by exploring groundbreaking approaches to challenges across aeronautics, space exploration, and science. Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas. Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and b",
       "published": "2026-12-18T15:42:24+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
-    },
-    {
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "source": "NASA",
-      "summary": "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start. We will advance the readiness of enabling technologies and deliver a technology roadmap and infusion path for",
-      "published": "2026-12-18T15:27:54+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png"
     },
     {
       "title": "Evidence stacks up: Webb details some of first stars to form",
