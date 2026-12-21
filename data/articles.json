@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-21T05:38:03.922781+00:00",
+  "updated_at": "2026-12-21T17:54:42.260901+00:00",
   "articles": [
+    {
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "source": "NASA",
+      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of fuel. The final black-and-white images the spacecraft sent to Earth include several notable features. One shows Mount Sharp and Gale Crater, the home of NASA’s Curiosity Mars rover, though the rover’s location wasn’t captured. Two images reveal cratered landscapes, one of which shows a bright white patch of sand dunes detected by Odyssey ’s heat-sensitive camera.",
+      "published": "2026-12-21T16:36:57+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg"
+    },
+    {
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "source": "NASA",
+      "summary": "Haumea is a tough egg to crack, but data collected by NASA’s Hubble Space Telescope over a span of 20 years is helping unscramble some of this egg-shaped dwarf planet’s perplexing nature. Located beyond the orbit of Neptune in the Kuiper Belt , Haumea is very different from other dwarf planets . In addition to its peculiar shape, the planet is spinning almost as fast as it can without flying apart with a rotation period of approximately 3.9 hours. The spin has flattened it, with its equator measuring 1,250 miles (16% the width of Earth) but its height only half that.",
+      "published": "2026-12-21T15:00:28+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip"
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it with the Whirlpool Galaxy ), but this could be a double-barred galaxy . The bar drives gas into an accretion ",
+      "published": "2026-12-21T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip"
+    },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
@@ -64,30 +88,6 @@
       "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
       "published": "2026-12-18T17:10:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
-    },
-    {
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "source": "NASA",
-      "summary": "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034. From a mounting point on one of Dragonfly’s landing skids and exposed to Titan’s frigid atmosphere, the DraGNS gamma-ray spectrometer uses gamma rays to characterize the ground beneath the rotorcraft each time it lands on Titan’s surface. The DraGNS neutron spectrometer is mounted in Dragonfly’s comparatively cozy interior, where it will measure neutrons reflected from Titan’s surface. Both neutrons and gamma rays allow scientists to assess the surface’s elemental composition and evaluate the best sites for more detailed chemical analyses.",
-      "published": "2026-12-18T16:56:28+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip"
-    },
-    {
-      "title": "EIC: Earth Science Technology Office",
-      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "source": "NASA",
-      "summary": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth's natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the Synthetic Aperture Radar (SAR) onboard the NISAR spacecraft launched on July 30, 2025. The instrument was developed with the help and support of the Earth Science Technology Office.",
-      "published": "2026-12-18T16:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/eic--esto/ESTO_Still2.png?w=1024&h=288&fit=clip"
-    },
-    {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "source": "NASA",
-      "summary": "The multi-phase program funds early-stage ideas that could transform future NASA missions while engaging America’s innovators and entrepreneurs. These investments also strengthen NASA’s technology pipeline by exploring groundbreaking approaches to challenges across aeronautics, space exploration, and science. Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas. Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and b",
-      "published": "2026-12-18T15:42:24+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
     },
     {
       "title": "Evidence stacks up: Webb details some of first stars to form",
