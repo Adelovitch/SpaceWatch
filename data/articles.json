@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-22T02:08:04.181987+00:00",
+  "updated_at": "2026-12-22T11:35:00.400441+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) Proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) Parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun . Imagine riding a carousel and looking at a donut sign. That sign",
+      "published": "2026-12-22T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
+    },
     {
       "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
@@ -80,14 +88,6 @@
       "summary": "Haumea is a tough egg to crack, but data collected by NASA’s Hubble Space Telescope over a span of 20 years is helping unscramble some of this egg-shaped dwarf planet’s perplexing nature. Located beyond the orbit of Neptune in the Kuiper Belt , Haumea is very different from other dwarf planets . In addition to its peculiar shape, the planet is spinning almost as fast as it can without flying apart with a rotation period of approximately 3.9 hours. The spin has flattened it, with its equator measuring 1,250 miles (16% the width of Earth) but its height only half that.",
       "published": "2026-12-21T15:00:28+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it with the Whirlpool Galaxy ), but this could be a double-barred galaxy . The bar drives gas into an accretion ",
-      "published": "2026-12-21T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip"
     },
     {
       "title": "Space Station Festivities",
