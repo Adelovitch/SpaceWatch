@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-21T17:54:42.260901+00:00",
+  "updated_at": "2026-12-22T02:08:04.181987+00:00",
   "articles": [
+    {
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "source": "NASA",
+      "summary": "This week, we continued our climb up the \"Valle Grande\" feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team always manages to pack science activities into the rover’s daily schedule. While we continue to obtain chemical data in the \"Valle Grande\" region, its morphologic complexity and potential for insight into the sedimentary processes that occurred during deposition and subsequent valley-forming erosion have focused much of our attention toward imaging activities.",
+      "published": "2026-12-21T23:43:48+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
+    },
+    {
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "source": "NASA",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. Additional demonstrations will examine essential avionics, power capabilities, and the gro",
+      "published": "2026-12-21T22:06:50+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg"
+    },
+    {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "source": "NASA",
+      "summary": "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft. The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand. They also witnessed a rare solar eclipse from deep space as the Moon passed between Orion and the Sun. The exhibit’s title, “Moon Joy,” reflects the sense of wonder and connection that the crew experienced during their journey.",
+      "published": "2026-12-21T21:27:20+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg"
+    },
+    {
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "source": "NASA",
+      "summary": "NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson (not pictured), and Apollo Flight Director Gene Kranz participate in a fireside chat during a Moon Base update on Dec. 21 at NASA’s Johnson Space Center in Houston. For more than six decades, NASA’s mission control has been at the heart of some of humanity’s greatest achievements in spaceflight. The discussion highlighted how that extraordinary legacy is informing the development of the Mission Control of the future, a key element of NASA’s vision for its Golden Age of mission operations that will support lunar exploration on an unprecedented scale.",
+      "published": "2026-12-21T21:05:16+00:00",
+      "image": "https://www.youtube.com/embed/CkgYbtpew7E"
+    },
+    {
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "source": "NASA",
+      "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use.",
+      "published": "2026-12-21T20:28:21+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg?w=1024&h=576&fit=clip"
+    },
+    {
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "source": "NASA",
+      "summary": "On Aug. 30, we launched the Nancy Grace Roman Space Telescope on-budget and nine months ahead of schedule from NASA’s Kennedy Space Station in Florida. Roman will explore the mysteries of dark energy, dark matter, and other worlds beyond our solar system. Just over three months later, on Dec. 7, Roman released its first seven images , offering a stunning preview of its unprecedented ability to rapidly survey the cosmos in high resolution. The images also demonstrated the telescope’s groundbreaking technologies, including capabilities that will ultimately enable the direct imaging of planets orbiting distant stars.",
+      "published": "2026-12-21T20:25:40+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/creative/calendars/2026/nasa-2026-gallery-thumbnail-english.jpg?w=1024&h=768&fit=clip"
+    },
+    {
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+      "source": "NASA Images",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+      "published": "2026-12-21T19:57:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
+    },
+    {
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "source": "NASA",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s Artemis program, including the Artemis III demonstration mission in low Earth orbit and future crewed lunar landings.",
+      "published": "2026-12-21T19:56:24+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
+    },
     {
       "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
       "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
@@ -24,62 +88,6 @@
       "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it with the Whirlpool Galaxy ), but this could be a double-barred galaxy . The bar drives gas into an accretion ",
       "published": "2026-12-21T05:05:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice , and furthest north of west on the June s",
-      "published": "2026-12-20T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of c",
-      "published": "2026-12-19T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip"
-    },
-    {
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "source": "NASA",
-      "summary": "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration. This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-F",
-      "published": "2026-12-19T03:21:02+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
-    },
-    {
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "source": "NASA",
-      "summary": "Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage at https://nspires.nasaprs.com/ , selecting “Open” under “Solicitations,” and searching ” Early Stage Innovatio",
-      "published": "2026-12-18T23:22:21+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg"
-    },
-    {
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "source": "NASA",
-      "summary": "Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be controlled, and methods to reduce the amount that boils off. These advancements are crucial for creating in-space propellant depots that could refuel spacecraft before they travel to the Moon, Mars, and beyond. “Demonstrating cryogenic fluid management in orbit is a pivotal step enabling the next steps in space exploration,” said Sean Kenny, acting manager of NASA’s Cryogenic Fl",
-      "published": "2026-12-18T20:21:49+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg"
-    },
-    {
-      "title": "NASA Takes Quantum Communications to Skies",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "source": "NASA",
-      "summary": "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration. The research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard. Engineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link. Teams in the air and on the ground monitored the quantum signal, collected data, and adjusted the systems as conditions ",
-      "published": "2026-12-18T19:22:10+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg"
-    },
-    {
-      "title": "Space Station Festivities",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "source": "NASA",
-      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "published": "2026-12-18T17:10:13+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
     },
     {
       "title": "Space Station Festivities",
@@ -672,14 +680,6 @@
       "summary": "An Alta-X drone flies an advanced guidance and navigation system known as the Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) experiment near NASA’s Armstrong Flight Research Center in Edwards, California, on Thursday, Aug. 27, 2026.",
       "published": "2026-09-24T16:36:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/afrc2026-0179-18orig.jpg"
-    },
-    {
-      "title": "NASA's Hubble Telescope Reaches Milestone, Looks for Elusive Supernova",
-      "url": "https://www.nasa.gov/image-detail/stsci-h-p26023a-m-2000x1207/",
-      "source": "NASA Images",
-      "summary": "An image from NASA's Hubble Space Telescope of galaxy cluster MACS J0417 is part of repeated observations to monitor for the reappearance of supernova Athena, which can help astronomers measure the expansion rate of the universe.",
-      "published": "2026-09-23T18:45:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/stsci-h-p26023a-m-2000x1207-1.jpg"
     }
   ],
   "sources": [
