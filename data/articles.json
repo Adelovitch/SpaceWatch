@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-22T11:35:00.400441+00:00",
+  "updated_at": "2026-12-22T19:18:29.216752+00:00",
   "articles": [
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "source": "NASA",
+      "summary": "Take a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+. Space Out combines ultra high-definition images of space and Earth with calm music. Image credit: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
+      "published": "2026-12-22T15:57:10+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
+    },
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-detail/lmc-bar/",
+      "source": "NASA Images",
+      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
+      "published": "2026-12-22T15:57:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
+    },
     {
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
       "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) Proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) Parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun . Imagine riding a carousel and looking at a donut sign. That sign",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun . Imagine riding a carousel and looking at a donut sign. That sign",
       "published": "2026-12-22T05:05:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
     },
@@ -48,14 +64,6 @@
       "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use.",
       "published": "2026-12-21T20:28:21+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg?w=1024&h=576&fit=clip"
-    },
-    {
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-      "source": "NASA",
-      "summary": "On Aug. 30, we launched the Nancy Grace Roman Space Telescope on-budget and nine months ahead of schedule from NASA’s Kennedy Space Station in Florida. Roman will explore the mysteries of dark energy, dark matter, and other worlds beyond our solar system. Just over three months later, on Dec. 7, Roman released its first seven images , offering a stunning preview of its unprecedented ability to rapidly survey the cosmos in high resolution. The images also demonstrated the telescope’s groundbreaking technologies, including capabilities that will ultimately enable the direct imaging of planets orbiting distant stars.",
-      "published": "2026-12-21T20:25:40+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/creative/calendars/2026/nasa-2026-gallery-thumbnail-english.jpg?w=1024&h=768&fit=clip"
     },
     {
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -141,7 +149,7 @@
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
       "source": "ESA Science",
-      "summary": "is your current language. Based on your location, would you like to switch to ? Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments hundreds of millions of kilometres away from us?",
+      "summary": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
       "published": "2026-12-14T14:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp"
     },
@@ -672,14 +680,6 @@
       "summary": "Though the spiral galaxy in this ESA/Hubble Picture of the Month seems serene, it hides a chaotic secret.",
       "published": "2026-09-25T15:54:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55534741297-34e5a9d414-o.jpg"
-    },
-    {
-      "title": "Practicing for Safe Landings on the Moon and Beyond",
-      "url": "https://www.nasa.gov/image-detail/nasa-navigation-experiment-shows-promise-for-landing-on-other-planets/",
-      "source": "NASA Images",
-      "summary": "An Alta-X drone flies an advanced guidance and navigation system known as the Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) experiment near NASA’s Armstrong Flight Research Center in Edwards, California, on Thursday, Aug. 27, 2026.",
-      "published": "2026-09-24T16:36:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/afrc2026-0179-18orig.jpg"
     }
   ],
   "sources": [
