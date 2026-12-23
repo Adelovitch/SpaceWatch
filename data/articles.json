@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-22T19:18:29.216752+00:00",
+  "updated_at": "2026-12-23T00:28:26.104404+00:00",
   "articles": [
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "source": "NASA",
+      "summary": "The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile trek of its SLS short stack, which consists of the rocket’s core stage and solid rocket boosters without the upper stage. A live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:",
+      "published": "2026-12-22T22:28:49+00:00",
+      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg"
+    },
+    {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "source": "NASA",
+      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage starting at 5:30 a.m. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space",
+      "published": "2026-12-22T21:57:06+00:00",
+      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "source": "NASA",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first images. Among other efforts, NASA strengthened its workforce, supported the National Space Policy objectives, and propelled breakthroughs in nuclear power, aeronautics, and technology.",
+      "published": "2026-12-22T20:29:55+00:00",
+      "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y"
+    },
     {
       "title": "Space Out in the Large Magellanic Cloud",
       "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
@@ -72,30 +96,6 @@
       "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
       "published": "2026-12-21T19:57:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
-    },
-    {
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "source": "NASA",
-      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s Artemis program, including the Artemis III demonstration mission in low Earth orbit and future crewed lunar landings.",
-      "published": "2026-12-21T19:56:24+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
-    },
-    {
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "source": "NASA",
-      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of fuel. The final black-and-white images the spacecraft sent to Earth include several notable features. One shows Mount Sharp and Gale Crater, the home of NASA’s Curiosity Mars rover, though the rover’s location wasn’t captured. Two images reveal cratered landscapes, one of which shows a bright white patch of sand dunes detected by Odyssey ’s heat-sensitive camera.",
-      "published": "2026-12-21T16:36:57+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg"
-    },
-    {
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "source": "NASA",
-      "summary": "Haumea is a tough egg to crack, but data collected by NASA’s Hubble Space Telescope over a span of 20 years is helping unscramble some of this egg-shaped dwarf planet’s perplexing nature. Located beyond the orbit of Neptune in the Kuiper Belt , Haumea is very different from other dwarf planets . In addition to its peculiar shape, the planet is spinning almost as fast as it can without flying apart with a rotation period of approximately 3.9 hours. The spin has flattened it, with its equator measuring 1,250 miles (16% the width of Earth) but its height only half that.",
-      "published": "2026-12-21T15:00:28+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip"
     },
     {
       "title": "Space Station Festivities",
