@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T00:20:23.353596+00:00",
+  "updated_at": "2026-12-24T11:27:49.173913+00:00",
   "articles": [
+    {
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "source": "NASA",
+      "summary": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+      "published": "2026-12-24T10:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=1024&h=576&fit=clip"
+    },
+    {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA 's Chandra X-ray Observatory . (For a comparison, our Sun is about 4.5 billion years old .) The more massive and hotter a star is, the faster it ",
+      "published": "2026-12-24T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=690&h=1024&fit=clip"
+    },
     {
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
@@ -21,17 +37,9 @@
       "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "source": "NASA",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars. Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made fr",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
       "published": "2026-12-23T16:02:41+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg"
-    },
-    {
-      "title": "Christmas in Low Earth Orbit",
-      "url": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
-      "source": "NASA Images",
-      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\"",
-      "published": "2026-12-23T15:55:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
+      "image": ""
     },
     {
       "title": "Christmas in Low Earth Orbit",
@@ -39,7 +47,7 @@
       "source": "NASA",
       "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
       "published": "2026-12-23T15:53:02+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
+      "image": ""
     },
     {
       "title": "Latest updates: BepiColombo's arrival at Mercury",
@@ -69,57 +77,17 @@
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
       "source": "NASA",
-      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24, with coverage starting at 6 a.m. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space",
+      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
       "published": "2026-12-22T21:57:06+00:00",
-      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg"
+      "image": ""
     },
     {
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "source": "NASA",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first images. Among other efforts, NASA strengthened its workforce, supported the National Space Policy objectives, and propelled breakthroughs in nuclear power, aeronautics, and technology.",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
       "published": "2026-12-22T20:29:55+00:00",
       "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y"
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "source": "NASA",
-      "summary": "Take a relaxing trip through Roman’s first images in NASA’s Space Out – free on NASA+. Space Out combines ultra high-definition images of space and Earth with calm music. Image credit: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
-      "published": "2026-12-22T15:57:10+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "url": "https://www.nasa.gov/image-detail/lmc-bar/",
-      "source": "NASA Images",
-      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
-      "published": "2026-12-22T15:57:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "source": "NASA",
-      "summary": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun . Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax ! The actual motion of these stars is tiny — like watching a smartphone from 1,0",
-      "published": "2026-12-22T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
-    },
-    {
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
-      "source": "NASA Images",
-      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
-      "published": "2026-12-21T19:57:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
-    },
-    {
-      "title": "Space Station Festivities",
-      "url": "https://www.nasa.gov/image-detail/iss075e0311075/",
-      "source": "NASA Images",
-      "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
-      "published": "2026-12-18T17:10:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
     },
     {
       "title": "Evidence stacks up: Webb details some of first stars to form",
@@ -130,188 +98,52 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp"
     },
     {
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-      "source": "NASA Images",
-      "summary": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope.",
-      "published": "2026-12-17T17:15:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "url": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-      "source": "NASA Images",
-      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
-      "published": "2026-12-16T16:56:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
-    },
-    {
-      "title": "Great Egret at NASA Kennedy",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-      "source": "NASA Images",
-      "summary": "A great egret takes flight over the wetlands of the Merritt Island Wildlife Refuge which shares a border with NASA’s Kennedy Space Center in Florida.",
-      "published": "2026-12-15T16:33:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg"
-    },
-    {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "url": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
-      "source": "NASA Images",
-      "summary": "Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026.",
-      "published": "2026-12-14T19:09:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg"
-    },
-    {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
       "source": "ESA Science",
-      "summary": "Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments 155 million km away from us?",
+      "summary": "is your current language. Based on your location, would you like to switch to ? Meet Mercury Y, a secret dust created in Germany and posted to laboratories around the world for testing. Did they succeed in identifying the content? How does that result translate to instruments hundreds of millions of kilometres away from us?",
       "published": "2026-12-14T14:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp"
-    },
-    {
-      "title": "Close Black Hole Pair Confirmed by Chandra",
-      "url": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-      "source": "NASA Images",
-      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
-      "published": "2026-12-11T15:18:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg"
-    },
-    {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-      "source": "NASA Images",
-      "summary": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
-      "published": "2026-12-10T16:13:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg"
     },
     {
       "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "source": "ESA Science",
-      "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
+      "summary": "is your current language. Based on your location, would you like to switch to ? One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
       "published": "2026-12-10T09:40:00+00:00",
       "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp"
-    },
-    {
-      "title": "A Colorful View from the International Space Station",
-      "url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-      "source": "NASA Images",
-      "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-      "published": "2026-12-09T18:52:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg"
-    },
-    {
-      "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
-      "url": "https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/",
-      "source": "NASA Images",
-      "summary": "The misty panorama revealed in the latest ESA/Webb Picture of the Month comes to us from the Carina Nebula, 7,500 light-years away in the eponymous constellation Carina (the Keel).",
-      "published": "2026-12-09T17:10:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg"
     },
     {
       "title": "First images from Roman space telescope unveiled",
       "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
       "source": "ESA Science",
-      "summary": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+      "summary": "is your current language. Based on your location, would you like to switch to ? Seven new views from the NASA-led Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
       "published": "2026-12-08T08:00:00+00:00",
       "image": "https://media.esa.int/global/public/on-demand/image/2026/12/402970/image-thumb__402970__fit_large/carina-4k.12690276.webp"
-    },
-    {
-      "title": "NASA's Roman Space Telescope First Images Revealed",
-      "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-      "source": "NASA Images",
-      "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
-      "published": "2026-12-07T23:13:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg"
-    },
-    {
-      "title": "Artemis III Crew Inspects Orion",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
-      "source": "NASA Images",
-      "summary": "The Artemis III crew smile through a window panel of their Orion spacecraft during a visit to NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
-      "published": "2026-12-04T17:21:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg"
     },
     {
       "title": "BepiColombo orbiters to separate on 9–10 December",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
       "source": "ESA Science",
-      "summary": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
+      "summary": "is your current language. Based on your location, would you like to switch to ? After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter ( MPO ) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will make BepiColombo the first mission to orbit planet Mercury with two spacecraft at the same time.",
       "published": "2026-12-04T08:05:56+00:00",
       "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp"
-    },
-    {
-      "title": "Astronaut Installs IROSA",
-      "url": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-      "source": "NASA Images",
-      "summary": "In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.",
-      "published": "2026-12-03T15:41:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg"
-    },
-    {
-      "title": "Approach Above Africa",
-      "url": "https://www.nasa.gov/image-detail/iss075e0279522/",
-      "source": "NASA Images",
-      "summary": "The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.",
-      "published": "2026-12-02T18:18:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0279522orig.jpg"
     },
     {
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "ESA Science",
-      "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other",
+      "summary": "is your current language. Based on your location, would you like to switch to ? The European Space Agency ’s Milky Way-mapper, Gaia , has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
       "published": "2026-12-02T09:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__fit_large/gaia-dr4-rgb-cartesian-2000x1000.6ca46ae2.webp"
-    },
-    {
-      "title": "Hubble Spots Sea of Stars",
-      "url": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
-      "source": "NASA Images",
-      "summary": "Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.",
-      "published": "2026-12-01T16:14:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg"
-    },
-    {
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "url": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
-      "source": "NASA Images",
-      "summary": "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).",
-      "published": "2026-11-30T16:17:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg"
-    },
-    {
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1328/",
-      "source": "NASA Images",
-      "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
-      "published": "2026-11-27T15:02:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg"
     },
     {
       "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
       "source": "ESA Science",
-      "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
+      "summary": "is your current language. Based on your location, would you like to switch to ? Based on half the observations gathered over the mission’s 11-year lifetime, this treasure trove of cosmic data is set to offer unprecedented insights into our Milky Way galaxy and our galactic neighbourhood.",
       "published": "2026-11-26T12:39:02+00:00",
       "image": "https://media.esa.int/global/public/common/misc/2026/11/402750/image-thumb__402750__fit_large/gaia-artist-impression-science-int.e219a70d.webp"
-    },
-    {
-      "title": "Eye of the Sahara",
-      "url": "https://www.nasa.gov/image-detail/iss075e0274930/",
-      "source": "NASA Images",
-      "summary": "The Richat Structure, also known as the \"Eye of the Sahara,\" pictured from the International Space Station as it orbited above Africa, is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania.",
-      "published": "2026-11-25T16:22:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0274930orig.jpg"
-    },
-    {
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "url": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
-      "source": "NASA Images",
-      "summary": "NASA’s James Webb Space Telescope reveals the hot dust that makes up Cassiopeia A. The composition of its dust provides clues to the structure of Cassiopeia A’s original star.",
-      "published": "2026-11-24T16:52:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/cas-a-webb-miri.png"
     },
     {
       "title": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
@@ -330,36 +162,12 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402420/image-thumb__402420__fit_large/j1504-6252-euclid-press-master-16bit-jpg.bfc2f054.webp"
     },
     {
-      "title": "Studying Cancer Cells in Microgravity",
-      "url": "https://www.nasa.gov/image-detail/jsc2026e426880/",
-      "source": "NASA Images",
-      "summary": "The Encapsulate-1 investigation studies patient-derived tumor samples aboard the International Space Station to better understand how cancer cells move and interact in microgravity.",
-      "published": "2026-11-23T17:29:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e426880orig.jpg"
-    },
-    {
-      "title": "NASA's Curiosity Mars Rover Collects Samples",
-      "url": "https://www.nasa.gov/image-detail/pia26804/",
-      "source": "NASA Images",
-      "summary": "This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026.",
-      "published": "2026-11-20T15:54:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg"
-    },
-    {
       "title": "10 winners welcome BepiColombo to Mercury",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/10-winners-welcome-bepicolombo-to-mercury",
       "source": "ESA Science",
       "summary": "Cross-stitched fabric, clay models, scrap-material spacecraft, illustrations, songs and poems: more than 60 people from across the globe have sent their ‘Welcome to Mercury’ messages to the ESA/JAXA BepiColombo mission. The first prize was awarded to a shadow puppet play accompanied by a poem and original music.",
       "published": "2026-11-20T08:30:00+00:00",
       "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2026/09/welcome_bepicolombo_to_mercury/27520540-1-eng-GB/399805/image-thumb__399805__fit_large/Welcome_BepiColombo_to_Mercury.fee5daaf.webp"
-    },
-    {
-      "title": "Lake Pelku",
-      "url": "https://www.nasa.gov/image-detail/iss075e0267074/",
-      "source": "NASA Images",
-      "summary": "Lake Pelku (near center), on the Chinese side of the snow-capped Himalayas with Nepal on the adjacent side, is pictured from the International Space Station as it orbited above Asia.",
-      "published": "2026-11-19T15:33:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0267074orig.jpg"
     },
     {
       "title": "Seven-spacecraft observatory to study plasma universe",
@@ -370,28 +178,12 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402687/image-thumb__402687__fit_large/magnetospheric-system.ab6b8163.webp"
     },
     {
-      "title": "Empire State Building Goes Gold for Voyager",
-      "url": "https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/",
-      "source": "NASA Images",
-      "summary": "The Empire State Building is seen illuminated in gold to celebrate NASA's Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.",
-      "published": "2026-11-18T17:52:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55658604092-c6f0765cc5-o.jpg"
-    },
-    {
       "title": "In the shadow of volcanic giants",
       "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants",
       "source": "ESA Science",
       "summary": "Even Mars’s more modest volcanoes demand attention. This month’s snapshot from ESA’s Mars Express spotlights Tharsis Tholus, a fascinating peak with an eventful past.",
       "published": "2026-11-18T10:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/misc/2026/11/402636/image-thumb__402636__fit_large/s331-col.e505cd3f.webp"
-    },
-    {
-      "title": "Space Selfie",
-      "url": "https://www.nasa.gov/image-detail/iss075e0253155/",
-      "source": "NASA Images",
-      "summary": "NASA astronaut and Expedition 75 flight engineer Anil Menon takes an out-of-this-world “space selfie.”",
-      "published": "2026-11-17T16:52:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253155orig.jpg"
     },
     {
       "title": "Prodex at 40: advancing European space science",
@@ -402,284 +194,12 @@
       "image": "https://media.esa.int/global/public/common/image/2026/11/402538/image-thumb__402538__fit_large/prodex-40years.cdd4e894.webp"
     },
     {
-      "title": "Thunderbirds in Formation",
-      "url": "https://www.nasa.gov/image-detail/11072026-ksc-max-power-airdotshow-2orig/",
-      "source": "NASA Images",
-      "summary": "U.S. Air Force Thunderbirds fighter jets pass overhead during the agency’s MAX POWER expo and air show on Saturday, Nov. 7, 2026, at NASA’s Kennedy Space Center in Florida.",
-      "published": "2026-11-16T18:35:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/11072026-ksc-max-power-airdotshow-2orig.jpg"
-    },
-    {
-      "title": "Outbursts from a Massive Star",
-      "url": "https://www.nasa.gov/image-detail/a-giant-star-in-a-distant-galaxy-has-been-mysteriously-erupting-for-at-least-15-years-new-data-from-nasas-chandra-explains-what-is-causing-these-huge-outbursts/",
-      "source": "NASA Images",
-      "summary": "Using Chandra, astronomers have discovered a previously hidden black hole or neutron star companion that is triggering repeated outbursts from a giant, unstable star.",
-      "published": "2026-11-13T16:41:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/at2016blu.jpg"
-    },
-    {
-      "title": "Heart in the Sky at NASA Kennedy",
-      "url": "https://www.nasa.gov/image-detail/55640210122-dae9d5e6b9-o/",
-      "source": "NASA Images",
-      "summary": "The U.S. Air Force Thunderbirds create a heart-shaped smoke trail during a flight maneuver near NASA’s Vehicle Assembly Building during the agency’s MAX POWER expo and air show on Sunday, Nov. 8, 2026, at NASA’s Kennedy Space Center in Florida.",
-      "published": "2026-11-12T19:14:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55640210122-dae9d5e6b9-o.jpg"
-    },
-    {
       "title": "Euclid lays the foundation for its best-ever 3D map of the Universe",
       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe",
       "source": "ESA Science",
       "summary": "The European Space Agency’s Euclid mission has released its first major batch of data. With this release, which captures the light of more than a billion objects and covers an area of sky as big as 9500 full Moons, ESA’s dark Universe detective lays the foundation for its largest-ever 3D map of the cosmos.",
       "published": "2026-11-12T11:00:00+00:00",
       "image": "https://media.esa.int/global/public/common/image/2026/11/402228/image-thumb__402228__fit_large/5-euclid-ews-dr1-northpr-m81disk-r4-equ-10k6k-4k.cd774474.webp"
-    },
-    {
-      "title": "CHAPEA Crew Leaves a Mark",
-      "url": "https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/",
-      "source": "NASA Images",
-      "summary": "Photos of the CHAPEA Mission 2 crew are arranged around a boot print in the simulated Martian sand outside their habitat.",
-      "published": "2026-11-10T15:39:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e425219orig.jpg"
-    },
-    {
-      "title": "Astronauts Across Generations Share the Stage",
-      "url": "https://www.nasa.gov/image-detail/20261106-artemiscelebrationgala-sl1-4202/",
-      "source": "NASA Images",
-      "summary": "On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA's Kennedy Space Center Visitor Complex in Merritt Island, Florida. Held on the eve of NASA's MAX POWER event, the gala celebrated the explorers, innovators, and visionaries advancing the next era of human spaceflight. The event honored the successful completion of the agency's Artemis II mission, marking a historic milestone in America's return to deep space exploration. As one of the signature events concluding the nation's 250th anniversary celebration, the gala commemorated the achievements of Artemis II while looking ahead to humanity's return to the lunar surface through the Artemis campaign.",
-      "published": "2026-11-09T16:57:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/20261106-artemiscelebrationgala-sl1-4202.jpg"
-    },
-    {
-      "title": "M30's Sparkling Stars",
-      "url": "https://www.nasa.gov/image-detail/hubble-m30-potm2610a/",
-      "source": "NASA Images",
-      "summary": "This NASA/ESA Hubble Space Telescope image features the globular star cluster called Messier 30 (M30), also called NGC 7099.",
-      "published": "2026-11-06T16:28:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/hubble-m30-potm2610a.jpg"
-    },
-    {
-      "title": "Midwestern City Lights",
-      "url": "https://www.nasa.gov/image-detail/iss075e0227352/",
-      "source": "NASA Images",
-      "summary": "City lights from the midwestern United States to the East Coast sparkle across the landscape a couple of hours before sunrise.",
-      "published": "2026-11-05T15:23:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0227352orig.jpg"
-    },
-    {
-      "title": "Hubble Reveals Cosmic Mystery",
-      "url": "https://www.nasa.gov/image-detail/full-res-for-display-1-3/",
-      "source": "NASA Images",
-      "summary": "This is an image from NASA’s Hubble Space Telescope of NGC 4449, one of the dwarf galaxies in the Galaxies Losing Oxygen via Winds (GLOW) study. Researchers found that dwarf galaxies can hold onto only a small fraction of the oxygen made by their stars.",
-      "published": "2026-11-04T16:07:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/full-res-for-display-1.png"
-    },
-    {
-      "title": "Astronaut and Earth",
-      "url": "https://www.nasa.gov/image-detail/iss075e0253663/",
-      "source": "NASA Images",
-      "summary": "CSA (Canadian Space Agency) astronaut and Expedition 75 flight engineer Joshua Kutryk is pictured during a spacewalk with his spacesuit's helmet visor down to install a new roll-out solar array on the International Space Station's port side truss structure.",
-      "published": "2026-11-03T16:38:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253663orig.jpg"
-    },
-    {
-      "title": "NASA's CHAPEA Crew \"Returns\" to Earth",
-      "url": "https://www.nasa.gov/image-detail/chapea-mission-2-crew-poses-outdoors-after-exiting-habitat/",
-      "source": "NASA Images",
-      "summary": "The four-member Crew Health and Performance Exploration Analog (CHAPEA) crew poses outside for the first time in more than a year following the end of their simulated Mars journey on Oct. 31, 2026.",
-      "published": "2026-11-02T18:51:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/jsc2026e424293orig.jpg"
-    },
-    {
-      "title": "NASA's James Webb Space Telescope Captures Eerie Cat's Head",
-      "url": "https://www.nasa.gov/image-detail/full-res-for-display-6/",
-      "source": "NASA Images",
-      "summary": "NASA’s James Webb Space Telescope’s mid-infrared view reveals intricate structures within the Cat's Head Nebula, traced by the emission from warm dust and carbon-based molecules excited by starlight.",
-      "published": "2026-10-30T15:57:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/full-res-for-display.png"
-    },
-    {
-      "title": "NASA's Hubble Marks Way for Roman Space Telescope",
-      "url": "https://www.nasa.gov/image-detail/55606049603-e8822462fe-o/",
-      "source": "NASA Images",
-      "summary": "A sinuous spiral galaxy (center) appears in the same field of view as a vivid gravitational lens (right corner) in this Hubble image.",
-      "published": "2026-10-29T15:02:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55606049603-e8822462fe-o.jpg"
-    },
-    {
-      "title": "Webb Sees Turbulent Star Nursery",
-      "url": "https://www.nasa.gov/image-detail/stars-brewing-in-a-nebulous-cauldron/",
-      "source": "NASA Images",
-      "summary": "In this Picture of the Month from the NASA/ESA James Webb Space Telescope, we visit a turbulent cauldron of star formation to see what is brewing inside dense clumps of gas.",
-      "published": "2026-10-28T15:35:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55604475252-31d25bf2e0-o.jpg"
-    },
-    {
-      "title": "NASA's Neo Surveyor Sunshade",
-      "url": "https://www.nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2/",
-      "source": "NASA Images",
-      "summary": "The large sunshade of NASA’s Near-Earth Object Surveyor mission is inspected by a technician at BAE Systems Space & Mission Systems in Boulder, Colorado, in late July.",
-      "published": "2026-10-27T18:02:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26715-bae-sunshade-inspection-1.jpg"
-    },
-    {
-      "title": "NASA's X-59 Aircraft and Test Pilot",
-      "url": "https://www.nasa.gov/image-detail/mike-lippert-x-59-lbfd-flight-39-3/",
-      "source": "NASA Images",
-      "summary": "NASA test pilot Mike Lippert poses for a photo ahead of his first time flying the agency's X-59 quiet supersonic research aircraft on Oct. 21, 2026.",
-      "published": "2026-10-26T15:29:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/afrc2026-0227-51.jpg"
-    },
-    {
-      "title": "RS-25 Engine Tests at NASA Stennis",
-      "url": "https://www.nasa.gov/image-detail/ssc-20261021-s00947horig/",
-      "source": "NASA Images",
-      "summary": "Teams at NASA’s Stennis Space Center near Bay St. Louis, Mississippi tested RS-25 engine No. 10001 on Oct. 21, 2026.",
-      "published": "2026-10-23T18:59:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ssc-20261021-s00947horig.jpg"
-    },
-    {
-      "title": "Spiral's Edge",
-      "url": "https://www.nasa.gov/image-detail/hubble-ngc1827-1-flat-final/",
-      "source": "NASA Images",
-      "summary": "This NASA Hubble Space Telescope image features the edge-on, intermediate spiral galaxy NGC 1827, located roughly 37 million light-years away in the constellation Columba, the Dove.",
-      "published": "2026-10-22T21:36:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/hubble-ngc1827-1-flat-final.jpg"
-    },
-    {
-      "title": "Science on the Space Station with NASA Astronaut Jessica Watkins",
-      "url": "https://www.nasa.gov/image-detail/iss075e0190239/",
-      "source": "NASA Images",
-      "summary": "NASA astronaut and Expedition 75 flight engineer Jessica Watkins works inside the Kibo laboratory module's Life Science Glovebox, safely mixing living cell samples with a bioink and then filling a special cartridge with the cell‑ink mixture.",
-      "published": "2026-10-21T15:07:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg"
-    },
-    {
-      "title": "Webb Captures Stellar Jets",
-      "url": "https://www.nasa.gov/image-detail/55572978759-545472774e-o/",
-      "source": "NASA Images",
-      "summary": "NASA’s James Webb Space Telescope has revealed many protostars and stars within the glowing gases of NGC 7129. Hot, atomic hydrogen gas is shown here in the golden region, while cooler, molecular hydrogen gas, shocked by embedded protostars, is represented in red.",
-      "published": "2026-10-20T14:45:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55572978759-545472774e-o.png"
-    },
-    {
-      "title": "Martian Dawn",
-      "url": "https://www.nasa.gov/image-detail/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs-2/",
-      "source": "NASA Images",
-      "summary": "The captivating shapes of wind-carved crags called yardangs are revealed in this zoomed-in crop of a broader panorama captured by NASA’s Curiosity Mars rover. Scientists are eager to learn more about how the yardang layer formed.",
-      "published": "2026-10-19T16:05:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/1-pia26728-fig-a-curiosity-captures-dawn-breaking-on-wind-carved-cliffs.webp"
-    },
-    {
-      "title": "Artemis II Heat Shield After Splashdown",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1320/",
-      "source": "NASA Images",
-      "summary": "Shortly after Artemis II splashdown on April 10, 2026, U.S. Navy divers captured underwater imagery of the Orion spacecraft’s heat shield.",
-      "published": "2026-10-16T16:33:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20260411-navy01-0045orig-rotated.jpg"
-    },
-    {
-      "title": "Chandra Finds Possible Origin of 'Treble Clef' Waves",
-      "url": "https://www.nasa.gov/image-detail/shape-3601-3601/",
-      "source": "NASA Images",
-      "summary": "Astronomers have used NASA’s Chandra X-ray Observatory to break down the cause of a remarkable formation of radio waves they have nicknamed the “Treble Clef” because its distinct shape strongly resembles the musical symbol.",
-      "published": "2026-10-15T14:20:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/trebleclef-lg.jpg"
-    },
-    {
-      "title": "NASA’s SpaceX CRS-35 Launch Jellyfish",
-      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crs-35-launch/",
-      "source": "NASA Images",
-      "summary": "The exhaust plumes of a SpaceX Falcon 9 rocket carrying the company’s Dragon spacecraft are seen illuminated by sunlight against the predawn sky during the launch of NASA’s SpaceX CRS-35 mission, Tuesday, Oct. 13, 2026, as seen from Cocoa Beach, Florida. The light makes the plumes look like a jellyfish in the sky.",
-      "published": "2026-10-14T15:19:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq20261013-admin-0005orig.jpg"
-    },
-    {
-      "title": "Transporter-18 SmallSats Encapsulation",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1315/",
-      "source": "NASA Images",
-      "summary": "Three NASA-supported small spacecraft, shown along with many commercial payloads, before being encapsulated in a SpaceX Falcon 9. The rocket launched the payloads into low-Earth orbit at 11:32 a.m. PDT Thursday, Oct. 1, 2026, as part of the company’s Transporter-18 mission from Space Launch Complex 4 East at Vandenberg Space Force Base in California.",
-      "published": "2026-10-13T17:52:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20261001-ph-spx01-0001orig.jpg"
-    },
-    {
-      "title": "Cosmic House of Mirrors",
-      "url": "https://www.nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors/",
-      "source": "NASA Images",
-      "summary": "This NASA/ESA/CSA James Webb Space Telescope Picture of the Month features galaxies in incredible detail that have been warped and multiplied like they’ve stepped into a house of mirrors.",
-      "published": "2026-10-09T14:28:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55558916046-731625cbe5-o.jpg"
-    },
-    {
-      "title": "Crew-12 Returns to Earth",
-      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-12-splashdown-2/",
-      "source": "NASA Images",
-      "summary": "The SpaceX Crew Dragon Freedom spacecraft is seen as it lands with NASA astronauts Jessica Meir and Jack Hathaway, ESA (European Space Agency) astronaut Sophie Adenot, and Roscosmos cosmonaut Andrey Fedyaev aboard in the Pacific Ocean off the coast of Los Angeles, Calif., Thursday, Oct. 8, 2026.",
-      "published": "2026-10-08T18:53:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55577377940-a59482db3e-o.jpg"
-    },
-    {
-      "title": "Artemis II Crew Moon Photo Annotations",
-      "url": "https://www.nasa.gov/image-detail/fd07_impact-flashes/",
-      "source": "NASA Images",
-      "summary": "A visualization of a dark Moon eclipsing the Sun is marked with handwritten notes in this April 6, 2026, screenshot from an Artemis II crew member's tablet.",
-      "published": "2026-10-07T15:46:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/art002e016252.jpg"
-    },
-    {
-      "title": "Astronomers Solve Cosmic Cold Case with NASA Hubble Data",
-      "url": "https://www.nasa.gov/image-detail/stsci-01m3cbk3t6srkp4q7wv9cgfgw9/",
-      "source": "NASA Images",
-      "summary": "This artist’s concept depicts a possible explanation for the unusual chemical abundances NASA’s Hubble Space Telescope detected in the HS 0209+0832 system: a second-generation planet orbiting the white dwarf star.",
-      "published": "2026-10-06T16:17:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/stsci-01m3cbk3t6srkp4q7wv9cgfgw9.jpg"
-    },
-    {
-      "title": "NASA Astronaut Christina Koch at Eagles vs. Rams",
-      "url": "https://www.nasa.gov/image-detail/nasas-inspiration-tour-at-lincoln-financial-field/",
-      "source": "NASA Images",
-      "summary": "NASA astronaut and mission specialist of the agency's Artemis II mission, Christina Koch, led the fans in singing the Eagles Fight Song from the field at an NFL game between the Philadelphia Eagles and the Los Angeles Rams at Lincoln Financial Field on Sunday, Oct. 4, 2026, in Philadelphia.",
-      "published": "2026-10-05T17:45:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/nhq202610040010orig.jpg"
-    },
-    {
-      "title": "NASA's DAVINCI Probe Can Stand the Heat",
-      "url": "https://www.nasa.gov/image-detail/davinci-heat-test-1/",
-      "source": "NASA Images",
-      "summary": "An engineering model of NASA’s DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) descent probe passed a key test that ran from Aug. 28 to Sept. 10, showing it can survive the extreme temperatures of Venus.",
-      "published": "2026-10-02T19:04:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/davinci-heat-test-1.jpg"
-    },
-    {
-      "title": "NASA’s SpaceX Crew-13 Launches",
-      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
-      "source": "NASA Images",
-      "summary": "A SpaceX Falcon 9 rocket carrying the company's Dragon spacecraft is launched on NASA’s SpaceX Crew-13 mission to the International Space Station with NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov aboard, Thursday, Oct. 1, 2026, from Cape Canaveral Space Force Station in Florida.",
-      "published": "2026-10-01T18:07:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg"
-    },
-    {
-      "title": "Star Trails",
-      "url": "https://www.nasa.gov/image-detail/iss075e0144232/",
-      "source": "NASA Images",
-      "summary": "This long-duration image shows star trails above Earth and the blue lights of fishing boats and the yellow lights of Indonesian cities stretching below the International Space Station as it orbited 258 miles above the Banda Sea.",
-      "published": "2026-09-30T17:51:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/iss075e0144232orig.jpg"
-    },
-    {
-      "title": "Crew-13 Rocket and Spacecraft at Launch Pad",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1312/",
-      "source": "NASA Images",
-      "summary": "Ahead of launch of NASA’s SpaceX Crew-13 mission, a SpaceX Falcon 9 rocket, with the Dragon spacecraft atop, is vertical at the launch pad of Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida on Sunday, Sept. 27, 2026.",
-      "published": "2026-09-29T15:33:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55555912182-5c7a52ae0f-o.jpg"
-    },
-    {
-      "title": "Space Station View of Earth at Night",
-      "url": "https://www.nasa.gov/image-detail/gmt251_08_43_jessica-meir_northern-aurora-cupola-14mm/",
-      "source": "NASA Images",
-      "summary": "This nighttime view of the United States, dotted with city lights looking toward New York City (center), was taken at approximately 3:40 a.m. local time from the International Space Station as it orbited 259 miles above Earth.",
-      "published": "2026-09-28T15:22:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55534901810-95d2f06788-o.jpg"
     }
   ],
   "sources": [
@@ -690,8 +210,8 @@
     },
     {
       "source": "NASA Images",
-      "status": "ok",
-      "count": 60
+      "status": "error",
+      "detail": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "ESA",
