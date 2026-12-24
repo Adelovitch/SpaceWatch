@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-23T18:58:40.329362+00:00",
+  "updated_at": "2026-12-24T00:20:23.353596+00:00",
   "articles": [
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "source": "NASA",
+      "summary": "I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars. During this holiday plan, we should achieve another major milestone. On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world. That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111. This milest",
+      "published": "2026-12-23T22:42:08+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip"
+    },
     {
       "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
       "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
@@ -32,6 +40,14 @@
       "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
       "published": "2026-12-23T15:53:02+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
+    },
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "source": "ESA Science",
+      "summary": "is your current language. Based on your location, would you like to switch to ? BepiColombo is a world-class science mission led by the European Space Agency ( ESA ) in close collaboration with the Japan Aerospace Exploration Agency ( JAXA ). It will be the first mission to orbit Mercury with two spacecraft, with ESA’s Mercury Planetary Orbiter ( MPO ) and JAXA’s Mercury Magnetospheric Orbiter ( Mio ) orbiting the planet at the same time.",
+      "published": "2026-12-23T09:00:00+00:00",
+      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp"
     },
     {
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
@@ -88,14 +104,6 @@
       "summary": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun . Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax ! The actual motion of these stars is tiny — like watching a smartphone from 1,0",
       "published": "2026-12-22T05:05:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "source": "NASA",
-      "summary": "This week, we continued our climb up the \"Valle Grande\" feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team always manages to pack science activities into the rover’s daily schedule. While we continue to obtain chemical data in the \"Valle Grande\" region, its morphologic complexity and potential for insight into the sedimentary processes that occurred during deposition and subsequent valley-forming erosion have focused much of our attention toward imaging activities.",
-      "published": "2026-12-21T23:43:48+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
     },
     {
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -184,14 +192,6 @@
       "summary": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from one another on the night of 9 December 2026.",
       "published": "2026-12-10T09:40:00+00:00",
       "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp"
-    },
-    {
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "source": "ESA Science",
-      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-      "published": "2026-12-10T09:00:00+00:00",
-      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp"
     },
     {
       "title": "A Colorful View from the International Space Station",
