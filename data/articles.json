@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-25T00:14:18.660123+00:00",
+  "updated_at": "2026-12-25T06:03:07.303173+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory . At the center there is a massive, hot star called IRS4 (Infrared Source 4) . It has about 20 times the mass of our sun, lies at a distance of approxi",
+      "published": "2026-12-25T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
+    },
     {
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
@@ -88,14 +96,6 @@
       "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24, with coverage starting at 6 a.m. The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space",
       "published": "2026-12-22T21:57:06+00:00",
       "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg"
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "source": "NASA",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first images. Among other efforts, NASA strengthened its workforce, supported the National Space Policy objectives, and propelled breakthroughs in nuclear power, aeronautics, and technology.",
-      "published": "2026-12-22T20:29:55+00:00",
-      "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y"
     },
     {
       "title": "Space Out in the Large Magellanic Cloud",
