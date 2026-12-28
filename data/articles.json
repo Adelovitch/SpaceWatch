@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-28T06:27:49.152148+00:00",
+  "updated_at": "2026-12-28T18:59:38.396765+00:00",
   "articles": [
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+      "source": "NASA Images",
+      "summary": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away.",
+      "published": "2026-12-28T15:33:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
+    },
+    {
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "source": "NASA",
+      "summary": "NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the agency's Earth system science and applications missions. At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic systems by offering complementary data and imagery with higher spatial resolution and unique arrays of spectral bands. Commercial data also provide enhanced capabilities, such as more frequent observations, taskable observations, and flexible, near real-time data access.",
+      "published": "2026-12-28T15:25:51+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Utility%20evaluation.jpg?w=1024&fit=clip"
+    },
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "source": "NASA",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.",
+      "published": "2026-12-28T15:13:01+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
+    },
     {
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
@@ -64,22 +88,6 @@
       "summary": "I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars. During this holiday plan, we should achieve another major milestone. On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world. That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111. This milest",
       "published": "2026-12-23T22:42:08+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip"
-    },
-    {
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "source": "NASA",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost. Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware. They’re currently field-testing flight software using a commercial drone. About a yea",
-      "published": "2026-12-23T17:00:09+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg"
-    },
-    {
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "source": "NASA",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars. Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made fr",
-      "published": "2026-12-23T16:02:41+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg"
     },
     {
       "title": "Christmas in Low Earth Orbit",
@@ -672,14 +680,6 @@
       "summary": "Ahead of launch of NASA’s SpaceX Crew-13 mission, a SpaceX Falcon 9 rocket, with the Dragon spacecraft atop, is vertical at the launch pad of Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida on Sunday, Sept. 27, 2026.",
       "published": "2026-09-29T15:33:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55555912182-5c7a52ae0f-o.jpg"
-    },
-    {
-      "title": "Space Station View of Earth at Night",
-      "url": "https://www.nasa.gov/image-detail/gmt251_08_43_jessica-meir_northern-aurora-cupola-14mm/",
-      "source": "NASA Images",
-      "summary": "This nighttime view of the United States, dotted with city lights looking toward New York City (center), was taken at approximately 3:40 a.m. local time from the International Space Station as it orbited 259 miles above Earth.",
-      "published": "2026-09-28T15:22:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55534901810-95d2f06788-o.jpg"
     }
   ],
   "sources": [
