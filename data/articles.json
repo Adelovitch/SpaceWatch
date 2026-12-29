@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T18:59:38.396765+00:00",
+  "updated_at": "2026-12-29T02:57:11.545780+00:00",
   "articles": [
+    {
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "source": "NASA",
+      "summary": "A record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December . In 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon. “The Artemis Accords are moving from principles into practice at exactly the moment we need them most,” said NASA Deputy Administrator Matt Anderson. “We are moving with urgency to return Americans to the lunar surface, build the Base, and never give up the Moon agai",
+      "published": "2026-12-28T20:58:44+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg"
+    },
     {
       "title": "Webb Telescope Brings Hidden Stars to Light",
       "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
@@ -80,14 +88,6 @@
       "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA 's Chandra X-ray Observatory . (For a comparison, our Sun is about 4.5 billion years old .) The more massive and hotter a star is, the faster it ",
       "published": "2026-12-24T05:05:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=690&h=1024&fit=clip"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "source": "NASA",
-      "summary": "I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars. During this holiday plan, we should achieve another major milestone. On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world. That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111. This milest",
-      "published": "2026-12-23T22:42:08+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip"
     },
     {
       "title": "Christmas in Low Earth Orbit",
