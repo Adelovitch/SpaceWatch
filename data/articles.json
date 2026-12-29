@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-29T12:30:53.159736+00:00",
+  "updated_at": "2026-12-29T22:13:05.322852+00:00",
   "articles": [
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "source": "NASA",
+      "summary": "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period. The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia. In addition, the PAAC VI contract will allow work to be performed at the vendor’s facility and other NASA locations as determined unde",
+      "published": "2026-12-29T21:05:59+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp"
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "url": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+      "source": "NASA Images",
+      "summary": "Orion A is a star-forming region that resembles icicles.",
+      "published": "2026-12-29T15:25:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "source": "NASA",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material for future generations of stars. Image credit: X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "published": "2026-12-29T15:23:02+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
+    },
     {
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
@@ -72,22 +96,6 @@
       "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a ",
       "published": "2026-12-27T05:05:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a ",
-      "published": "2026-12-26T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1024&h=822&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory . At the center there is a massive, hot star called IRS4 (Infrared Source 4) . It has about 20 times the mass of our sun, lies at a distance of approxi",
-      "published": "2026-12-25T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
     },
     {
       "title": "Christmas in Low Earth Orbit",
@@ -672,14 +680,6 @@
       "summary": "This long-duration image shows star trails above Earth and the blue lights of fishing boats and the yellow lights of Indonesian cities stretching below the International Space Station as it orbited 258 miles above the Banda Sea.",
       "published": "2026-09-30T17:51:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/09/iss075e0144232orig.jpg"
-    },
-    {
-      "title": "Crew-13 Rocket and Spacecraft at Launch Pad",
-      "url": "https://www.nasa.gov/image-detail/afs-8-101-1312/",
-      "source": "NASA Images",
-      "summary": "Ahead of launch of NASA’s SpaceX Crew-13 mission, a SpaceX Falcon 9 rocket, with the Dragon spacecraft atop, is vertical at the launch pad of Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida on Sunday, Sept. 27, 2026.",
-      "published": "2026-09-29T15:33:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/55555912182-5c7a52ae0f-o.jpg"
     }
   ],
   "sources": [
