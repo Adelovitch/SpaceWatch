@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T22:13:05.322852+00:00",
+  "updated_at": "2026-12-30T06:21:48.601516+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids . For the Geminids, the parent body is asteroid 3200 Phaethon . Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky alon",
+      "published": "2026-12-30T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=1024&h=702&fit=clip"
+    },
+    {
+      "title": "Counting Down to 2027: Two",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "source": "NASA",
+      "summary": "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip"
+    },
     {
       "title": "NASA Awards Program Analysis, Support Services Contract",
       "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
@@ -80,22 +96,6 @@
       "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
       "published": "2026-12-28T05:05:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1024&h=946&fit=clip"
-    },
-    {
-      "title": "Counting Down to 2027: Four",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "source": "NASA",
-      "summary": "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . The Bear River in the western U.S. traces a rather unusual course through corners of Utah, Wyoming, and Idaho. Over several hundred miles, it makes five state-border crossings, pulls a sweeping U-turn, and ends only about 90 miles (150 kilometers) from its headwaters in the Uinta Mountains.",
-      "published": "2026-12-28T05:01:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/utahbearriver_oli2_20260925_th.jpg?w=720&h=480&fit=clip"
-    },
-    {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a ",
-      "published": "2026-12-27T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip"
     },
     {
       "title": "Christmas in Low Earth Orbit",
