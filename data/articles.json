@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-30T16:04:50.038523+00:00",
+  "updated_at": "2026-12-30T22:04:25.836294+00:00",
   "articles": [
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "source": "NASA",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
+      "published": "2026-12-30T20:20:27+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg"
+    },
+    {
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "source": "NASA",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
+      "published": "2026-12-30T19:21:39+00:00",
+      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg"
+    },
+    {
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "source": "NASA",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov . Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-ignition testing at 37% oxygen and 8.2 psi. Offgassing data are also provided. These findings support the woven fabric’s potential use for soft goods applications, a",
+      "published": "2026-12-30T19:07:59+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2015/04/tb-26-11-figure-1-jaguar-220-twill-grey-fabric.png"
+    },
+    {
+      "title": "Snowy Chicago",
+      "url": "https://www.nasa.gov/image-detail/iss075e0327335/",
+      "source": "NASA Images",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+      "published": "2026-12-30T16:36:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
+    },
+    {
+      "title": "Snowy Chicago",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "source": "NASA",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+      "published": "2026-12-30T16:33:12+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
+    },
     {
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
@@ -58,44 +98,12 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip"
     },
     {
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "source": "NASA",
-      "summary": "A record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December . In 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon. “The Artemis Accords are moving from principles into practice at exactly the moment we need them most,” said NASA Deputy Administrator Matt Anderson. “We are moving with urgency to return Americans to the lunar surface, build the Base, and never give up the Moon agai",
-      "published": "2026-12-28T20:58:44+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg"
-    },
-    {
       "title": "Webb Telescope Brings Hidden Stars to Light",
       "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
       "source": "NASA Images",
       "summary": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away.",
       "published": "2026-12-28T15:33:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
-    },
-    {
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "source": "NASA",
-      "summary": "NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the agency's Earth system science and applications missions. At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic systems by offering complementary data and imagery with higher spatial resolution and unique arrays of spectral bands. Commercial data also provide enhanced capabilities, such as more frequent observations, taskable observations, and flexible, near real-time data access.",
-      "published": "2026-12-28T15:25:51+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Utility%20evaluation.jpg?w=1024&fit=clip"
-    },
-    {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "source": "NASA",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.",
-      "published": "2026-12-28T15:13:01+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-      "published": "2026-12-28T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1024&h=946&fit=clip"
     },
     {
       "title": "Christmas in Low Earth Orbit",
@@ -672,14 +680,6 @@
       "summary": "A SpaceX Falcon 9 rocket carrying the company's Dragon spacecraft is launched on NASA’s SpaceX Crew-13 mission to the International Space Station with NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov aboard, Thursday, Oct. 1, 2026, from Cape Canaveral Space Force Station in Florida.",
       "published": "2026-10-01T18:07:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg"
-    },
-    {
-      "title": "Star Trails",
-      "url": "https://www.nasa.gov/image-detail/iss075e0144232/",
-      "source": "NASA Images",
-      "summary": "This long-duration image shows star trails above Earth and the blue lights of fishing boats and the yellow lights of Indonesian cities stretching below the International Space Station as it orbited 258 miles above the Banda Sea.",
-      "published": "2026-09-30T17:51:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/iss075e0144232orig.jpg"
     }
   ],
   "sources": [
