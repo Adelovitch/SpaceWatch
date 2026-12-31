@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T22:04:25.836294+00:00",
+  "updated_at": "2026-12-31T06:17:55.742504+00:00",
   "articles": [
+    {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando , Florida , USA . There were 27 launches caught on camera during 2026 and registered in this i",
+      "published": "2026-12-31T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=819&h=1024&fit=clip"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "source": "NASA",
+      "summary": "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
+      "published": "2026-12-31T05:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907_th.jpg?w=720&h=480&fit=clip"
+    },
     {
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
       "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
@@ -80,22 +96,6 @@
       "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material for future generations of stars. Image credit: X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare",
       "published": "2026-12-29T15:23:02+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: “ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light . Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope . The moons around Uranus , our Moon around Earth, an",
-      "published": "2026-12-29T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1024&h=740&fit=clip"
-    },
-    {
-      "title": "Counting Down to 2027: Three",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "source": "NASA",
-      "summary": "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from the edge of a scene first published on April 10, 2015 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . The Operational Land Imager (OLI) on Landsat 8 captured this pair of false-color images of the Holuhraun lava field. The images combine shortwave infrared, near infrared, and red light (OLI bands 6-5-4) to better show variations in the temperature of the lava. This particular band combination also makes it easier ",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip"
     },
     {
       "title": "Webb Telescope Brings Hidden Stars to Light",
