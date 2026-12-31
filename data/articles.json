@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T06:17:55.742504+00:00",
+  "updated_at": "2026-12-31T16:23:57.290882+00:00",
   "articles": [
+    {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "source": "NASA",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission. Artemis III will send four astronauts into low Earth orbit aboard NASA’s Orion spacecraft to demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in preparation for future crewe",
+      "published": "2026-12-31T15:38:20+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg"
+    },
+    {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "url": "https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/",
+      "source": "NASA Images",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
+      "published": "2026-12-31T15:38:00+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg"
+    },
     {
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
@@ -87,14 +103,6 @@
       "source": "NASA Images",
       "summary": "Orion A is a star-forming region that resembles icicles.",
       "published": "2026-12-29T15:25:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
-    },
-    {
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "source": "NASA",
-      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material for future generations of stars. Image credit: X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare",
-      "published": "2026-12-29T15:23:02+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
     },
     {
@@ -672,14 +680,6 @@
       "summary": "An engineering model of NASA’s DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) descent probe passed a key test that ran from Aug. 28 to Sept. 10, showing it can survive the extreme temperatures of Venus.",
       "published": "2026-10-02T19:04:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/10/davinci-heat-test-1.jpg"
-    },
-    {
-      "title": "NASA’s SpaceX Crew-13 Launches",
-      "url": "https://www.nasa.gov/image-detail/nasas-spacex-crew-13-launch-3/",
-      "source": "NASA Images",
-      "summary": "A SpaceX Falcon 9 rocket carrying the company's Dragon spacecraft is launched on NASA’s SpaceX Crew-13 mission to the International Space Station with NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov aboard, Thursday, Oct. 1, 2026, from Cape Canaveral Space Force Station in Florida.",
-      "published": "2026-10-01T18:07:00+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/10/55563235995-2bae0fafbc-o.jpg"
     }
   ],
   "sources": [
