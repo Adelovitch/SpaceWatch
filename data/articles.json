@@ -1,6 +1,30 @@
 {
-  "updated_at": "2027-01-01T01:23:32.669963+00:00",
+  "updated_at": "2027-01-01T12:47:31.459581+00:00",
   "articles": [
+    {
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere ’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula , the Carina Nebula , and both Magellanic Clouds . This image was taken over the rocky coastline of Te Arai , in New Zealand , during a total of 11 hours over multiple nights. Many of these astronomical objects are typicall",
+      "published": "2027-01-01T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=1024&h=640&fit=clip"
+    },
+    {
+      "title": "2027 and Still Counting",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "source": "NASA",
+      "summary": "Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1024&h=682&fit=clip"
+    },
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "source": "NASA",
+      "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base. “There is an extraordinary future ahead for America in space, and we are incredibly fortunate to have the full support of President Trump and such strong bipartisan support in Congress to go realize it,” said NASA Administrator Jared Is",
+      "published": "2027-01-01T03:02:03+00:00",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
+    },
     {
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
@@ -72,30 +96,6 @@
       "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this photograph taken from the International Space Station as it orbited 259 miles above Earth.",
       "published": "2026-12-30T16:36:00+00:00",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
-    },
-    {
-      "title": "Snowy Chicago",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "source": "NASA",
-      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
-      "published": "2026-12-30T16:33:12+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "source": "NASA",
-      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids . For the Geminids, the parent body is asteroid 3200 Phaethon . Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky alon",
-      "published": "2026-12-30T05:05:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=1024&h=702&fit=clip"
-    },
-    {
-      "title": "Counting Down to 2027: Two",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-      "source": "NASA",
-      "summary": "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
-      "published": "2026-12-30T05:00:00+00:00",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip"
     },
     {
       "title": "Dramatic, Colorful Scene in Orion A",
