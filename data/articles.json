@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T16:23:57.290882+00:00",
+  "updated_at": "2027-01-01T01:23:32.669963+00:00",
   "articles": [
+    {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "source": "NASA",
+      "summary": "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset. Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That's Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That's because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+      "published": "2026-12-31T17:00:05+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Supermoon_Cáceres-Spain_BEATRIZ%20SM%20via%20Adobe%20Stock_2000463062.jpeg?w=1024&h=767&fit=clip"
+    },
     {
       "title": "Artemis III SLS Short Stack Rolls Out",
       "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
@@ -88,14 +96,6 @@
       "summary": "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
       "published": "2026-12-30T05:00:00+00:00",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip"
-    },
-    {
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "source": "NASA",
-      "summary": "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period. The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia. In addition, the PAAC VI contract will allow work to be performed at the vendor’s facility and other NASA locations as determined unde",
-      "published": "2026-12-29T21:05:59+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp"
     },
     {
       "title": "Dramatic, Colorful Scene in Orion A",
