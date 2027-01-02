@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T22:14:49.857253+00:00",
+  "updated_at": "2027-01-02T06:08:32.148149+00:00",
   "articles": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "source": "NASA",
+      "summary": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Explanation: The luminous band of starlight along the plane of our Milky Way galaxy extends beyond the limb of planet Earth in this space age snapshot captured by astronaut Don Pettit. His camera , with low light and long exposure settings, was pointed out the window of a Dragon crew spacecraft docked with the International Space Station on 2025, January 29. The orbital outpost was at an altitude of about 400 kilometers above the Pacific Ocean at the time. Motion blurs the Earth below, while the gorgeous view from low Eart",
+      "published": "2027-01-02T05:05:00+00:00",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=1024&h=682&fit=clip"
+    },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
@@ -80,14 +88,6 @@
       "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
       "published": "2026-12-30T19:21:39+00:00",
       "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg"
-    },
-    {
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "source": "NASA",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov . Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-ignition testing at 37% oxygen and 8.2 psi. Offgassing data are also provided. These findings support the woven fabric’s potential use for soft goods applications, a",
-      "published": "2026-12-30T19:07:59+00:00",
-      "image": "https://www.nasa.gov/wp-content/uploads/2015/04/tb-26-11-figure-1-jaguar-220-twill-grey-fabric.png"
     },
     {
       "title": "Snowy Chicago",
